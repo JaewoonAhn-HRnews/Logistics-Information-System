@@ -2,6 +2,89 @@
  "month": "2026-11",
  "articles": [
   {
+   "id": "5198d063c1a3",
+   "date": "2026-11-30",
+   "ts": "2026-11-30T02:11",
+   "title": "[조달계획] '27년 차량용(타이어배터리) 수리부속 구매",
+   "source": "국방전자조달(D2B) · 국방부근무지원단",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 국방부근무지원단 · 구매 · 수의계약 · 발주예정 2026.12 · 공고중 · 판단번호 50729",
+   "score": 4.0,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "parts",
+    "policy",
+    "ind"
+   ],
+   "kw": [
+    "수리부속"
+   ],
+   "ents": [
+    "국방부"
+   ],
+   "axes": [
+    "parts"
+   ],
+   "region": "kr",
+   "domains": [
+    "fcst"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 6.0,
+    "dh": 1,
+    "rel": 4.0
+   }
+  },
+  {
+   "id": "b5270bdcde3d",
+   "date": "2026-11-29",
+   "ts": "2026-11-29T18:00",
+   "title": "미 공군 ‘클라우드 원’도 해킹 피해…전술·군수 데이터 유출됐나",
+   "source": "한겨레",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPa1ZPUXZiT1Q4dV9uWkVBbjRqbEpMUkdaZEkzUXE3THBaNGNwU21rVlVYYzAwakt2QmtVVU8yeF9wRzFobENMaWVGX3hFX21PU3Q1S05HOThEenNHWEl1blFrckFMdTJaVmlQUld4ZTFhX0l6MWhpSGFDOFRmb0sxVVdB?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 5.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": null,
+   "q": "군수정보체계",
+   "cats": [
+    "sys"
+   ],
+   "kw": [
+    "클라우드"
+   ],
+   "ents": [
+    "공군"
+   ],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "lis"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "낮음",
+    "r": 0.5,
+    "dh": 1,
+    "rel": 5.0
+   }
+  },
+  {
    "id": "db01875d9a97",
    "date": "2026-11-29",
    "ts": "2026-11-29T09:17",
@@ -51,7 +134,13 @@
    "lang": "en",
    "summary": "",
    "score": 4.5,
-   "also": [],
+   "also": [
+    {
+     "source": "ABC7 Bay Area",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSS0xM1pvX2piZDZCQjhXTGlpb3VtLUVUZTdlRWtEZzY2b3pNWEh5RE1nOXRzZEJncXRJU2pZd0lsUGpWOTZtYmg2cFhsVWx3OFBDRENsM0JPM3ZyR2FWdW00dDVBbVFHb0ZRS1I4emtTbU9qZmNYajQ0VmFRZnNQY2YwWFJJajNCb0tFVUZ5ZkNfQ2JPUEtJVDhlT3FVaDlVUzBLc0Jldk1NZ0lpc0IzYVFB0gGyAUFVX3lxTE9JLTEzWm9famJkNkJCOFdMaWlvdW0tRVRlN2VFa0RnNjZvek1YSHlETWc5dHNkQmdxdElTall3SWxQalY5Nm1iaDZwWGxVbHc4UENEQ2wzQk8zdnJHYVZ1bTR0NUFtUUdvRlFLUjh6a1NtT2pmY1hqNDRWYVFmc1BjZjBYUklqM0JvS0VVRnlmQ19DYk9QS0lUOGVPcVVoOVVTMEtzQmV2TU1nSWlzQjNhUUE?oc=5",
+     "title": "Hackers got into the Air Force Cloud One computing system but critical parts not impacted"
+    }
+   ],
    "origin": "rss",
    "src": "gnews",
    "hint": null,
@@ -78,6 +167,47 @@
     "r": 1,
     "dh": 1,
     "rel": 4.5
+   }
+  },
+  {
+   "id": "b1283ad76743",
+   "date": "2026-11-29",
+   "ts": "2026-11-29T03:07",
+   "title": "인도네시아 방산 자립 행보, 한국과 전투기·잠수함 넘어 정비·탄약까지 손잡는다",
+   "source": "글로벌이코노믹",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN3pBUDc5ZmxzMERPaEowanF1Z1VhR0dSeUZVQjVteUtOZzJoRGJTUlVQcEwyOV82SmgzMjI1UGlPUFpzVGJzYTNtUXRweUlEZVdYRFUzamNBZ2lmWUlRSFRCRG4ybWtBS2tuaTJ2bDRjbEdqNXY4TWk0Z0duNkVVdjUyZFo4MXhN?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 6.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": "kr",
+   "q": "방위사업청 군수 사업",
+   "cats": [
+    "mro",
+    "log"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [
+    "air",
+    "naval",
+    "missile"
+   ],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 2.0,
+    "dh": 3,
+    "rel": 6.0
    }
   },
   {
@@ -350,6 +480,11 @@
      "source": "UNITED24 Media",
      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVnVVSzczVW1ScDRoeUo4VEktUGZjeUJFWEVfM3MyQ2VLbUQwTnpCb3M1UWRPNkpaNFZoaXdoV0VnMVQzV3RMRjkwbEtSODVuY1BuQThxMFJtbnVhbHh3WldSOXF1TkNkVlM4QWEtM01xTjlsazB1c0Ztd0pvdEhGb1lick9HZGdLazhySHNDYzdyWC1jTnRPU056RVdyRVJGTGNobUhoNk1HZmhXcnNZVzktYl9DTVZLc0JKZ3lBdm9va21pYVZWQzNvc2REZFVMUnhqRDE1NV9QYmM?oc=5",
      "title": "Hackers Breach US Air Force’s Flagship Cloud One Platform, Putting Sensitive Military Data at Risk"
+    },
+    {
+     "source": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNanNmNktVUkdpVGVCXy10cnFUM2FGdkdpRTVFeksxVTFSZTRsWm5PZnVhazhJWTQxVkpIbzNVLWJaNU01S084UXJwdFdIeTJXZnNnUGFFcnZUcnBjdjlGeWw1dWI5OHN5allIaTlYR1g1VlVYcHExdVpuSEQzWWRyTkNnQ0QtVWxMdFkydXVvTXN0RXM0dmRMNVhvbEhDOHpHeVdNbGpHNlF2UUw4bUkzUEJzLUVSVU9UODJ6VnJDWTFGeVdyb2ladE1JZWo0MHl5dk5OVnZmdUItbWVCYi1MTmRoa0dqVFl4VFE?oc=5",
+     "title": "Hackers Breach US Air Force's Cloud One Platform, Putting Sensitive Military Data at Risk: Report"
     }
    ],
    "origin": "rss",
@@ -1154,6 +1289,49 @@
    }
   },
   {
+   "id": "c6cac6b94344",
+   "date": "2026-11-27",
+   "ts": "2026-11-27T17:00",
+   "title": "HJ중공업, 미 해군 함정 MRO 완벽 수행 ‘새 지평’ 열었다",
+   "source": "거제인터넷신문",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5CbWdyT2ZhRkppSi1wbkdlY2FCa1F5WDlMTDhyam11cXZHYXNnb1U5dUUzeUtJV2REWlVJMmF2TUtyTTB3ejlZcFNKM3p6ak1DMDRIMVctOEcyOTBnTG1MdDlB0gFmQVVfeXFMTUp6cjE0RkoycUY5bWw3UlZieG5OZlRqODhLU3ZqYkdUVDVycWJBaEtzVVZCMUE5cG1SeGtybUt1cm1wMkx0ck01MWR2eXlYZzhMN2hYMG1VNGdoUGN3ZGNVaHllZDln?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 5.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": "kr",
+   "q": "함정 MRO 한국",
+   "cats": [
+    "mro"
+   ],
+   "kw": [
+    "MRO"
+   ],
+   "ents": [
+    "해군",
+    "HJ중공업"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [
+    "naval"
+   ],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 4.0,
+    "dh": 3,
+    "rel": 5.0
+   }
+  },
+  {
    "id": "4cf0a6b72a56",
    "date": "2026-11-27",
    "ts": "2026-11-27T13:38",
@@ -1232,6 +1410,50 @@
     "r": 6.0,
     "dh": 1,
     "rel": 2.5
+   }
+  },
+  {
+   "id": "8856abf2dcf4",
+   "date": "2026-11-27",
+   "ts": "2026-11-27T09:40",
+   "title": "아파치 가동률 저하에 국산 헬기 결함…육군 공격헬기 전력공백 우려 [박수찬의 軍]",
+   "source": "세계일보",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBobWtZWkFOTmRYbFV0d1JQeWpBOHhFM01sdnU0N1BCcHlrSmFrdFhOVVRZTEZVUmJhdjFxV0E2R05fMDVsYllUOHdMR0VnZDJV0gFUQVVfeXFMTU1KZ1pFMEVlc2ZiOGxDSXdab1R6S1ExUEwwaHNHY0RrcWdMY0tCbEJTYWNzQTgxV0FZUTcxeGU5bEVUZ01fN0p4bGlOUjFiUS14NGpH?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 6.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": "kr",
+   "q": "방위사업청 군수 사업",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [
+    "육군"
+   ],
+   "axes": [
+    "ram"
+   ],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [
+    "air"
+   ],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "높음",
+    "r": 6.0,
+    "dh": 2,
+    "rel": 6.0
    }
   },
   {
