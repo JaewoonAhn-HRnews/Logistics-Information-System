@@ -2,6 +2,125 @@
  "month": "2026-11",
  "articles": [
   {
+   "id": "db01875d9a97",
+   "date": "2026-11-29",
+   "ts": "2026-11-29T09:17",
+   "title": "美공군 '클라우드 원' 해킹…\"제어 영역까지 뚫렸다\"",
+   "source": "이데일리",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaTUtTk55VUk2S1B0cUJZQmgxRHVIWkNhXzM4aDVHeDRLdW81Zl9DM3V3TzdSd0RMV1NhOXlQTTY4WjNPSzYxNXB0d2dZYjBvX1NMdEItaVFPalMyWWswMkZNSHdZX1Voa2pVcG1VRHpKdF9JY0VJMkdpYlJBQjVFdA?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 4.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": null,
+   "q": "국방 군수 AI",
+   "cats": [
+    "sys"
+   ],
+   "kw": [
+    "클라우드"
+   ],
+   "ents": [
+    "공군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "lis"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 3.5,
+    "dh": 1,
+    "rel": 4.0
+   }
+  },
+  {
+   "id": "a609855dce31",
+   "date": "2026-11-29",
+   "ts": "2026-11-29T07:46",
+   "title": "Hackers got into the Air Force cloud computing system but critical parts not impacted",
+   "source": "WSVN",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYTZTa2Y2bnpDZ1NTOVBBU0pnREV0aThiaW0yVm9sVVYwY1Nub0FyUTlNako5XzZhZmpKM1R6R25CcmNLeUZYR1p5TDhLbDJGN2hGVEE1WU5Td2NUaDRfVjhlTXEzekZERXEwc2swcXhyNGoxZElhaThmT08ybjdVQjRFSnVmYkFaV3psMDJFSTFtVlBGU0ZhMVhDV0Z1Ul9JcWpvMVFlbkVGSUdUWDBwNnM3dnBYTUwy?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 4.5,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": null,
+   "q": "military logistics AI",
+   "cats": [
+    "sys",
+    "parts"
+   ],
+   "kw": [
+    "클라우드"
+   ],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "lis"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "낮음",
+    "r": 1,
+    "dh": 1,
+    "rel": 4.5
+   }
+  },
+  {
+   "id": "012260b1e419",
+   "date": "2026-11-29",
+   "ts": "2026-11-29T01:52",
+   "title": "Hackers allegedly compromised Cloud One, the U.S. Air Force platform that manages data about operations, personnel, and logistics",
+   "source": "Informat.ro",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTzVycDRVMGxlaUNtdUNDZW5lVGV4U1NxMUVyZkNwSWVGUWp0VEZnR1VQdVdreGYtaUljc1ZkemZreHplNTNlZ0R1dEozejhiWTVyeVhFd1hWbnhOR216T1dTbGhJd1BNWDVyYjN5aVoxT2pkSFpyN3Q3UDlIMHBvUEdnUzliRzZ6RFRDamQ2ekprdVhsenJEcFF2SEVTcHJ1?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 4.5,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": null,
+   "q": "military logistics AI",
+   "cats": [
+    "sys",
+    "log"
+   ],
+   "kw": [
+    "클라우드"
+   ],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "lis",
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 5,
+    "dh": 2,
+    "rel": 4.5
+   }
+  },
+  {
    "id": "de5b50686467",
    "date": "2026-11-29",
    "ts": "2026-11-29T00:30",
@@ -83,6 +202,45 @@
    }
   },
   {
+   "id": "35af5cb56234",
+   "date": "2026-11-28",
+   "ts": "2026-11-28T20:32",
+   "title": "Hackers Breach US Air Force Cloud One Platform, Raising Concerns Over Military Cybersecurity",
+   "source": "Tekedia",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZXJXSndETFJkSmltLW1ZaWZ2eFYyV3NiQzl5azhyRkVHY2Z5bFRlRUtxejlBQm5fRk9CWHduM1BrY1RWZWVCajZqTmZXNEQ3a0dKQUZWLXpKM2l0cHJwcGpYNzVtcUt5MTVhZnBjYUdQMnBqTkVNMkVHZ25xdWNvX3FUSFRWZjE3WV9JTnhiakctc0FkemRuOVdibkdqNHJqX1hCYWJab2xBSWhnb3lZeEpCRHNQbWc?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 4.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": null,
+   "q": "military supply chain artificial intelligence",
+   "cats": [
+    "sys"
+   ],
+   "kw": [
+    "클라우드"
+   ],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "lis",
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "낮음",
+    "r": 1,
+    "dh": 1,
+    "rel": 4.0
+   }
+  },
+  {
    "id": "11b5beb45463",
    "date": "2026-11-28",
    "ts": "2026-11-28T18:15",
@@ -92,7 +250,13 @@
    "lang": "en",
    "summary": "",
    "score": 4.0,
-   "also": [],
+   "also": [
+    {
+     "source": "Firstpost",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMzZtY21oR3YxYkZzU0N6QXZvUVRSWS15azZWaVZ5Q1RzMFpnalFadjFkVGRyWFdqQmRFMmV0cTJ3VXdGbUVJNkpjS0lJc0IySGIzaTByUHRqdkljeHZsWS1JdURoclIyeFM4aHRaU0diZGhSUWcxQjU0RWZFcjlIQTVVZU1wZUJVT2dzbWM1aHk4YUdzVGxzRGhDbGV0Q1hCb2QybjRMRVBGVFV2Z0J6X1pDSWtETXNaUHBzZUhSb3JmaGF1ckHSAcYBQVVfeXFMTjM2bWNtaEd2MWJGc1NDekF2b1FUUlkteWs2VmlWeUNUczBaZ2pRWnYxZFRkclhXakJkRTJldHEyd1V3Rm1FSTZKY0tJSXNCMkhiM2kwclB0anZJY3h2bFktSXVEaHJSMnhTOGh0WlNHYmRoUlFnMUI1NEVmRXI5SEE1VWVNcGVCVU9nc21jNWh5OGFHc1Rsc0RoQ2xldENYQm9kMm40TEVQRlRVdmdCel9aQ0lrRE1zWlBwc2VIUm9yZmhhdXJB?oc=5",
+     "title": "Hackers breach US Air Force’s Cloud One platform, disrupting military operations"
+    }
+   ],
    "origin": "rss",
    "src": "gnews",
    "hint": "etc",
@@ -122,6 +286,51 @@
    }
   },
   {
+   "id": "903d14d1d4c3",
+   "date": "2026-11-28",
+   "ts": "2026-11-28T14:16",
+   "title": "한화오션, 말레이시아 해군 함정 MRO 시장 진출 모색",
+   "source": "해사신문",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96eHByUnNTRVNpRGR6YllhWG9Nd19xWVphZjB1Sk9kLVo4cmQ2c2dUanFGX1lCSXh4cTFvcWhhSlNVRkpVa0xVb0oybVFnMUZhY3JGYlFRV0Vyam14ZzNpdUF4dmJ1Z3c0NDhJ?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 5.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": "kr",
+   "q": "후속군수지원 계약",
+   "cats": [
+    "mro",
+    "ind"
+   ],
+   "kw": [
+    "MRO"
+   ],
+   "ents": [
+    "해군",
+    "한화",
+    "한화오션"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [
+    "naval"
+   ],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 8.0,
+    "dh": 3,
+    "rel": 5.0
+   }
+  },
+  {
    "id": "517f06cab26e",
    "date": "2026-11-28",
    "ts": "2026-11-28T13:43",
@@ -136,6 +345,11 @@
      "source": "UG Diplomat",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxON1Z4M1RUUmJEUzlZQWNSaHVvNlJBNWxoQ3NYNjkybTBKT184Z2hTbzFHMnItajVWd0FLZEJxbURndU9Pcjl2TUxHaG8tcm9iWGszOVhHTWhLb1d6Y0wtRUk1bF93NzNFNVpUbWpqbWNrOFRhTUVEUTJ4Q2ZFaW54aGFQeTJCY1ItY0hjei1vdkRHZEFIQUs0NENWcG5YNXVv?oc=5",
      "title": "Hackers Breach US Air Force Cloud Platform, Exposing Sensitive Military Data"
+    },
+    {
+     "source": "UNITED24 Media",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVnVVSzczVW1ScDRoeUo4VEktUGZjeUJFWEVfM3MyQ2VLbUQwTnpCb3M1UWRPNkpaNFZoaXdoV0VnMVQzV3RMRjkwbEtSODVuY1BuQThxMFJtbnVhbHh3WldSOXF1TkNkVlM4QWEtM01xTjlsazB1c0Ztd0pvdEhGb1lick9HZGdLazhySHNDYzdyWC1jTnRPU056RVdyRVJGTGNobUhoNk1HZmhXcnNZVzktYl9DTVZLc0JKZ3lBdm9va21pYVZWQzNvc2REZFVMUnhqRDE1NV9QYmM?oc=5",
+     "title": "Hackers Breach US Air Force’s Flagship Cloud One Platform, Putting Sensitive Military Data at Risk"
     }
    ],
    "origin": "rss",
