@@ -2,6 +2,229 @@
  "month": "2026-11",
  "articles": [
   {
+   "id": "7c692d5a1a15",
+   "date": "2026-11-30",
+   "ts": "2026-11-30T22:56",
+   "title": "Effective Use of the Private Sector in Japan's Defense: An Integrated Framework for Contingency Readiness",
+   "source": "RAND",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5MZVZTX25lRlFEQkhBbW1NU25YRkhXUGhuNlIxb1IwT0lhOFNxZzV3QjE0QzVsY0d3WUtGM2RFM3dHYmw1d2pYRFNTUHFQXzRVV0RWbzFPVXp3VnlnUDRaX19tcDE3bmVM?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 4.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": "etc",
+   "q": "Japan Self-Defense Forces maintenance logistics",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "etc",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "B",
+    "lv": "중간",
+    "r": 4.5,
+    "dh": 1,
+    "rel": 4.0
+   }
+  },
+  {
+   "id": "22e518fe927a",
+   "date": "2026-11-30",
+   "ts": "2026-11-30T21:32",
+   "title": "DOE Workforce: Deferred Resignation Program Accounted for At Least $235 Million in Administrative Leave in 2025",
+   "source": "GAO 보고서",
+   "url": "https://www.gao.gov/products/gao-27-109239",
+   "lang": "en",
+   "summary": "What GAO Found Over 3,000 Department of Energy (DOE) employees participated in the Deferred Resignation Program (DRP) in calendar year 2025, according to DOE data. This program allowed certain federal employees to be temporarily placed on administrative leave, while retaining their pay and benefits in the interim, without performing job duties. About 19 percent of DOE’s workforce of nearly 16,000 at the time participated in the DRP. Participation",
+   "score": 3.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gao",
+   "hint": "us",
+   "q": "",
+   "cats": [
+    "mro",
+    "policy"
+   ],
+   "kw": [
+    "정비인력"
+   ],
+   "ents": [],
+   "axes": [
+    "manpower"
+   ],
+   "region": "us",
+   "domains": [
+    "lis"
+   ],
+   "kind": "policy",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 4.5,
+    "dh": 1,
+    "rel": 3.0
+   }
+  },
+  {
+   "id": "a008b672b7d5",
+   "date": "2026-11-30",
+   "ts": "2026-11-30T21:27",
+   "title": "DOD Fiscal Management: Clarifying Organizational Responsibilities and Authority Would Help Address Financial and Fraud Risks",
+   "source": "GAO 보고서",
+   "url": "https://www.gao.gov/products/gao-27-108941",
+   "lang": "en",
+   "summary": "What GAO Found Within the Department of Defense (DOD), the Office of the Under Secretary of Defense, Comptroller (Comptroller) leads financial and fraud risk management. However, GAO found limitations in management organizational structures and authority to provide long-term, department-wide leadership, affecting support for the warfighter and military readiness. Elements Needed for Successful Financial and Fraud Risk Management Financial managem",
+   "score": 6.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gao",
+   "hint": "us",
+   "q": "",
+   "cats": [
+    "ram",
+    "policy"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [
+    "미 국방부"
+   ],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "policy",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 8.5,
+    "dh": 1,
+    "rel": 6.0
+   }
+  },
+  {
+   "id": "3b8d044ed499",
+   "date": "2026-11-30",
+   "ts": "2026-11-30T18:36",
+   "title": "Pratt & Whitney Books $2.5B Navy Contract for F135 Engine Sustainment",
+   "source": "GovCon Wire",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdTQ5MnNVZkVudDJlR2RDTXBBczVLMlptLTNCaHZ0UXdicnZTOFpsdVNpZ1FRdjJSVk14NG1jZE5xMktJaGhGcktjTG1NLXAydW12Mi1Sc282UkJ6MlkzbzNzSVZPZ2hfTEdXUlBwYkxhOVVOY3hRZXVibU04aVp6VHVYZy1zZHM?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 3.5,
+   "also": [],
+   "origin": "rss",
+   "src": "govconwire",
+   "hint": "us",
+   "q": "",
+   "cats": [
+    "log",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 3.5,
+    "dh": 1,
+    "rel": 3.5
+   }
+  },
+  {
+   "id": "5ce77afd391e",
+   "date": "2026-11-30",
+   "ts": "2026-11-30T14:44",
+   "title": "네이버클라우드, AI로 해군 해양 작전 지원 추진 MOU",
+   "source": "뉴스핌",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1mZjhmdS1Iek1USW55MmRMSHdNNmhFOGNwelJVOWNoVzFZMlp4OWIwWEVabWIzSTk4MWNKMUFTQWU1dEJzWEFTOVNDVFRYaHFOaXhyTGk4c01VdnBS?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 6.0,
+   "also": [
+    {
+     "source": "서울경제TV",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9SWWx5aWtGSHVCUHpBY2J2VUdMcVYtOWg3dGxwTkZZMHZWOTJWQ0QzTFptdXE4Qkt3dDNoYm1haHJPc0tiN3NMVDEtbW9yQUF6U2g2UkpBSDFCNDQyQzl2OFZkckU?oc=5",
+     "title": "네이버클라우드, 해군 AX 지원…해양 작전·수색구조 고도화"
+    },
+    {
+     "source": "현대경제신문",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9kLWItRW1RYktOaHA3RVlZWE5GWGdNQVdURVFwQXRTRWJQSC04TERsRE1ZOG96am9jQWpTYjZnZzNBeVhncWMzT1ZQb2szY3E0YzZHSzZ1ZFpQLVVGenpxeDdhZ19haHVxYVgw0gFrQVVfeXFMT2QtYi1FbVFiS05ocDdFWVlYTkZYZ01BV1RFUXBBdFNFYlBILThMRGxETVk4b3pqb2NBalNiNmdnM0F5WGdxYzNPVlBvazNjcTRjNkdLNnVkWlAtVUZ6enF4N2FnX2FodXFhWDA?oc=5",
+     "title": "네이버클라우드, 해군 해양정보 통합에 AI 투입···국방 AX 확대"
+    },
+    {
+     "source": "테크월드",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vRXhxUE5zZF92UHBOZHJ5N3N0Rng1VVNFTGxYVk1PZUFtZ3pteThmbnAtNm0zSDVNRjM5V0xNMVg0Ukt3N0F2UWtiZkRFUkloN2I3cGtXRGFPZkxlUk54Z3JwdldvRk4y?oc=5",
+     "title": "네이버클라우드, 해군 해양정보에 AI 접목한다…작전·수색구조 지원"
+    },
+    {
+     "source": "월요신문",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4zM2dsazVlSGVrVUpPaXJzVkk1OGN4U3RTUE83cFdiMnlBdE5vWXM5NFFadjJrdW9qS1l1czNoVjlSWU1RNUpucFh1YjZPV2NXOTdKTGlOLU9OcVROdzhxVklXY1l2cUxfWWc?oc=5",
+     "title": "네이버클라우드, 해군 해양정보에 AI 접목...국방 AX 사업 확대"
+    }
+   ],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": null,
+   "q": "국방 AX 인공지능 전환",
+   "cats": [
+    "sys",
+    "ai",
+    "ind"
+   ],
+   "kw": [
+    "AI",
+    "클라우드"
+   ],
+   "ents": [
+    "해군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "lis"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 3.5,
+    "dh": 1,
+    "rel": 4.5
+   }
+  },
+  {
    "id": "b1f963c04317",
    "date": "2026-11-30",
    "ts": "2026-11-30T10:11",
@@ -10,12 +233,27 @@
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwc2lSQVFkWV9UNjE1R2ttcUFhTVRpb2s1M0tTaWZrcVpuQXI1RjMzaDVNQ3ctSE9HbzhqeVZmSnZZcjBPanRIdFcwZGJLbGZCN0YwVkNFSnkyQ3VMRktFOFhWbzU?oc=5",
    "lang": "ko",
    "summary": "",
-   "score": 4.5,
+   "score": 5.5,
    "also": [
     {
      "source": "한국경제",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UNTJkeW9jUWxFS1lJLUw5MmNpd2xaUW5jU3ZKa0w4bXpmT3M1TzByWEFCNnZOQVlBNkFoVGF1c1BZN3pzQmd3YlpRTWI3RGJxQi1wdl9yRE40QQ?oc=5",
      "title": "네이버클라우드, 해군 데이터에 AI 입힌다…작전·구조 지원"
+    },
+    {
+     "source": "매일경제",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE53TVlBR0FXczFyYUFRNHVvNEIyVXRzQzVNQ3FuQWFxMkVLNG9kdjEwVU85bWZsZzZDekxtUTM5N3dUSlVBYkE?oc=5",
+     "title": "“바다에 빠진 사람도 AI가 구한다”···네이버클라우드, 해군과 AX 맞손"
+    },
+    {
+     "source": "테크M",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WbkFpOFlqbFNTc2N4NlJFVVlRR01neEZNaVUzelI5U0VZem9NeGl2blZLb0NTdWVTeXBOYVZMLXkteFNyWXJmUlpGTWVuRkpSUEdRdVR1N2ZOdVRvV1FIOFYzeGFyUdIBakFVX3lxTE44Uy1vRGtZcHVteDY2UzZqNS1GWkxESExPbmpEX1RaUWxWTk5EUTN6QmRsbWlwTkpyd0Q5TkVPcWV1MlBPd3FOaEljODIyTUNPR2Q1S0Y1VmhpLTlnTjFOdjlxR1h1ODUzeGc?oc=5",
+     "title": "육군 이어 해군에도 AI 개발 인력 투입...네이버클라우드, 국방 사업 확대"
+    },
+    {
+     "source": "글로벌이코노믹",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9yQXd0WE9NUmJHZ2dhTzhGYm1JbXhqaVpMOUo0Wl84UFg2elRWbFQ0VlRPaVcxR3hLRm4zcm1qOHNObEplT19PX0JYWEpJUlJkdUd3eWRZVzRPcTNoQXdCRVV6TEVCV3I4R0h6d1pXaFpwRTdTWGYyODd3dHV2NVU?oc=5",
+     "title": "육군 이어 해군까지…네이버클라우드, 국방 AI 입지 넓힌다"
     }
    ],
    "origin": "rss",
@@ -58,7 +296,7 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oMjRlZGVEVnFBNmRrVVI0UG1CWUtZdE03TnNFREFUb3RMUGZKZWUzNUZSN1VzNWlOYUtfelZnLUN4Z3ZLZlc4X08yaGlUWkN1SUdsaHpyaVdsTnZ3UWk4NzRuelkxd2s?oc=5",
    "lang": "ko",
    "summary": "",
-   "score": 4.5,
+   "score": 5.0,
    "also": [
     {
      "source": "브릿지경제",
@@ -69,6 +307,21 @@
      "source": "전자신문",
      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1LSG5aWVRXQmRvQ3ZXS1d4bzEtZjhVdE93WnJvS0o3S2Q0elJPVXBGaERLS0lhTmJFdkVibE9ZajhtNVlaUUNuS1NNOXdaZw?oc=5",
      "title": "네이버클라우드, 해군 해양정보단·한남대와 협력…해군 해양정보에 AI 접목"
+    },
+    {
+     "source": "정보통신신문",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VVE54RHRjcE9pRy0yaXU2ZGF4bEwwYUZ3d3ktZ29sbDczM1YzWVB4bnlrbzBMa2hTYS1Ha3JDNjhGdjhGd3JpS3NsaDJ6UkNDOG91c0V2bF9iVHc0eHhYWHNDRGFSYnk50gFsQVVfeXFMTkRaLUM1aGpfd21EV3Q0ZHFjV21jZWlKN3d2V1V4aWRyZ29NNWcxSGZKbWp1Tl9MZXVPOVZZbTNfbDRnLV85bUJJS3RyTmczYkp6NTMyYmpiaGZoWVh5UUVmckoyeXRYVzZudXho?oc=5",
+     "title": "네이버클라우드, 해군 해양정보 AI로 통합…작전 판단·익수자 수색 지원"
+    },
+    {
+     "source": "포인트데일리",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5EUE5XY1BjWWlaYVpJZWNqWVo1RkxCeXIzaW9lLUYxX29jWXYtM3hXQXJ0bU15YlBneTBuMldLeWtwQy1tV2JlTTVreDNaZWFfNEJLaDM3bWtaZUFoNDNxNGYxVXZXSVpSM25xQTY5ME7SAXRBVV95cUxOZ3ZKSXdGZ3d0UmRLVkdDVVdxdFhSZC1NT3BYaDdncTZoMEQxcHQzQTBUY042S3YxakhCOUM2WmhHdFc1Z2NZejNla05VYVM0djZYTk11YW50NVQtV0hScmZQc3Q5ZUNDbUk2ZVNDc1lXcFdXYg?oc=5",
+     "title": "네이버클라우드, 해군 해양정보에 AI 접목"
+    },
+    {
+     "source": "NAVERCorp.",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBFYTBHc3NNNnJmbUpCaGFnVjdQTEl3Y3IzUG15OFRnMWZoTnIwazBrZl9rNVJWVEpSTnUtTUdMZFNvWEZwbUVmRUxFb3FKRXE4Ym9fd1ZqRDk5Nm5JeDdMbnhEai1ZQkNPMk9nWGtGaDFLZw?oc=5",
+     "title": "네이버클라우드, 해군 해양정보에 AI 접목…작전 지원에서 수색구조까지 AX 추진"
     }
    ],
    "origin": "rss",
@@ -103,6 +356,187 @@
    }
   },
   {
+   "id": "ed7c85be34d2",
+   "date": "2026-11-30",
+   "ts": "2026-11-30T09:00",
+   "title": "Cecil M Harden Mowing And Maintenance Services",
+   "source": "SAM.gov · Dept Of The Army",
+   "url": "https://sam.gov/workspace/contract/opp/e89570cc0b364b6ea6cf8b5b28b4754d/view",
+   "lang": "en",
+   "summary": "Solicitation · W912QR27QA002 · DEPT OF THE ARMY > US ARMY CORPS OF ENGINEERS · 마감 2026-12-18",
+   "score": 2.5,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "mro"
+   ],
+   "kw": [],
+   "ents": [
+    "미 육군"
+   ],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5.5,
+    "dh": 1,
+    "rel": 2.5
+   }
+  },
+  {
+   "id": "dd450c9088f4",
+   "date": "2026-11-30",
+   "ts": "2026-11-30T09:00",
+   "title": "Uss Jackson (Lcs 6) Fy28 Docking Selected Restricted Availability (Dsra) And Uss Montgomery (Lcs 8) Fy28 Docking Selected Restricted Availability (Dsra)",
+   "source": "SAM.gov · Dept Of The Navy",
+   "url": "https://sam.gov/workspace/contract/opp/e5d53bd794da48d7b45f71c1c803589a/view",
+   "lang": "en",
+   "summary": "Sources Sought · N6117727R5009 · DEPT OF THE NAVY > NAVSEA · 마감 2026-12-17",
+   "score": 4.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "신뢰도·가용도"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 0,
+    "rel": 4.0
+   }
+  },
+  {
+   "id": "a70addb3f99b",
+   "date": "2026-11-30",
+   "ts": "2026-11-30T09:00",
+   "title": "B-1B Power Take-Off (Pto) Shaft Ball Socket Housing Spares",
+   "source": "SAM.gov · Dept Of The Air Force",
+   "url": "https://sam.gov/workspace/contract/opp/a12488d6af0b4e76b74726486fc7832d/view",
+   "lang": "en",
+   "summary": "Sources Sought · B-1B_PowerTake-Off_Shaft_BallSocket_Housing_Spares · DEPT OF THE AIR FORCE > AIR FORCE MATERIEL COMMAND · 마감 2026-12-15",
+   "score": 1.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "fcst"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 1,
+    "rel": 1.0
+   }
+  },
+  {
+   "id": "76e20f492d9f",
+   "date": "2026-11-30",
+   "ts": "2026-11-30T09:00",
+   "title": "Request For Information For Military Sealift Command (Msc) Information Technology Afloat/Ashore Operations And Sustainment (Itaos)",
+   "source": "SAM.gov · Dept Of The Navy",
+   "url": "https://sam.gov/workspace/contract/opp/2fed7560b3634cba8fe4b77844dcbbf2/view",
+   "lang": "en",
+   "summary": "Sources Sought · N102A27RFI0001 · DEPT OF THE NAVY > MSC · 마감 2026-12-21",
+   "score": 4.5,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "log"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 5,
+    "dh": 1,
+    "rel": 4.5
+   }
+  },
+  {
+   "id": "2c65d4a7350b",
+   "date": "2026-11-30",
+   "ts": "2026-11-30T09:00",
+   "title": "Total Ship Readiness Assessment",
+   "source": "SAM.gov · Dept Of The Navy",
+   "url": "https://sam.gov/workspace/contract/opp/25ce7669d4034cac95a508876a8bf872/view",
+   "lang": "en",
+   "summary": "Sources Sought · SOURCES_SOUGHT_FY27_TSRA · DEPT OF THE NAVY > NAVSEA · 마감 2026-12-11",
+   "score": 4.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 5,
+    "dh": 2,
+    "rel": 4.0
+   }
+  },
+  {
    "id": "5198d063c1a3",
    "date": "2026-11-30",
    "ts": "2026-11-30T02:11",
@@ -111,7 +545,7 @@
    "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
    "lang": "ko",
    "summary": "국내 조달계획 · 국방부근무지원단 · 구매 · 수의계약 · 발주예정 2026.12 · 공고중 · 판단번호 50729",
-   "score": 4.0,
+   "score": 5.5,
    "also": [],
    "origin": "api",
    "src": "d2b-api",
@@ -277,6 +711,11 @@
     {
      "source": "ABC7 Bay Area",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSS0xM1pvX2piZDZCQjhXTGlpb3VtLUVUZTdlRWtEZzY2b3pNWEh5RE1nOXRzZEJncXRJU2pZd0lsUGpWOTZtYmg2cFhsVWx3OFBDRENsM0JPM3ZyR2FWdW00dDVBbVFHb0ZRS1I4emtTbU9qZmNYajQ0VmFRZnNQY2YwWFJJajNCb0tFVUZ5ZkNfQ2JPUEtJVDhlT3FVaDlVUzBLc0Jldk1NZ0lpc0IzYVFB0gGyAUFVX3lxTE9JLTEzWm9famJkNkJCOFdMaWlvdW0tRVRlN2VFa0RnNjZvek1YSHlETWc5dHNkQmdxdElTall3SWxQalY5Nm1iaDZwWGxVbHc4UENEQ2wzQk8zdnJHYVZ1bTR0NUFtUUdvRlFLUjh6a1NtT2pmY1hqNDRWYVFmc1BjZjBYUklqM0JvS0VVRnlmQ19DYk9QS0lUOGVPcVVoOVVTMEtzQmV2TU1nSWlzQjNhUUE?oc=5",
+     "title": "Hackers got into the Air Force Cloud One computing system but critical parts not impacted"
+    },
+    {
+     "source": "ABC7 Los Angeles",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdngzMkJGWGlUQm1XakdNSEFqWVo5RGlCMlE3WkY5dVFoZnY0RjA0RkJBUzcxVURzeGo1NTRxbklaSFI2aW5UcHJFclliNXpQN21OS0JLUW1RQ2FFRzVacUZycTh4b0M5Sk84TGJ3c09BWDRpRXJBNTdXLXBSRDd1WFV3Wi12RWgzazFTWUdJSG5ES2c3dnpDMGllaXFsXzhhS2poZGJGTdIBrAFBVV95cUxNLVJYeEUwUmpZRHp0blBxUXdaSG9Na2piOFhWQW92NVlNcElRcjB0cF9SVUxHRTZRWmdVb3ZkVVlCamM1a210Wjh1WTNpckRXd2tnWE5wRjlJRWhNcXIyTUhET01kQjU3eXZ6QnZySTNpNkJFRDlfQUJ5QUFoMjdiRVBBQi15U1hGTVh0SUxTOXFsalFjVGR1SVdqcXBSMWx2Mzc4NEtsUmltOC10?oc=5",
      "title": "Hackers got into the Air Force Cloud One computing system but critical parts not impacted"
     }
    ],

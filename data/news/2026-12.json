@@ -1,0 +1,297 @@
+{
+ "month": "2026-12",
+ "articles": [
+  {
+   "id": "1e41e55e3ef0",
+   "date": "2026-12-01",
+   "ts": "2026-12-01T06:41",
+   "title": "[조달계획] 27~28-F-창공2 SW 유지보수",
+   "source": "국방전자조달(D2B) · 국군재정관리단",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 국군재정관리단 · 용역 · 협상에의한계약(전자) · 발주예정 2027.01 · 조달판단중 · 판단번호 51096",
+   "score": 0.0,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "kr",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 6.0,
+    "dh": 0,
+    "rel": 0.0
+   }
+  },
+  {
+   "id": "ae433660ae91",
+   "date": "2026-12-01",
+   "ts": "2026-12-01T06:41",
+   "title": "[조달계획] 27년도 M-MOOC 방송장비 유지보수 용역",
+   "source": "국방전자조달(D2B) · 합동군사대학교",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 합동군사대학교 · 용역 · 제한경쟁 · 발주예정 2026.12 · 조달판단중 · 판단번호 51786",
+   "score": 0.0,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "policy"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "kr",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 0,
+    "rel": 0.0
+   }
+  },
+  {
+   "id": "62ee4d9d2f37",
+   "date": "2026-12-01",
+   "ts": "2026-12-01T06:41",
+   "title": "[조달계획] 2026년도 4분기 2차 전산(프린터) 소모품 구매",
+   "source": "국방전자조달(D2B) · 방위사업청(운영지원과)",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 방위사업청(운영지원과) · 구매 · 제한경쟁 · 발주예정 2026.12 · 공고중 · 판단번호 51078",
+   "score": 2.5,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "sys",
+    "policy"
+   ],
+   "kw": [],
+   "ents": [
+    "방위사업청"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "lis"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 6.0,
+    "dh": 1,
+    "rel": 2.5
+   }
+  },
+  {
+   "id": "223e11ad8219",
+   "date": "2026-12-01",
+   "ts": "2026-12-01T06:41",
+   "title": "[조달계획] 27-29-F-MCRC HW 유지보수",
+   "source": "국방전자조달(D2B) · 국군재정관리단",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 국군재정관리단 · 용역 · 제한경쟁 · 발주예정 2026.12 · 조달판단중 · 판단번호 50905",
+   "score": 0.0,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "policy"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "kr",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 6.0,
+    "dh": 0,
+    "rel": 0.0
+   }
+  },
+  {
+   "id": "c1c9d59b2406",
+   "date": "2026-12-01",
+   "ts": "2026-12-01T06:41",
+   "title": "[조달계획] 27-F-국지계기절차 및 비행안전 고도화체게 유지보수",
+   "source": "국방전자조달(D2B) · 국군재정관리단",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 국군재정관리단 · 용역 · 2단계경쟁(동시) · 발주예정 2026.12 · 조달판단중 · 판단번호 50875",
+   "score": 0.0,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "policy"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "kr",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 6.0,
+    "dh": 0,
+    "rel": 0.0
+   }
+  },
+  {
+   "id": "a15155b02422",
+   "date": "2026-12-01",
+   "ts": "2026-12-01T06:41",
+   "title": "[조달계획] 일반공구류(230mm급다련장 유도탄 창정비용)",
+   "source": "국방전자조달(D2B) · 화력총괄계약팀",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 화력총괄계약팀 · 구매 · 제한경쟁 · 발주예정 2026.12 · 원가계산중 · 판단번호 2310",
+   "score": 2.0,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "mro",
+    "policy",
+    "ind"
+   ],
+   "kw": [
+    "창정비"
+   ],
+   "ents": [],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [
+    "ground"
+   ],
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 5,
+    "dh": 2,
+    "rel": 2.0
+   }
+  },
+  {
+   "id": "c8cc62a9a00a",
+   "date": "2026-12-01",
+   "ts": "2026-12-01T04:15",
+   "title": "Pollard bears down on British frigate timetable",
+   "source": "UK Defence Journal",
+   "url": "https://ukdefencejournal.org.uk/pollard-bears-down-on-british-frigate-timetable/",
+   "lang": "en",
+   "summary": "Minister for Defence Readiness and Industry Luke Pollard told MPs he is bearing down on the Type 26 and Type 31 frigate timetables with BAE Systems and Babcock. The post Pollard bears down on British frigate timetable first appeared on UK Defence Journal .",
+   "score": 4.0,
+   "also": [],
+   "origin": "rss",
+   "src": "ukdj",
+   "hint": "eu",
+   "q": "",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "eu",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [
+    "naval"
+   ],
+   "conf": {
+    "src": "B",
+    "lv": "중간",
+    "r": 12.5,
+    "dh": 2,
+    "rel": 4.0
+   }
+  },
+  {
+   "id": "a16e16fa84d9",
+   "date": "2026-12-01",
+   "ts": "2026-12-01T02:47",
+   "title": "UK pumps extra $2.9B into troubled Ajax program, clears leaders of hiding safety problems",
+   "source": "Breaking Defense",
+   "url": "https://breakingdefense.com/2026/11/uk-pumps-extra-2-9b-into-troubled-ajax-program-clears-leaders-of-hiding-safety-problems/",
+   "lang": "en",
+   "summary": "The Simcock Review “found no evidence that leaders knowingly or consciously concealed safety concerns from Ministers or senior management,” said Luke Pollard, UK Minister for Defense Readiness and Industry.",
+   "score": 4.0,
+   "also": [],
+   "origin": "rss",
+   "src": "breakingdefense",
+   "hint": "us",
+   "q": "",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "conf": {
+    "src": "B",
+    "lv": "낮음",
+    "r": 0.5,
+    "dh": 1,
+    "rel": 4.0
+   }
+  }
+ ]
+}
