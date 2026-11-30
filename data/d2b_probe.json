@@ -1,29 +1,13 @@
 {
- "at": "2026-11-30 02:11",
+ "at": "2026-11-30 11:57",
  "base": "https://apis.data.go.kr/1690000/PrcurePlanInfoService",
  "ops": {
   "getDmstcPrcurePlanList": {
    "ok": true,
    "code": "00",
    "n": 100,
-   "head": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><beffatStndrdOthbcAt>미공개</beffatStndrdOthbcAt><bidMth>총액제</bidMth><budgetAmount>228440182091</budgetAmount><cntrctMth>수의계약</cntrctMth><dcsNo>0220</dcsNo><demandYear>2026</demandYear><excutTy>제조</excutTy><orderP",
+   "head": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><beffatStndrdOthbcAt>공개</beffatStndrdOthbcAt><bidMth>총액제</bidMth><budgetAmount>35000009</budgetAmount><cntrctMth>협상에의한계약(서류)</cntrctMth><dcsNo>1204</dcsNo><demandYear>2026</demandYear><excutTy>용역</excut",
    "sample": [
-    {
-     "beffatStndrdOthbcAt": "미공개",
-     "bidMth": "총액제",
-     "budgetAmount": "228440182091",
-     "cntrctMth": "수의계약",
-     "dcsNo": "0220",
-     "demandYear": "2026",
-     "excutTy": "제조",
-     "orderPrearngeMt": "202612",
-     "ornt": "기동총괄계약팀",
-     "orntCode": "EKA",
-     "progrsSttus": "조달판단중",
-     "progrsSttusCode": "19",
-     "reprsntPrdlstNm": "K1E1전차 성능개량(K!E2전차) 1차양산",
-     "spcifyPrcureAt": "N"
-    },
     {
      "beffatStndrdOthbcAt": "공개",
      "bidMth": "총액제",
@@ -43,17 +27,33 @@
     {
      "beffatStndrdOthbcAt": "미공개",
      "bidMth": "총액제",
-     "budgetAmount": "44000000",
-     "cntrctMth": "수의계약",
-     "dcsNo": "51350",
+     "budgetAmount": "451840000",
+     "cntrctMth": "제한경쟁",
+     "dcsNo": "49851",
      "demandYear": "2026",
-     "excutTy": "구매",
+     "excutTy": "용역",
      "orderPrearngeMt": "202612",
-     "ornt": "육군본부",
-     "orntCode": "LCG",
+     "ornt": "4284부대",
+     "orntCode": "MCM",
      "progrsSttus": "공고중",
      "progrsSttusCode": "24",
-     "reprsntPrdlstNm": "26-육-322 '26년 군사경찰 사고예방 VR기기 구매",
+     "reprsntPrdlstNm": "제4284부대 EMP 000 시험 용역",
+     "spcifyPrcureAt": "N"
+    },
+    {
+     "beffatStndrdOthbcAt": "미공개",
+     "bidMth": "총액제",
+     "budgetAmount": "228440182091",
+     "cntrctMth": "수의계약",
+     "dcsNo": "0220",
+     "demandYear": "2026",
+     "excutTy": "제조",
+     "orderPrearngeMt": "202612",
+     "ornt": "기동총괄계약팀",
+     "orntCode": "EKA",
+     "progrsSttus": "원가계산중",
+     "progrsSttusCode": "26",
+     "reprsntPrdlstNm": "K1E1전차 성능개량(K!E2전차) 1차양산",
      "spcifyPrcureAt": "N"
     }
    ]

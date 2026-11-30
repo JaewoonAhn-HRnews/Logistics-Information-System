@@ -2,6 +2,107 @@
  "month": "2026-11",
  "articles": [
   {
+   "id": "b1f963c04317",
+   "date": "2026-11-30",
+   "ts": "2026-11-30T10:11",
+   "title": "네이버클라우드, 해군과 맞손…국방 분야 AI 사업 확대",
+   "source": "매일일보",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwc2lSQVFkWV9UNjE1R2ttcUFhTVRpb2s1M0tTaWZrcVpuQXI1RjMzaDVNQ3ctSE9HbzhqeVZmSnZZcjBPanRIdFcwZGJLbGZCN0YwVkNFSnkyQ3VMRktFOFhWbzU?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 4.5,
+   "also": [
+    {
+     "source": "한국경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UNTJkeW9jUWxFS1lJLUw5MmNpd2xaUW5jU3ZKa0w4bXpmT3M1TzByWEFCNnZOQVlBNkFoVGF1c1BZN3pzQmd3YlpRTWI3RGJxQi1wdl9yRE40QQ?oc=5",
+     "title": "네이버클라우드, 해군 데이터에 AI 입힌다…작전·구조 지원"
+    }
+   ],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": null,
+   "q": "국방 정비 인공지능",
+   "cats": [
+    "sys",
+    "ai"
+   ],
+   "kw": [
+    "AI",
+    "클라우드"
+   ],
+   "ents": [
+    "해군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "lis"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 3.5,
+    "dh": 1,
+    "rel": 4.5
+   }
+  },
+  {
+   "id": "f494bce4bc32",
+   "date": "2026-11-30",
+   "ts": "2026-11-30T09:45",
+   "title": "네이버클라우드, 해군 해양정보에 AI 접목…작전 의사결정부터 조난자 수색구조까지",
+   "source": "인공지능신문",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oMjRlZGVEVnFBNmRrVVI0UG1CWUtZdE03TnNFREFUb3RMUGZKZWUzNUZSN1VzNWlOYUtfelZnLUN4Z3ZLZlc4X08yaGlUWkN1SUdsaHpyaVdsTnZ3UWk4NzRuelkxd2s?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 4.5,
+   "also": [
+    {
+     "source": "브릿지경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vUG1wcEtyV1V6d1VyeG16a1QtUjdjWHk3OUd0SGVKZVJ3MWdrR2N3Z3IyZjYzZ0tkUDU2Q251ZFE0dzVtYVQ3T1BlM0hSeHAzdmE5a1RSemt3QQ?oc=5",
+     "title": "네이버클라우드, 해군 해양정보단과 협력⋯해양 작전·수색구조 지원"
+    },
+    {
+     "source": "전자신문",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1LSG5aWVRXQmRvQ3ZXS1d4bzEtZjhVdE93WnJvS0o3S2Q0elJPVXBGaERLS0lhTmJFdkVibE9ZajhtNVlaUUNuS1NNOXdaZw?oc=5",
+     "title": "네이버클라우드, 해군 해양정보단·한남대와 협력…해군 해양정보에 AI 접목"
+    }
+   ],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": null,
+   "q": "국방 AX 인공지능 전환",
+   "cats": [
+    "sys",
+    "ai"
+   ],
+   "kw": [
+    "AI",
+    "클라우드"
+   ],
+   "ents": [
+    "해군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "lis"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 3.5,
+    "dh": 1,
+    "rel": 4.5
+   }
+  },
+  {
    "id": "5198d063c1a3",
    "date": "2026-11-30",
    "ts": "2026-11-30T02:11",
@@ -40,6 +141,44 @@
     "src": "A",
     "lv": "중간",
     "r": 6.0,
+    "dh": 1,
+    "rel": 4.0
+   }
+  },
+  {
+   "id": "251cef4c94de",
+   "date": "2026-11-30",
+   "ts": "2026-11-30T02:00",
+   "title": "US Air Force Cloud One hacked: Critical military systems remain safe",
+   "source": "Jang",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQR2Z2VlBZLTRjb1FyeFFQWFc2clJhamVlM3BFbzZGa3NPMUdqdTlyaFFpSXVmLU5LeTlhaUk5U1RQZzh4WEx3SEgtSXJFOTgxOEk1TmxmeWszZVg4cWljODJ4U2NFVTBVSWJNUkttQzR0c3VnUUpZdDRqMndPYktMVEpvdmc5M2NJMTFmVERhQXh2by1nOEZ2cHQwbzhkWjFGNktr?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 4.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": null,
+   "q": "aircraft readiness maintenance data military",
+   "cats": [
+    "sys"
+   ],
+   "kw": [
+    "클라우드"
+   ],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "lis"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "낮음",
+    "r": 1,
     "dh": 1,
     "rel": 4.0
    }
