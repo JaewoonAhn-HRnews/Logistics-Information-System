@@ -1,5 +1,5 @@
 {
- "at": "2026-12-01 06:41",
+ "at": "2026-12-01 19:10",
  "base": "https://apis.data.go.kr/1690000/PrcurePlanInfoService",
  "ops": {
   "getDmstcPrcurePlanList": {
@@ -26,33 +26,32 @@
     {
      "beffatStndrdOthbcAt": "미공개",
      "bidMth": "총액제",
-     "budgetAmount": "3097000",
+     "budgetAmount": "20920000",
      "cntrctMth": "수의계약",
-     "dcsNo": "51858",
+     "dcsNo": "52102",
      "demandYear": "2026",
      "excutTy": "구매",
      "orderPrearngeMt": "202612",
-     "ornt": "제32보병사단",
-     "orntCode": "LKD",
-     "progrsSttus": "계약완료",
-     "progrsSttusCode": "35",
-     "reprsntPrdlstNm": "'26년 취사기구 구매(성구미소초)",
+     "ornt": "39정찰비행단",
+     "orntCode": "HAE",
+     "progrsSttus": "조달판단완료",
+     "progrsSttusCode": "22",
+     "reprsntPrdlstNm": "26-112 냉난방기등 4 종 구매",
      "spcifyPrcureAt": "N"
     },
     {
      "beffatStndrdOthbcAt": "미공개",
      "bidMth": "총액제",
-     "budgetAmount": "810000",
      "cntrctMth": "수의계약",
-     "dcsNo": "51857",
+     "dcsNo": "52031",
      "demandYear": "2026",
      "excutTy": "구매",
      "orderPrearngeMt": "202612",
-     "ornt": "제32보병사단",
-     "orntCode": "LKD",
-     "progrsSttus": "계약완료",
-     "progrsSttusCode": "35",
-     "reprsntPrdlstNm": "'26년 정비피복 구매(보수대, 방한작업복)",
+     "ornt": "39정찰비행단",
+     "orntCode": "HAE",
+     "progrsSttus": "조달판단중",
+     "progrsSttusCode": "19",
+     "reprsntPrdlstNm": "26-109 판넬 어셈블리 프론트 코너,우측 1종",
      "spcifyPrcureAt": "N"
     }
    ]
@@ -133,15 +132,15 @@
   "getFcltyPrcurePlanList": {
    "ok": true,
    "code": "00",
-   "n": 5,
-   "head": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><bidMth>총액제</bidMth><budgetAmount>0</budgetAmount><cntrctMth>제한경쟁</cntrctMth><cntrwkNm>26-A-00부대 시설공사(1546)</cntrwkNm><cntrwkNo>2026-20075</cntrwkNo><cntrwkSe>일반공사</cntrwkSe><orderPrearngeMt>202612</o",
+   "n": 100,
+   "head": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><bidMth>총액제</bidMth><budgetAmount>0</budgetAmount><cntrctMth>일반경쟁</cntrctMth><cntrwkNm>26-A-00부대 전기공사(1627)</cntrwkNm><cntrwkNo>2026-20214</cntrwkNo><cntrwkSe>일반공사</cntrwkSe><orderPrearngeMt>202612</o",
    "sample": [
     {
      "bidMth": "총액제",
      "budgetAmount": "0",
-     "cntrctMth": "제한경쟁",
-     "cntrwkNm": "26-A-00부대 시설공사(1546)",
-     "cntrwkNo": "2026-20075",
+     "cntrctMth": "일반경쟁",
+     "cntrwkNm": "26-A-00부대 전기공사(1627)",
+     "cntrwkNo": "2026-20214",
      "cntrwkSe": "일반공사",
      "orderPrearngeMt": "202612",
      "ornt": "국군재정관리단",
@@ -151,9 +150,9 @@
     {
      "bidMth": "총액제",
      "budgetAmount": "0",
-     "cntrctMth": "수의계약",
-     "cntrwkNm": "26-A-00부대 건설폐기물처리용역(A327)",
-     "cntrwkNo": "2026-20056",
+     "cntrctMth": "일반경쟁",
+     "cntrwkNm": "26-A-00부대 건설폐기물처리용역(A363)",
+     "cntrwkNo": "2026-20215",
      "cntrwkSe": "폐기물 용역",
      "orderPrearngeMt": "202612",
      "ornt": "국군재정관리단",
@@ -162,15 +161,15 @@
     },
     {
      "bidMth": "총액제",
-     "budgetAmount": "50000000",
+     "budgetAmount": "0",
      "cntrctMth": "일반경쟁",
-     "cntrwkNm": "00학교 실내전투체력단련시설 신축 설계VE용역",
-     "cntrwkNo": "2026-19283",
-     "cntrwkSe": "설계용역",
+     "cntrwkNm": "26-A-00부대 건설사업관리용역(A452)",
+     "cntrwkNo": "2026-20104",
+     "cntrwkSe": "기타용역",
      "orderPrearngeMt": "202612",
-     "ornt": "해군사관학교",
-     "orntCode": "SCL",
-     "progrsSttus": "공고확정"
+     "ornt": "국군재정관리단",
+     "orntCode": "UMM",
+     "progrsSttus": "집행계획"
     }
    ]
   }

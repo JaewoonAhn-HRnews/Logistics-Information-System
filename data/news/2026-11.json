@@ -254,6 +254,11 @@
      "source": "글로벌이코노믹",
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9yQXd0WE9NUmJHZ2dhTzhGYm1JbXhqaVpMOUo0Wl84UFg2elRWbFQ0VlRPaVcxR3hLRm4zcm1qOHNObEplT19PX0JYWEpJUlJkdUd3eWRZVzRPcTNoQXdCRVV6TEVCV3I4R0h6d1pXaFpwRTdTWGYyODd3dHV2NVU?oc=5",
      "title": "육군 이어 해군까지…네이버클라우드, 국방 AI 입지 넓힌다"
+    },
+    {
+     "source": "포인트경제",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ubmQ0U3VJQV9HNlFxczNIRXZNY1FQLXIzZWxVTlZlN2k3THp3Z29GeUt2aXVYOHlrVFk1SVd3REI3QWtobllHSHJxMThYOHZGM3kwcF9WbWRnT2FweVJYMVhPYXMzNnNuLXc?oc=5",
+     "title": "네이버클라우드, 해군 해양 데이터 AI 분석 추진…국방 전 영역 협력 확대"
     }
    ],
    "origin": "rss",
@@ -296,7 +301,7 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oMjRlZGVEVnFBNmRrVVI0UG1CWUtZdE03TnNFREFUb3RMUGZKZWUzNUZSN1VzNWlOYUtfelZnLUN4Z3ZLZlc4X08yaGlUWkN1SUdsaHpyaVdsTnZ3UWk4NzRuelkxd2s?oc=5",
    "lang": "ko",
    "summary": "",
-   "score": 5.0,
+   "score": 4.5,
    "also": [
     {
      "source": "브릿지경제",
@@ -537,6 +542,45 @@
    }
   },
   {
+   "id": "eac01c0e430f",
+   "date": "2026-11-30",
+   "ts": "2026-11-30T09:00",
+   "title": "Overhaul B-1 Electro-Mechanical Actuators",
+   "source": "SAM.gov · Dept Of The Air Force",
+   "url": "https://sam.gov/workspace/contract/opp/cdadcb835b854efb8d74b33ca742b4ae/view",
+   "lang": "en",
+   "summary": "Solicitation · FA811827RB001 · DEPT OF THE AIR FORCE > AIR FORCE MATERIEL COMMAND · 마감 2026-12-11",
+   "score": 3.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "mro"
+   ],
+   "kw": [
+    "MRO"
+   ],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [
+    "air"
+   ],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 1,
+    "rel": 3.0
+   }
+  },
+  {
    "id": "5198d063c1a3",
    "date": "2026-11-30",
    "ts": "2026-11-30T02:11",
@@ -545,7 +589,7 @@
    "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
    "lang": "ko",
    "summary": "국내 조달계획 · 국방부근무지원단 · 구매 · 수의계약 · 발주예정 2026.12 · 공고중 · 판단번호 50729",
-   "score": 5.5,
+   "score": 4.0,
    "also": [],
    "origin": "api",
    "src": "d2b-api",
@@ -716,6 +760,11 @@
     {
      "source": "ABC7 Los Angeles",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdngzMkJGWGlUQm1XakdNSEFqWVo5RGlCMlE3WkY5dVFoZnY0RjA0RkJBUzcxVURzeGo1NTRxbklaSFI2aW5UcHJFclliNXpQN21OS0JLUW1RQ2FFRzVacUZycTh4b0M5Sk84TGJ3c09BWDRpRXJBNTdXLXBSRDd1WFV3Wi12RWgzazFTWUdJSG5ES2c3dnpDMGllaXFsXzhhS2poZGJGTdIBrAFBVV95cUxNLVJYeEUwUmpZRHp0blBxUXdaSG9Na2piOFhWQW92NVlNcElRcjB0cF9SVUxHRTZRWmdVb3ZkVVlCamM1a210Wjh1WTNpckRXd2tnWE5wRjlJRWhNcXIyTUhET01kQjU3eXZ6QnZySTNpNkJFRDlfQUJ5QUFoMjdiRVBBQi15U1hGTVh0SUxTOXFsalFjVGR1SVdqcXBSMWx2Mzc4NEtsUmltOC10?oc=5",
+     "title": "Hackers got into the Air Force Cloud One computing system but critical parts not impacted"
+    },
+    {
+     "source": "ABC7 New York",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeTFkWjc2aGYtb1dGdUVkT2dOZWlNZTZGX0JLOEJ4TnB1VlVLRC15ZFNSbE5hc19OYkVJajVwdzdGUzNIT0o2Y2NkWVlzNGFSV3NQMHk5Yjk3X1JHd2g5MmhNc3l4MzRtSEFQbTFOZDFqQjNmeWhHMDhya2RpX1NLbFd5OGwyNDJMZ2pKaGEycGFzYy0taHNhS3pmVHZHc2ZYaFQ2RFU5WW5lLWN0c2hJ0gGvAUFVX3lxTFB5MWRaNzZoZi1vV0Z1RWRPZ05laU1lNkZfQks4QnhOcHVWVUtELXlkU1JsTmFzX05iRUlqNXB3N0ZTM0hPSjZjY2RZWXM0YVJXc1AweTliOTdfUkd3aDkyaE1zeXgzNG1IQVBtMU5kMWpCM2Z5aEcwOHJrZGlfU0tsV3k4bDI0MkxnakpoYTJwYXNjLS1oc2FLemZUdkdzZlhoVDZEVTlZbmUtY3RzaEk?oc=5",
      "title": "Hackers got into the Air Force Cloud One computing system but critical parts not impacted"
     }
    ],

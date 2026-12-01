@@ -2,6 +2,488 @@
  "month": "2026-12",
  "articles": [
   {
+   "id": "20dfd815f50b",
+   "date": "2026-12-01",
+   "ts": "2026-12-01T19:10",
+   "title": "[조달계획] 26-공병대대 제설기, 트럭장착 외주정비",
+   "source": "국방전자조달(D2B) · 공군사관학교",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 공군사관학교 · 용역 · 수의계약 · 발주예정 2026.12 · 조달판단완료 · 판단번호 52117",
+   "score": 2.5,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "mro",
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [
+    "공군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 6.0,
+    "dh": 1,
+    "rel": 2.5
+   }
+  },
+  {
+   "id": "72b100904328",
+   "date": "2026-12-01",
+   "ts": "2026-12-01T19:10",
+   "title": "[조달계획] (26-254) 정비용작업대",
+   "source": "국방전자조달(D2B) · 공군제5공중기동비행단",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 공군제5공중기동비행단 · 구매 · 수의계약 · 발주예정 2026.12 · 조달판단완료 · 판단번호 52089",
+   "score": 2.5,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "mro",
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [
+    "공군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 6.0,
+    "dh": 1,
+    "rel": 2.5
+   }
+  },
+  {
+   "id": "8abedbd144a9",
+   "date": "2026-12-01",
+   "ts": "2026-12-01T19:10",
+   "title": "[조달계획] (조달 26-4-195) 소방용 트럭 외주정비",
+   "source": "국방전자조달(D2B) · 제3훈련비행단",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 제3훈련비행단 · 용역 · 수의계약 · 발주예정 2026.12 · 조달판단중 · 판단번호 51939",
+   "score": 1.5,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "mro",
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 1,
+    "rel": 1.5
+   }
+  },
+  {
+   "id": "7d1f61c7fa25",
+   "date": "2026-12-01",
+   "ts": "2026-12-01T19:10",
+   "title": "[조달계획] 26-200 정비사 점검복 3종",
+   "source": "국방전자조달(D2B) · 공군제1전투비행단",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 공군제1전투비행단 · 구매 · 수의계약 · 발주예정 2026.12 · 조달판단완료 · 판단번호 51871",
+   "score": 5.0,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "mro",
+    "policy",
+    "ind"
+   ],
+   "kw": [
+    "정비인력"
+   ],
+   "ents": [
+    "공군"
+   ],
+   "axes": [
+    "manpower"
+   ],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 6.0,
+    "dh": 1,
+    "rel": 5.0
+   }
+  },
+  {
+   "id": "c38e99b52048",
+   "date": "2026-12-01",
+   "ts": "2026-12-01T19:10",
+   "title": "[조달계획] 26-11-311 정비사 동계 지원용품 구매",
+   "source": "국방전자조달(D2B) · 공군제16전투비행단",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 공군제16전투비행단 · 구매 · 수의계약 · 발주예정 2026.12 · 조달판단중 · 판단번호 51975",
+   "score": 5.0,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "mro",
+    "policy",
+    "ind"
+   ],
+   "kw": [
+    "정비인력"
+   ],
+   "ents": [
+    "공군"
+   ],
+   "axes": [
+    "manpower"
+   ],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 6.0,
+    "dh": 1,
+    "rel": 5.0
+   }
+  },
+  {
+   "id": "b30aef6d44d3",
+   "date": "2026-12-01",
+   "ts": "2026-12-01T19:10",
+   "title": "[조달계획] 미-26-28 수리부속 (유량계)",
+   "source": "국방전자조달(D2B) · 공군미사일방어사령부",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 공군미사일방어사령부 · 제조/구매 · 수의계약 · 발주예정 2026.12 · 조달판단중 · 판단번호 51861",
+   "score": 4.0,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "parts",
+    "policy",
+    "ind"
+   ],
+   "kw": [
+    "수리부속"
+   ],
+   "ents": [
+    "공군"
+   ],
+   "axes": [
+    "parts"
+   ],
+   "region": "kr",
+   "domains": [
+    "fcst"
+   ],
+   "kind": "contract",
+   "plat": [
+    "missile"
+   ],
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 6.0,
+    "dh": 1,
+    "rel": 4.0
+   }
+  },
+  {
+   "id": "8f342b528ddc",
+   "date": "2026-12-01",
+   "ts": "2026-12-01T19:10",
+   "title": "[조달계획] 아름수리아파트 관리위탁 용역(특-27-용-3)",
+   "source": "국방전자조달(D2B) · 특수전사령부",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 특수전사령부 · 용역 · 2단계경쟁(동시) · 발주예정 2026.12 · 조달판단완료 · 판단번호 51923",
+   "score": 0.0,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "policy"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "kr",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 0,
+    "rel": 0.0
+   }
+  },
+  {
+   "id": "d6a4faded9b6",
+   "date": "2026-12-01",
+   "ts": "2026-12-01T19:10",
+   "title": "[조달계획] (자재) 총기관리 시스템 부품셋트 구매",
+   "source": "국방전자조달(D2B) · 육군종합정비창",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 육군종합정비창 · 구매 · 수의계약 · 발주예정 2026.12 · 조달판단완료 · 판단번호 51868",
+   "score": 5.0,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "parts",
+    "mro",
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [
+    "육군"
+   ],
+   "axes": [
+    "parts"
+   ],
+   "region": "kr",
+   "domains": [
+    "wpn",
+    "fcst"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 6.0,
+    "dh": 1,
+    "rel": 5.0
+   }
+  },
+  {
+   "id": "18958e3dd93c",
+   "date": "2026-12-01",
+   "ts": "2026-12-01T14:28",
+   "title": "Australia upgrades Wedgetail AEW&C aircraft",
+   "source": "Asian Military Review",
+   "url": "https://www.asianmilitaryreview.com/2026/12/australia-upgrades-wedgetail-aewc-aircraft-foc/",
+   "lang": "en",
+   "summary": "The Australian Department of Defence announced on 30 November 2026 that Project Air 5077, which was upgrading the Royal Australian Air Force’s (RAAF) Boeing E-7A Wedgetail aircraft fleet, had reached final operational capability. The upgrades, conducted during sustainment periods, were designed to enhance the survivability and lethality of Australia’s fleet of six airborne early warning […] The post Australia upgrades Wedgetail AEW&C aircraft app",
+   "score": 4.5,
+   "also": [],
+   "origin": "rss",
+   "src": "amr",
+   "hint": "etc",
+   "q": "",
+   "cats": [
+    "log"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "etc",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [
+    "air"
+   ],
+   "conf": {
+    "src": "B",
+    "lv": "중간",
+    "r": 3.5,
+    "dh": 3,
+    "rel": 4.5
+   }
+  },
+  {
+   "id": "ec1355b48762",
+   "date": "2026-12-01",
+   "ts": "2026-12-01T11:22",
+   "title": "상선 기자재에서 함정 부품까지…동남권 기업, 방산시장 문 두드린다",
+   "source": "전기신문",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40ei1IZU1mQmhLSkZOZFEtdXBZMjhJMEJXaDBWS1piYVNrZV9DYVRhM0REUWtlcFN2VnJCc1VUUXFrLTVrcXZfYS03WGNEZFpZZVREVERwY29JSDM1Z196UlMzTEdQUjBITm1LTHYzRjbSAXBBVV95cUxONHotSGVNZkJoS0pGTmRRLXVwWTI4STBCV2gwVktaYmFTa2VfQ2FUYTNERFFrZXBTdlZyQnNVVFFxay01a3F2X2EtN1hjRGRaWWVURFREcGNvSUgzNWdfelJTM0xHUFIwSE5tS0x2M0Y2?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 4.5,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": "kr",
+   "q": "함정 MRO 한국",
+   "cats": [
+    "parts",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [
+    "parts"
+   ],
+   "region": "kr",
+   "domains": [
+    "wpn",
+    "fcst"
+   ],
+   "kind": "news",
+   "plat": [
+    "naval"
+   ],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 4.0,
+    "dh": 1,
+    "rel": 4.5
+   }
+  },
+  {
+   "id": "92e554493a60",
+   "date": "2026-12-01",
+   "ts": "2026-12-01T08:57",
+   "title": "Connecting resources to readiness: Army financial leaders visit Fort Bliss",
+   "source": "Army.mil",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUDNhRmlIQzBwUE9yMmdBMTlVM2xtRmZJS1NDNk43TEI4NkNPaEVqQjhuVURPeEg4elNfZ2tkdm5meU9hM2lSNVlmTGlRU1BUYVRiVTNINUgtaXFxRjdSREtHeXZiY09JQ3F4bjByeHhJWXIxY21hR1hvemF6aXhKLUNFZWx3dXBrVTdESG9NMm5IWHlHQTc0ZW1PZldxU3YwSVg4YUd1OTZLYlVyTXdvX2Vma9IBswFBVV95cUxOUDNhRmlIQzBwUE9yMmdBMTlVM2xtRmZJS1NDNk43TEI4NkNPaEVqQjhuVURPeEg4elNfZ2tkdm5meU9hM2lSNVlmTGlRU1BUYVRiVTNINUgtaXFxRjdSREtHeXZiY09JQ3F4bjByeHhJWXIxY21hR1hvemF6aXhKLUNFZWx3dXBrVTdESG9NMm5IWHlHQTc0ZW1PZldxU3YwSVg4YUd1OTZLYlVyTXdvX2Vmaw?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 4.0,
+   "also": [],
+   "origin": "rss",
+   "src": "armymil",
+   "hint": "us",
+   "q": "",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 3.5,
+    "dh": 1,
+    "rel": 4.0
+   }
+  },
+  {
+   "id": "6922e44818bf",
+   "date": "2026-12-01",
+   "ts": "2026-12-01T07:55",
+   "title": "판교 AI, 국방을 만나다… 성남시, 네이버클라우드·국방AX센터와 ‘국방 AI’ 해법 찾는다",
+   "source": "경기타임스 e",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hVUVHS2l6eVVlNVpoMGlHUGRkdXZzYnBZdjlPMTk0MldndHpEZ2NFNjUxNm1qYkx2MEViVkduUldnZ000OWlUNl80dTV1anZOdFdkT21DT1pfR2lPZ3pvT19FdF9QeHRzaVRIWg?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 4.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": null,
+   "q": "국방 AX 인공지능 전환",
+   "cats": [
+    "sys",
+    "ai"
+   ],
+   "kw": [
+    "AI",
+    "클라우드",
+    "국방 AX"
+   ],
+   "ents": [],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "lis"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 1.5,
+    "dh": 1,
+    "rel": 4.0
+   }
+  },
+  {
    "id": "1e41e55e3ef0",
    "date": "2026-12-01",
    "ts": "2026-12-01T06:41",
