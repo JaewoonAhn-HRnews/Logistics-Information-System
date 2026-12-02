@@ -206,6 +206,46 @@
    }
   },
   {
+   "id": "6a8729c2a27a",
+   "date": "2026-11-30",
+   "ts": "2026-11-30T17:00",
+   "title": "군 작전·군수 프로그램 돌리는 미 공군 클라우드 해킹 보도... 미확인 취약점 악용 정황",
+   "source": "보안뉴스",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Da0FpMjN4QmNUY1luOWw0eHBwTmxqZHlBdEJGZ0ozUmJ5Nk51RXItamt0WVNoUkJndC1neWM2RzBkUzBJa2c4ejlrZDZ4Z2gxUldNMVc5LXJRVXpibXFMSzBuT3Z3ZmRrQzZB?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 5.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": null,
+   "q": "국방 데이터 플랫폼 군수",
+   "cats": [
+    "sys"
+   ],
+   "kw": [
+    "클라우드"
+   ],
+   "ents": [
+    "공군"
+   ],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "lis"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "낮음",
+    "r": 0.5,
+    "dh": 1,
+    "rel": 5.0
+   }
+  },
+  {
    "id": "5ce77afd391e",
    "date": "2026-11-30",
    "ts": "2026-11-30T14:44",

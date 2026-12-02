@@ -1,5 +1,5 @@
 {
- "at": "2026-12-02 15:09",
+ "at": "2026-12-03 02:03",
  "base": "https://apis.data.go.kr/1690000/PrcurePlanInfoService",
  "ops": {
   "getDmstcPrcurePlanList": {
@@ -24,35 +24,34 @@
      "spcifyPrcureAt": "N"
     },
     {
-     "beffatStndrdOthbcAt": "공개",
+     "beffatStndrdOthbcAt": "미공개",
      "bidMth": "총액제",
-     "budgetAmount": "539792000",
+     "budgetAmount": "5040000",
      "cntrctMth": "수의계약",
-     "dcsNo": "3020C",
+     "dcsNo": "52685",
      "demandYear": "2026",
-     "excutTy": "제조",
+     "excutTy": "용역",
      "orderPrearngeMt": "202612",
-     "ornt": "지상공통전력운영계약팀",
-     "orntCode": "EBB",
-     "progrsSttus": "원가계산중",
-     "progrsSttusCode": "26",
-     "reprsntPrdlstNm": "크래들,주퇴기용 외주정비(방산)",
+     "ornt": "제3190부대",
+     "orntCode": "UDA",
+     "progrsSttus": "조달판단완료",
+     "progrsSttusCode": "22",
+     "reprsntPrdlstNm": "입목죽(재선충나무) 방제 용역",
      "spcifyPrcureAt": "N"
     },
     {
      "beffatStndrdOthbcAt": "미공개",
      "bidMth": "총액제",
-     "budgetAmount": "2209000",
      "cntrctMth": "수의계약",
-     "dcsNo": "52313",
+     "dcsNo": "52684",
      "demandYear": "2026",
      "excutTy": "구매",
      "orderPrearngeMt": "202612",
-     "ornt": "39정찰비행단",
-     "orntCode": "HAE",
-     "progrsSttus": "계약완료",
-     "progrsSttusCode": "35",
-     "reprsntPrdlstNm": "26-106 응접탁자등 3종",
+     "ornt": "제3190부대",
+     "orntCode": "UDA",
+     "progrsSttus": "조달판단중",
+     "progrsSttusCode": "19",
+     "reprsntPrdlstNm": "'26년 OA비품예산 5차 구매 계약(의뢰)",
      "spcifyPrcureAt": "N"
     }
    ]
