@@ -161,6 +161,51 @@
    }
   },
   {
+   "id": "b1fe4cb321ff",
+   "date": "2026-11-30",
+   "ts": "2026-11-30T17:39",
+   "title": "빛과전자, 'KF-21 핵심 광부품' 공인시험 24개 '통과'…국산화율 73%·특허 2건 '초격차'",
+   "source": "프라임경제",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2WndiTnpjbWFscHZYMjRJNjl5ZTUxdGdzeDhBOHJhVnQwcjhiMGowQkl6MkxHSFVGcmRsMGh4ekpqdERSTjdrM0RvMDM1S1Eza1Q5TFViT3FodHZYRzNXeU50YkxuMk5TZDRfZQ?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 3.0,
+   "also": [],
+   "origin": "rss",
+   "src": "krit",
+   "hint": "kr",
+   "q": "",
+   "cats": [
+    "parts"
+   ],
+   "kw": [
+    "국산화"
+   ],
+   "ents": [
+    "KF-21"
+   ],
+   "axes": [
+    "parts"
+   ],
+   "region": "kr",
+   "domains": [
+    "wpn",
+    "fcst"
+   ],
+   "kind": "news",
+   "plat": [
+    "air"
+   ],
+   "desc_tried": true,
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 6.0,
+    "dh": 1,
+    "rel": 3.0
+   }
+  },
+  {
    "id": "5ce77afd391e",
    "date": "2026-11-30",
    "ts": "2026-11-30T14:44",
@@ -590,7 +635,13 @@
    "lang": "ko",
    "summary": "국내 조달계획 · 국방부근무지원단 · 구매 · 수의계약 · 발주예정 2026.12 · 공고중 · 판단번호 50729",
    "score": 4.0,
-   "also": [],
+   "also": [
+    {
+     "source": "국방전자조달(D2B) · 제5군수지원여단",
+     "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+     "title": "[조달계획] 전술차량 수리부속 구매"
+    }
+   ],
    "origin": "api",
    "src": "d2b-api",
    "hint": "kr",
@@ -659,46 +710,6 @@
     "r": 1,
     "dh": 1,
     "rel": 4.0
-   }
-  },
-  {
-   "id": "b5270bdcde3d",
-   "date": "2026-11-29",
-   "ts": "2026-11-29T18:00",
-   "title": "미 공군 ‘클라우드 원’도 해킹 피해…전술·군수 데이터 유출됐나",
-   "source": "한겨레",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPa1ZPUXZiT1Q4dV9uWkVBbjRqbEpMUkdaZEkzUXE3THBaNGNwU21rVlVYYzAwakt2QmtVVU8yeF9wRzFobENMaWVGX3hFX21PU3Q1S05HOThEenNHWEl1blFrckFMdTJaVmlQUld4ZTFhX0l6MWhpSGFDOFRmb0sxVVdB?oc=5",
-   "lang": "ko",
-   "summary": "",
-   "score": 5.0,
-   "also": [],
-   "origin": "rss",
-   "src": "gnews",
-   "hint": null,
-   "q": "군수정보체계",
-   "cats": [
-    "sys"
-   ],
-   "kw": [
-    "클라우드"
-   ],
-   "ents": [
-    "공군"
-   ],
-   "axes": [],
-   "region": "us",
-   "domains": [
-    "lis"
-   ],
-   "kind": "news",
-   "plat": [],
-   "desc_tried": true,
-   "conf": {
-    "src": "C",
-    "lv": "낮음",
-    "r": 0.5,
-    "dh": 1,
-    "rel": 5.0
    }
   },
   {
@@ -2116,6 +2127,62 @@
     "r": 5,
     "dh": 0,
     "rel": 2.5
+   }
+  },
+  {
+   "id": "f4339a8ec76a",
+   "date": "2026-11-27",
+   "ts": "2026-11-27T09:00",
+   "title": "미 공군 클라우드 인프라 '클라우드 원(Cloud One)' 해킹 사고",
+   "source": "Federal News Network · 뉴스레터 제81호",
+   "url": "https://federalnewsnetwork.com/air-force/2026/11/hackers-breach-air-forces-cloud-one-computing-environment/",
+   "lang": "ko",
+   "summary": "미 공군과 우주군의 핵심 전산 인프라인 클라우드 플랫폼 '클라우드 원(Cloud One)'이 해킹돼 군사 시스템과 작전 관련 민감 데이터 유출 우려가 제기됐다. 공군과 계약업체는 올해 초 클라우드 호스팅 환경의 취약점을 패치하다 침해 사실을 발견했으며, 복구 과정에서 관리자 권한이 필요한 일부 기능이 중단됐지만 침입 경로·공격 주체·피해 규모는 공개되지 않았다. 2017년 출범한 클라우드 원은 국방부 전역 75만 명을 지원하며 인사·급여부터 군수·정비, 수송사령부(USTRANSCOM) 핵심 인프라까지 호스팅해 파급력이 크다. 설립자인 니콜라스 샤일란 전 공군 최고소프트웨어책임자는 공군이 권장보다 보안 수준이 낮은 접속 방식을 허용하고 방어 체계를 위협 속도에 맞춰 현대화하지 못했다고 비판했으며, 사고는 주계약자가 SAIC에서 레이도스(Leidos)로 바뀐(5월 공식 인계) 과도기와 맞물렸다.",
+   "score": 8.5,
+   "also": [
+    {
+     "source": "한겨레",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPa1ZPUXZiT1Q4dV9uWkVBbjRqbEpMUkdaZEkzUXE3THBaNGNwU21rVlVYYzAwakt2QmtVVU8yeF9wRzFobENMaWVGX3hFX21PU3Q1S05HOThEenNHWEl1blFrckFMdTJaVmlQUld4ZTFhX0l6MWhpSGFDOFRmb0sxVVdB?oc=5",
+     "title": "미 공군 ‘클라우드 원’도 해킹 피해…전술·군수 데이터 유출됐나"
+    }
+   ],
+   "origin": "nl",
+   "src": "nlarchive",
+   "hint": "us",
+   "q": "nl:81",
+   "cats": [
+    "sys",
+    "mro",
+    "log",
+    "ind"
+   ],
+   "kw": [
+    "클라우드",
+    "사이버보안"
+   ],
+   "ents": [
+    "국방부",
+    "공군",
+    "Leidos"
+   ],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "lis",
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [
+    "space"
+   ],
+   "orig_title": "Hackers breach Air Force's \"Cloud One\" computing environment",
+   "nl": 81,
+   "conf": {
+    "src": "B",
+    "lv": "높음",
+    "r": 3.0,
+    "dh": 4,
+    "rel": 8.5
    }
   },
   {
