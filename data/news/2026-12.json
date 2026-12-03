@@ -2,6 +2,87 @@
  "month": "2026-12",
  "articles": [
   {
+   "id": "0f7d50faf08e",
+   "date": "2026-12-04",
+   "ts": "2026-12-04T01:36",
+   "title": "AMC continues to drive readiness in 2026",
+   "source": "Army.mil",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQT0s1X1FzRWRkampLVWNSNzZlbHFQR0RsMHNac0xyQVliR1ZyM1ZoOHdIS3B0RVh0XzBJaHozMmZpajlNbzVPWEZwdzlIOUJOdUp5eGdLbDNPM25LSkxxajczTXg0TnlsWU85QjRpZUo4ckhTLUxYdmRwY3ZITFYxMjNB0gGHAUFVX3lxTE5jRUdrX0NCaWpIVEgyQkRXTWtfU3BFaG1RS1RKZTFrVDNYNC1jeWVEcW9Pdnpra1Q0SUtuYmd6aFNleUxaZV93LTcxcUxDWDBTemxacFFxM3hJYXpLZ3NFbkt4RVlrVVVESURkRU1hbFMzWFZzQ0hCSlRoWWxqVUNUWmFCek9fUQ?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 3.0,
+   "also": [],
+   "origin": "rss",
+   "src": "armymil",
+   "hint": "us",
+   "q": "",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 2.5,
+    "dh": 1,
+    "rel": 3.0
+   }
+  },
+  {
+   "id": "0c8774a02786",
+   "date": "2026-12-03",
+   "ts": "2026-12-03T23:08",
+   "title": "Allied Co-Production Strengthens Readiness, Long-term Sustainment",
+   "source": "Army.mil",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRVA4c0pXcVR4czB4YXZ2R0stSHVIal9QckhiX2NhdmNpdFBwRnNZRWd1bGM5dkRyRTNqdjlCV2J1RmR5d3VYRU5rb2RPN0xlWTJOT3VydTFCeDBwWHJpQ2NwclI5X2hPNENSUnd1VHZsSUJxclhSZ2VjZU5obkRnaFcxNE9Wb3lrUUJFR3dQNmNJc1o2SnM0bEw0Q1hUVDEzeDJqWFVwMNIBpwFBVV95cUxQRVA4c0pXcVR4czB4YXZ2R0stSHVIal9QckhiX2NhdmNpdFBwRnNZRWd1bGM5dkRyRTNqdjlCV2J1RmR5d3VYRU5rb2RPN0xlWTJOT3VydTFCeDBwWHJpQ2NwclI5X2hPNENSUnd1VHZsSUJxclhSZ2VjZU5obkRnaFcxNE9Wb3lrUUJFR3dQNmNJc1o2SnM0bEw0Q1hUVDEzeDJqWFVwMA?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 5.5,
+   "also": [],
+   "origin": "rss",
+   "src": "armymil",
+   "hint": "us",
+   "q": "",
+   "cats": [
+    "ram",
+    "log"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 2.5,
+    "dh": 2,
+    "rel": 5.5
+   }
+  },
+  {
    "id": "e0ced141fe6a",
    "date": "2026-12-03",
    "ts": "2026-12-03T19:39",
@@ -89,7 +170,13 @@
    "lang": "ko",
    "summary": "국내 조달계획 · 공군제19전투비행단 · 용역 · 수의계약 · 발주예정 2026.12 · 조달판단중 · 판단번호 52984",
    "score": 3.5,
-   "also": [],
+   "also": [
+    {
+     "source": "국방전자조달(D2B) · 공군제15특수임무비행단",
+     "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+     "title": "[조달계획] 90t 크레인 외주정비"
+    }
+   ],
    "origin": "api",
    "src": "d2b-api",
    "hint": "kr",
@@ -273,6 +360,253 @@
     "r": 5.5,
     "dh": 1,
     "rel": 6.0
+   }
+  },
+  {
+   "id": "22c4a19f5714",
+   "date": "2026-12-03",
+   "ts": "2026-12-03T09:00",
+   "title": "Fy23 Usn Spares",
+   "source": "SAM.gov · Dept Of The Navy",
+   "url": "https://sam.gov/workspace/contract/opp/ea6918cbe12542d9921ee1f3e6f7d412/view",
+   "lang": "en",
+   "summary": "Award Notice · N0001923RFPREQWPM2010012 · DEPT OF THE NAVY > NAVAIR",
+   "score": 1.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "fcst"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5.5,
+    "dh": 1,
+    "rel": 1.0
+   }
+  },
+  {
+   "id": "95ad574fb434",
+   "date": "2026-12-03",
+   "ts": "2026-12-03T09:00",
+   "title": "Logistics Management Shred Services",
+   "source": "SAM.gov · Dept Of The Army",
+   "url": "https://sam.gov/workspace/contract/opp/e4da1a1642954920a39dbf1d18b306b5/view",
+   "lang": "en",
+   "summary": "Sources Sought · PANHES-26-P-0000030469 · DEPT OF THE ARMY > US ARMY CORPS OF ENGINEERS · 마감 2026-12-14",
+   "score": 2.5,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "log"
+   ],
+   "kw": [],
+   "ents": [
+    "미 육군"
+   ],
+   "axes": [],
+   "region": "us",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5.5,
+    "dh": 0,
+    "rel": 2.5
+   }
+  },
+  {
+   "id": "288bc8f4c017",
+   "date": "2026-12-03",
+   "ts": "2026-12-03T09:00",
+   "title": "Rfp N0016426R3006 Seaport Nxg  Non-Personal Acquisition Engineering, Product Support And Logistics Support To The Maritime Electromagnetic Warfare Division- Psc R706 - Naics 541330",
+   "source": "SAM.gov · Dept Of The Navy",
+   "url": "https://sam.gov/workspace/contract/opp/9806bdf758df4ba2b4c3a8392b04d3f0/view",
+   "lang": "en",
+   "summary": "Solicitation · N0016427R3006 · DEPT OF THE NAVY > NAVSEA · 마감 2027-01-19",
+   "score": 2.5,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "log",
+    "policy"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 0,
+    "rel": 2.5
+   }
+  },
+  {
+   "id": "e3c8c0412cf4",
+   "date": "2026-12-03",
+   "ts": "2026-12-03T09:00",
+   "title": "Dla Ds_Anchorage Mhe Maintenance Services",
+   "source": "SAM.gov · Defense Logistics Agency",
+   "url": "https://sam.gov/workspace/contract/opp/8daeaac03f2e4c73ab2311ecd1f9fca2/view",
+   "lang": "en",
+   "summary": "Combined Synopsis/Solicitation · SP451027Q1005 · DEFENSE LOGISTICS AGENCY > DLA DISPOSITION SERVICES · 마감 2026-12-11",
+   "score": 5.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "mro",
+    "log"
+   ],
+   "kw": [],
+   "ents": [
+    "DLA"
+   ],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 6.5,
+    "dh": 1,
+    "rel": 5.0
+   }
+  },
+  {
+   "id": "d0cc96a6ad84",
+   "date": "2026-12-03",
+   "ts": "2026-12-03T09:00",
+   "title": "Notice Of Intent To Extend Ordering Period Of Sole Source Requirements Contract Fa8576-25-D-0001 (Dagr Depot Repair)",
+   "source": "SAM.gov · Dept Of The Air Force",
+   "url": "https://sam.gov/workspace/contract/opp/7e73d16dbd984a2eaccbf1936c2aae56/view",
+   "lang": "en",
+   "summary": "Special Notice · FA857625D0001PXXXX · DEPT OF THE AIR FORCE > AIR FORCE MATERIEL COMMAND · 마감 2026-12-18",
+   "score": 3.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "mro",
+    "ind"
+   ],
+   "kw": [
+    "창정비"
+   ],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 1,
+    "rel": 3.0
+   }
+  },
+  {
+   "id": "792f1fb05adb",
+   "date": "2026-12-03",
+   "ts": "2026-12-03T09:00",
+   "title": "Nawcad Dna Department Business Enterprise Services Support (Bess)",
+   "source": "SAM.gov · Dept Of The Navy",
+   "url": "https://sam.gov/workspace/contract/opp/6c2fb397489243858106e1433267f124/view",
+   "lang": "en",
+   "summary": "Special Notice · N00421-25-RFPREQ-AD80000AD8000M-0183 · DEPT OF THE NAVY > NAVAIR · 마감 2027-01-29",
+   "score": 1.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5.5,
+    "dh": 0,
+    "rel": 1.0
+   }
+  },
+  {
+   "id": "6a72db96100d",
+   "date": "2026-12-03",
+   "ts": "2026-12-03T09:00",
+   "title": "N6852027R1003: Naval Air Systems Command (Navair) Depot Maintenance System (Ndms) It Program/Project Functional Requirements And Software Lifecycle Support (Itpss) Request For Proposal (Rfp)",
+   "source": "SAM.gov · Dept Of The Navy",
+   "url": "https://sam.gov/workspace/contract/opp/5d3b8c444c4d499bb712971aa6b7b154/view",
+   "lang": "en",
+   "summary": "Special Notice · N6852027R1003 · DEPT OF THE NAVY · 마감 2026-12-10",
+   "score": 3.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "mro"
+   ],
+   "kw": [
+    "창정비"
+   ],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn",
+    "lis"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 5.5,
+    "dh": 2,
+    "rel": 3.0
    }
   },
   {
@@ -518,6 +852,47 @@
     "r": 8.0,
     "dh": 1,
     "rel": 3.5
+   }
+  },
+  {
+   "id": "ad32078d95cf",
+   "date": "2026-12-03",
+   "ts": "2026-12-03T00:00",
+   "title": "한국형 녹색채권 지침서(가이드라인) 개정, 발행 여건 개선하고 투자자 신뢰도 높인다",
+   "source": "대한민국 정책브리핑",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQVHJad01PM0NNSTNTaHBhOXMzWEotaGMxazExTEpwbkRjcVc4WW5Ramt5R0l0NDRlMV9JTGVNdFk1VS1WTzh6N0dCRGxBQU1jVkdoaUdpTGNLaDM2c2ZfSUZsYW9MSDVvRTRhNk10eEo3YjhNbFhZVEtwam9QanJqMXc0em93bUtYZXBZT29ueHVfSU9IaTI4MnY3ZE12T3JQeGxSM3l1cWFCZjVieXcwMy0wQUcySkRyTWVjSTJ0WkYyVktKQ2hHaE4xdkhXb1ZSd1dYOF9MaGYySF9RVFZZU0RFNi1QbHhBWWR4OE11LThYU1RDcWxadFNKRUY0ajR1cFpzUUNPYy1KbW5GSDdhcQ?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 3.0,
+   "also": [],
+   "origin": "rss",
+   "src": "mnd",
+   "hint": "kr",
+   "q": "",
+   "cats": [
+    "ram",
+    "ind"
+   ],
+   "kw": [
+    "신뢰도·가용도"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 6.0,
+    "dh": 1,
+    "rel": 3.0
    }
   },
   {
@@ -1467,7 +1842,13 @@
    "lang": "ko",
    "summary": "국내 조달계획 · 공군사관학교 · 용역 · 수의계약 · 발주예정 2026.12 · 조달판단완료 · 판단번호 52117",
    "score": 2.5,
-   "also": [],
+   "also": [
+    {
+     "source": "국방전자조달(D2B) · 공군제15특수임무비행단",
+     "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+     "title": "[조달계획] 제설기, 트럭장착 외주정비"
+    }
+   ],
    "origin": "api",
    "src": "d2b-api",
    "hint": "kr",

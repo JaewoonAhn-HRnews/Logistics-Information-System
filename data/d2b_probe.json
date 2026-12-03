@@ -1,5 +1,5 @@
 {
- "at": "2026-12-03 19:39",
+ "at": "2026-12-04 06:10",
  "base": "https://apis.data.go.kr/1690000/PrcurePlanInfoService",
  "ops": {
   "getDmstcPrcurePlanList": {
@@ -26,6 +26,22 @@
     {
      "beffatStndrdOthbcAt": "미공개",
      "bidMth": "총액제",
+     "budgetAmount": "34760800",
+     "cntrctMth": "수의계약",
+     "dcsNo": "53155",
+     "demandYear": "2026",
+     "excutTy": "구매",
+     "orderPrearngeMt": "202612",
+     "ornt": "3군단",
+     "orntCode": "LGT",
+     "progrsSttus": "계약완료",
+     "progrsSttusCode": "35",
+     "reprsntPrdlstNm": "'26-12차 장성 참모부 OA비품 구매(26-GP-132)",
+     "spcifyPrcureAt": "N"
+    },
+    {
+     "beffatStndrdOthbcAt": "미공개",
+     "bidMth": "총액제",
      "budgetAmount": "2890686143",
      "cntrctMth": "수의계약",
      "dcsNo": "9007",
@@ -37,21 +53,6 @@
      "progrsSttus": "원가계산중",
      "progrsSttusCode": "26",
      "reprsntPrdlstNm": "27년 패키지탄약(30mm차륜형대공포 3차 양산)",
-     "spcifyPrcureAt": "N"
-    },
-    {
-     "beffatStndrdOthbcAt": "미공개",
-     "bidMth": "총액제",
-     "cntrctMth": "수의계약",
-     "dcsNo": "52790",
-     "demandYear": "2026",
-     "excutTy": "용역",
-     "orderPrearngeMt": "202612",
-     "ornt": "공군군수사령부",
-     "orntCode": "HCF",
-     "progrsSttus": "조달판단중",
-     "progrsSttusCode": "19",
-     "reprsntPrdlstNm": "현장혁신 문제해결 전문가양성 맞춤형 교육",
      "spcifyPrcureAt": "N"
     }
    ]
