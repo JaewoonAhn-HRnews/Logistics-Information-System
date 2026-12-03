@@ -2,6 +2,406 @@
  "month": "2026-12",
  "articles": [
   {
+   "id": "e0ced141fe6a",
+   "date": "2026-12-03",
+   "ts": "2026-12-03T19:39",
+   "title": "[조달계획] (26-087) 기상대_이동형 정비작업대 1종",
+   "source": "국방전자조달(D2B) · 공군제18전투비행단",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 공군제18전투비행단 · 구매 · 수의계약 · 발주예정 2026.12 · 조달판단중 · 판단번호 52757",
+   "score": 3.5,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "mro",
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [
+    "공군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 6.0,
+    "dh": 1,
+    "rel": 3.5
+   }
+  },
+  {
+   "id": "489fb8b0d83d",
+   "date": "2026-12-03",
+   "ts": "2026-12-03T19:39",
+   "title": "[조달계획] (26-용역-80) 칼라사진 인화기 1종 외주정비 용역",
+   "source": "국방전자조달(D2B) · 공군제19전투비행단",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 공군제19전투비행단 · 용역 · 수의계약 · 발주예정 2026.12 · 조달판단완료 · 판단번호 52959",
+   "score": 3.5,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "mro",
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [
+    "공군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 6.0,
+    "dh": 1,
+    "rel": 3.5
+   }
+  },
+  {
+   "id": "92806b9620dc",
+   "date": "2026-12-03",
+   "ts": "2026-12-03T19:39",
+   "title": "[조달계획] (26-용역-85) 제독장치(KDS-1) 크레인 외주정비 용역",
+   "source": "국방전자조달(D2B) · 공군제19전투비행단",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 공군제19전투비행단 · 용역 · 수의계약 · 발주예정 2026.12 · 조달판단중 · 판단번호 52984",
+   "score": 3.5,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "mro",
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [
+    "공군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 6.0,
+    "dh": 1,
+    "rel": 3.5
+   }
+  },
+  {
+   "id": "1e82411f599c",
+   "date": "2026-12-03",
+   "ts": "2026-12-03T19:39",
+   "title": "[조달계획] 26-1차 통신장비(청력보호헤드셋, 피아식별IR) 정비",
+   "source": "국방전자조달(D2B) · 제5602부대",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 제5602부대 · 용역 · 수의계약 · 발주예정 2026.12 · 계약완료 · 판단번호 52266",
+   "score": 2.5,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "mro",
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 1,
+    "rel": 2.5
+   }
+  },
+  {
+   "id": "45800c706c5a",
+   "date": "2026-12-03",
+   "ts": "2026-12-03T12:00",
+   "title": "Defence Reform not an efficiency programme, minister says",
+   "source": "UK Defence Journal",
+   "url": "https://ukdefencejournal.org.uk/defence-reform-not-an-efficiency-programme-minister-says/",
+   "lang": "en",
+   "summary": "Luke Pollard said Defence Reform was not set up to save money but should cut duplication and improve value, in identical answers to three questions on savings and readiness. The post Defence Reform not an efficiency programme, minister says first appeared on UK Defence Journal .",
+   "score": 4.0,
+   "also": [],
+   "origin": "rss",
+   "src": "ukdj",
+   "hint": "eu",
+   "q": "",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "eu",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "conf": {
+    "src": "B",
+    "lv": "중간",
+    "r": 4.5,
+    "dh": 1,
+    "rel": 4.0
+   }
+  },
+  {
+   "id": "a23e2e8e63d6",
+   "date": "2026-12-03",
+   "ts": "2026-12-03T11:27",
+   "title": "Indo-Pacific Defense Forces Embrace Robotics For Readiness",
+   "source": "Eurasia Review",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWmFJUUN2WTdwRVZYR2VPc3p1dG9PbmtCaWU5Zkx0bEpBWkQ0YVVYQ0hjTzNITEpUWDgxSjFGRWxlRjZkcXJnU2FlUkF5dGVfQmdsR0pNTHlMcmRFb1ZzcGEtaXN2VC10WE1Dc1RrMFY5b3BzMmdTRFh1Y2dqang4MFVOS2h6MHcxWlpOZWQwRFFhU2pJckdROG9NNUdJbWc?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 4.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": "etc",
+   "q": "Japan Self-Defense Forces maintenance logistics",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "etc",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 2.5,
+    "dh": 1,
+    "rel": 4.0
+   }
+  },
+  {
+   "id": "534d75e7dc8c",
+   "date": "2026-12-03",
+   "ts": "2026-12-03T09:00",
+   "title": "Usns John Lewis (T-Ao 205) Regular Overhaul/Dry-Docking Availability (Roh/Dd)",
+   "source": "SAM.gov · Dept Of The Navy",
+   "url": "https://sam.gov/workspace/contract/opp/f949ef6e4a0c4e4aabed816bd54353c6/view",
+   "lang": "en",
+   "summary": "Solicitation · N6264927RL02 · DEPT OF THE NAVY > NAVSUP · 마감 2026-12-28",
+   "score": 6.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "ram",
+    "mro"
+   ],
+   "kw": [
+    "신뢰도·가용도",
+    "MRO"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 5.5,
+    "dh": 1,
+    "rel": 6.0
+   }
+  },
+  {
+   "id": "2a2c673e03f5",
+   "date": "2026-12-03",
+   "ts": "2026-12-03T05:42",
+   "title": "From Pentagon recovery to Fort Buchanan readiness: A legacy of Army service",
+   "source": "Army.mil",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVEphMzR5b0ZOcGNqbV84d3dkY1ZDRUhjT3BXSXFVN3FSTUc5STNobTduT2pPNGlHajNlbUhXOGVwcXlFc3NHOWp5Tzh3ZDU3OUJlVGhOaXIzZXRPQ1JKUkQxWU0zRjZOVzIyYXppZ2hnYnhkMDVLYmxXZm16V1ZlY0t1YzZqTjEwdlRZNU9KcW5fSDcxalV5QU51UktBMEh5dk1KNTZYYWdrS3pudXVoT2tsNmfSAbQBQVVfeXFMUFRKYTM0eW9GTnBjam1fOHd3ZGNWQ0VIY09wV0lxVTdxUk1HOUkzaG03bk9qTzRpR2ozZW1IVzhlcHF5RXNzRzlqeU84d2Q1NzlCZVRoTmlyM2V0T0NSSlJEMVlNM0Y2TlcyMmF6aWdoZ2J4ZDA1S2JsV2ZteldWZWNLdWM2ak4xMHZUWTVPSnFuX0g3MWpVeUFOdVJLQTBIeXZNSjU2WGFna0t6bnV1aE9rbDZn?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 5.0,
+   "also": [],
+   "origin": "rss",
+   "src": "armymil",
+   "hint": "us",
+   "q": "",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [
+    "미 국방부"
+   ],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 5.5,
+    "dh": 1,
+    "rel": 5.0
+   }
+  },
+  {
+   "id": "e99f796f0449",
+   "date": "2026-12-03",
+   "ts": "2026-12-03T04:18",
+   "title": "Army Software & Innovation Center advances software readiness in 2026",
+   "source": "DVIDS",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQYTZyb2t1U0hEOEhSSTFyNWd4bU51UmJydmZ5aktMWGxTclpuakNUMGx4SnBlcE1Pb0x1QmR2dnlnZmdaNzlFLThzZUNaakdxa2V4Ri1aY1pUZw?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 4.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": "us",
+   "q": "Army enterprise business systems logistics",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "lis",
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 3.5,
+    "dh": 1,
+    "rel": 4.0
+   }
+  },
+  {
+   "id": "0de01c28da7b",
+   "date": "2026-12-03",
+   "ts": "2026-12-03T03:30",
+   "title": "Indian Navy Chief Says Third Aircraft Carrier Is Needed for Readiness",
+   "source": "gadget.qoo10.co.id",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPLU5jUTFkVVh5djVZTWM0bm1rZkpvNzBhRVJJRFlMWFdZajh6eGhtVDhHYTZpbGRYdzIxbnNWSWtVQkRuNVluWnNwcXl2MTZCd0lRbndGRDN6YkdSSkJSS0plZ2xMZWFzQjlIcDhqVlV3VDFjQ2hzRlFiakhDZEdYUDgzZVdWUm5ZY1hvSTdULUJZdw?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 4.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": "us",
+   "q": "Navy readiness maintenance AI ships",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [
+    "air",
+    "naval"
+   ],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 1.5,
+    "dh": 2,
+    "rel": 4.0
+   }
+  },
+  {
    "id": "3121bbcff017",
    "date": "2026-12-03",
    "ts": "2026-12-03T02:03",
@@ -510,6 +910,432 @@
     "r": 1.5,
     "dh": 1,
     "rel": 4.5
+   }
+  },
+  {
+   "id": "5f49ca81c7f9",
+   "date": "2026-12-02",
+   "ts": "2026-12-02T09:00",
+   "title": "Maintenance, Repair, And Operations (Mro) Tailored Logistics Support (Tls) Zone 2 Award",
+   "source": "SAM.gov · Defense Logistics Agency",
+   "url": "https://sam.gov/workspace/contract/opp/fd3014ae11654295a49658515b41a177/view",
+   "lang": "en",
+   "summary": "Award Notice · SPE5B127D0002 · DEFENSE LOGISTICS AGENCY > TROOP SUPPORT SUBSISTENCE",
+   "score": 4.5,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "mro",
+    "log"
+   ],
+   "kw": [
+    "MRO"
+   ],
+   "ents": [
+    "DLA"
+   ],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 5,
+    "dh": 1,
+    "rel": 4.5
+   }
+  },
+  {
+   "id": "e217c1c85642",
+   "date": "2026-12-02",
+   "ts": "2026-12-02T09:00",
+   "title": "Spe4A727R0151 - 1660 - Part Kit, Overhaul, Converter / Wsic F",
+   "source": "SAM.gov · Defense Logistics Agency",
+   "url": "https://sam.gov/workspace/contract/opp/adebe1d0146a46ba92f6a228c89793be/view",
+   "lang": "en",
+   "summary": "Presolicitation · SPE4A727R0151 · DEFENSE LOGISTICS AGENCY > DLA AVIATION · 마감 2027-01-18",
+   "score": 5.5,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "mro",
+    "log"
+   ],
+   "kw": [
+    "MRO"
+   ],
+   "ents": [
+    "DLA"
+   ],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 6.5,
+    "dh": 1,
+    "rel": 5.5
+   }
+  },
+  {
+   "id": "e2794c47f7c0",
+   "date": "2026-12-02",
+   "ts": "2026-12-02T09:00",
+   "title": "Multi-Ship Sustainment Partnership (Mssp) Single Award Indefinite Delivery Indefinite Quantity (Sa-Idiq) Contracts For Fleet Maintenance Availabilities And Incremental Selected Restricted Availabilities On Ddg-51 Class Ships Homeported In Norfolk, Va",
+   "source": "SAM.gov · Dept Of The Navy",
+   "url": "https://sam.gov/workspace/contract/opp/a0aeaa7ebde9402bb69fb38ff655b7d8/view",
+   "lang": "en",
+   "summary": "Solicitation · N0002426R4439 · DEPT OF THE NAVY > NAVSEA · 마감 2027-01-15",
+   "score": 5.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "mro",
+    "log",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 5,
+    "dh": 4,
+    "rel": 5.0
+   }
+  },
+  {
+   "id": "388d91b85812",
+   "date": "2026-12-02",
+   "ts": "2026-12-02T09:00",
+   "title": "Rfi Forrecoverable Exercise Torpedo (Rextorp) And Fire Control Assembly (Fca) Production, Testing, And Sustainment Support",
+   "source": "SAM.gov · Dept Of The Navy",
+   "url": "https://sam.gov/workspace/contract/opp/9d408fef0c384d9f96e5a4e24840532e/view",
+   "lang": "en",
+   "summary": "Sources Sought · RFI-N00253-FY27-32-0010 · DEPT OF THE NAVY > NAVSEA · 마감 2027-01-08",
+   "score": 3.5,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "log"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 1,
+    "rel": 3.5
+   }
+  },
+  {
+   "id": "89ae8ee4dae3",
+   "date": "2026-12-02",
+   "ts": "2026-12-02T09:00",
+   "title": "Uss Arlington (Lpd-24) Mpde Clutch Assembly Overhaul",
+   "source": "SAM.gov · Dept Of The Navy",
+   "url": "https://sam.gov/workspace/contract/opp/8d80e7f8bffe474c88655f772e3d06d6/view",
+   "lang": "en",
+   "summary": "Combined Synopsis/Solicitation · N5005427Q0030 · DEPT OF THE NAVY > NAVSEA · 마감 2026-12-09",
+   "score": 3.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "mro"
+   ],
+   "kw": [
+    "MRO"
+   ],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 1,
+    "rel": 3.0
+   }
+  },
+  {
+   "id": "d88ef0e5baf0",
+   "date": "2026-12-02",
+   "ts": "2026-12-02T09:00",
+   "title": "Us Army Logistics Readiness Center  - Emergency Vehicle Technician",
+   "source": "SAM.gov · Dept Of The Army",
+   "url": "https://sam.gov/workspace/contract/opp/7f5e2c3d7d2e4b41b7b2dbdb0b89108b/view",
+   "lang": "en",
+   "summary": "Sources Sought · 058878 · DEPT OF THE ARMY > AMC · 마감 2026-12-18",
+   "score": 8.5,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "ram",
+    "mro",
+    "log"
+   ],
+   "kw": [
+    "가동률·준비태세",
+    "정비인력"
+   ],
+   "ents": [
+    "미 육군"
+   ],
+   "axes": [
+    "ram",
+    "manpower"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 5.5,
+    "dh": 1,
+    "rel": 8.5
+   }
+  },
+  {
+   "id": "da69683aaea0",
+   "date": "2026-12-02",
+   "ts": "2026-12-02T09:00",
+   "title": "Tobyhanna Army Depot Emf Range Expansion- Industry Day",
+   "source": "SAM.gov · Dept Of The Army",
+   "url": "https://sam.gov/workspace/contract/opp/6c4f1244ccee458eb804997fa24b21c0/view",
+   "lang": "en",
+   "summary": "Special Notice · DEPT OF THE ARMY > US ARMY CORPS OF ENGINEERS · 마감 2026-12-16",
+   "score": 3.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "mro"
+   ],
+   "kw": [
+    "창정비"
+   ],
+   "ents": [
+    "미 육군"
+   ],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 7.5,
+    "dh": 1,
+    "rel": 3.0
+   }
+  },
+  {
+   "id": "bb38567a1a2e",
+   "date": "2026-12-02",
+   "ts": "2026-12-02T09:00",
+   "title": "Engineering Services And Product Support And Logistics For The Platform Protection And Countermeasure (Cm) Technologies Division",
+   "source": "SAM.gov · Dept Of The Navy",
+   "url": "https://sam.gov/workspace/contract/opp/5f0145e675624f8ba20778fb2c790c56/view",
+   "lang": "en",
+   "summary": "Sources Sought · N0016427SNC17 · DEPT OF THE NAVY > NAVSEA · 마감 2027-01-04",
+   "score": 2.5,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "log"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 1,
+    "rel": 2.5
+   }
+  },
+  {
+   "id": "bc33dc8e67b4",
+   "date": "2026-12-02",
+   "ts": "2026-12-02T09:00",
+   "title": "Mission Readiness Supplies And Equipment Bpa - 11Th Wing (Jbab)",
+   "source": "SAM.gov · Dept Of The Air Force",
+   "url": "https://sam.gov/workspace/contract/opp/5cd83959774c446e93d9ad1eb9b53a70/view",
+   "lang": "en",
+   "summary": "Sources Sought · MissionReadinessSuppliesandEquipmentBPA2026 · DEPT OF THE AIR FORCE > AIR FORCE DISTRICT OF WASHINGTON · 마감 2026-12-07",
+   "score": 4.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 5,
+    "dh": 1,
+    "rel": 4.0
+   }
+  },
+  {
+   "id": "7d08f0eaa00e",
+   "date": "2026-12-02",
+   "ts": "2026-12-02T09:00",
+   "title": "Chemical Management Services (Cms)/ Third Party Logistics Services (3Pl) For Fleet Readiness Centers (Frce, Frcse, Frcsw, And Frcma)",
+   "source": "SAM.gov · DoD",
+   "url": "https://sam.gov/workspace/contract/opp/51969ea16ee84dfba190ddab7998ecc2/view",
+   "lang": "en",
+   "summary": "Special Notice · SP330026SS5001 · 마감 2025-11-26",
+   "score": 4.5,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "ram",
+    "log"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 5,
+    "dh": 2,
+    "rel": 4.5
+   }
+  },
+  {
+   "id": "ddd4b53fabab",
+   "date": "2026-12-02",
+   "ts": "2026-12-02T09:00",
+   "title": "W9123727Qa021 Trash Hunter Vessel Maintenance Services For Fishtrap Lake 2027-2031",
+   "source": "SAM.gov · Dept Of The Army",
+   "url": "https://sam.gov/workspace/contract/opp/512a54ff90cc403190e9bb05ed72e6f4/view",
+   "lang": "en",
+   "summary": "Solicitation · W9123727QA021 · DEPT OF THE ARMY > US ARMY CORPS OF ENGINEERS · 마감 2026-12-14",
+   "score": 2.5,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "mro"
+   ],
+   "kw": [],
+   "ents": [
+    "미 육군"
+   ],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [
+    "naval"
+   ],
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 5.5,
+    "dh": 2,
+    "rel": 2.5
    }
   },
   {

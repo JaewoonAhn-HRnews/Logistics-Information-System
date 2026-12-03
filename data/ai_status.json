@@ -1,10 +1,10 @@
 {
- "checked": "2026-12-03 02:03",
+ "checked": "2026-12-03 19:39",
  "has_key": true,
  "key_kind": "sk-ant-usr…",
  "model": "claude-sonnet-5-5",
  "ok": true,
- "calls_ok": 10,
- "calls_fail": 3,
- "last_err": "JSONDecodeError: Expecting ':' delimiter: line 1 column 121 (char 120)"
+ "calls_ok": 9,
+ "calls_fail": 2,
+ "last_err": "JSONDecodeError: Expecting ',' delimiter: line 1 column 503 (char 502)"
 }
