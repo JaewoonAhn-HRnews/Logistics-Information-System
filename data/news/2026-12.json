@@ -2,6 +2,525 @@
  "month": "2026-12",
  "articles": [
   {
+   "id": "708c410614a1",
+   "date": "2026-12-04",
+   "ts": "2026-12-04T19:49",
+   "title": "[조달계획] 조달 26-4-233, 235 정비작업대 등 10품목",
+   "source": "국방전자조달(D2B) · 제3훈련비행단",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 제3훈련비행단 · 구매 · 수의계약 · 발주예정 2026.12 · 조달판단완료 · 판단번호 53314",
+   "score": 1.5,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "mro",
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 1,
+    "rel": 1.5
+   }
+  },
+  {
+   "id": "439a54261453",
+   "date": "2026-12-04",
+   "ts": "2026-12-04T19:49",
+   "title": "[조달계획] 피토관 및 정전기 계통용 장비수리",
+   "source": "국방전자조달(D2B) · 육군항공사령부",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 육군항공사령부 · 구매 · 수의계약 · 발주예정 2026.12 · 수의협상중 · 판단번호 53224",
+   "score": 1.0,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [
+    "육군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 6.0,
+    "dh": 0,
+    "rel": 1.0
+   }
+  },
+  {
+   "id": "4afb87f17a5d",
+   "date": "2026-12-04",
+   "ts": "2026-12-04T19:49",
+   "title": "[조달계획] 스테커크레인 가이드 롤러 정비",
+   "source": "국방전자조달(D2B) · 육군과학화전투훈련단",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 육군과학화전투훈련단 · 제조/구매 · 수의계약 · 발주예정 2026.12 · 계약준비중(낙찰단가처리중) · 판단번호 52603",
+   "score": 3.5,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "mro",
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [
+    "육군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 6.0,
+    "dh": 1,
+    "rel": 3.5
+   }
+  },
+  {
+   "id": "7540bc9e9b5d",
+   "date": "2026-12-04",
+   "ts": "2026-12-04T19:49",
+   "title": "[조달계획] 26-Z176-TOD용 수리부속 구매",
+   "source": "국방전자조달(D2B) · 제21보병사단",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 제21보병사단 · 구매 · 수의계약 · 발주예정 2026.12 · 조달판단완료 · 판단번호 53170",
+   "score": 3.0,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "parts",
+    "policy",
+    "ind"
+   ],
+   "kw": [
+    "수리부속"
+   ],
+   "ents": [],
+   "axes": [
+    "parts"
+   ],
+   "region": "kr",
+   "domains": [
+    "fcst"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 1,
+    "rel": 3.0
+   }
+  },
+  {
+   "id": "4a4ef73921bb",
+   "date": "2026-12-04",
+   "ts": "2026-12-04T18:23",
+   "title": "윌로그-국방혁신기술보안협회-한국해군과학기술학회, 국방 스마트 물류 고도화 업무협약 맺어",
+   "source": "디지털경제뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Cc1ZrUnFPMFRLYW1KNm45YmhXWURYMHRYNk1fR0RWWjhpY09UdEo1RTBIOS1zYjhSTG9vTUc5TzNXVmRqdTFUcFI0VTdralViS2liUUx5TEFkQnVxNGhpdkl5aWVkUGRRa1E?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 4.5,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": null,
+   "q": "국방 군수 AI",
+   "cats": [
+    "log",
+    "ind"
+   ],
+   "kw": [
+    "스마트 물류",
+    "사이버보안"
+   ],
+   "ents": [
+    "해군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "lis"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 5.5,
+    "dh": 1,
+    "rel": 4.5
+   }
+  },
+  {
+   "id": "3b023cd00fca",
+   "date": "2026-12-04",
+   "ts": "2026-12-04T14:41",
+   "title": "Korean National Employee Sustains Army Readiness Through Decades of Expertise",
+   "source": "Army.mil",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSVNUdnBuOEg3cTNnNnRvbGxBVmpDdzNaNFpyWFpuX1NNUXk2QlNtREZGV0w3Z1FhUjMzSWV3T29EeFRQVGxmVDNtQUNqV1NLYjBNY2JyMHdNV1VOUTNhOS1QaVhPaGpCOFo5c3paby1aYTBmbkJBVTdWSWNlRXBZUGxTQ05OUUw1N1JIcmYxc2ktdnJlcmhFdHpsU0RqMTJpR0tUQUVad3ZoZWJibHJTY3JuUkNmYmVa0gG4AUFVX3lxTE5JU1R2cG44SDdxM2c2dG9sbEFWakN3M1o0WnJYWm5fU01ReTZCU21ERkZXTDdnUWFSMzNJZXdPb0R4VFBUbGZUM21BQ2pXU0tiME1jYnIwd01XVU5RM2E5LVBpWE9oakI4WjlzelpvLVphMGZuQkFVN1ZJY2VFcFlQbFNDTk5RTDU3UkhyZjFzaS12cmVyaEV0emxTRGoxMmlHS1RBRVp3dmhlYmJsclNjcm5SQ2ZiZVo?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 4.0,
+   "also": [],
+   "origin": "rss",
+   "src": "armymil",
+   "hint": "us",
+   "q": "",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 1.5,
+    "dh": 1,
+    "rel": 4.0
+   }
+  },
+  {
+   "id": "7d82750a660d",
+   "date": "2026-12-04",
+   "ts": "2026-12-04T14:28",
+   "title": "무기체계 속 반도체 국산화…법제처·방사청, 제도 정비 나서",
+   "source": "지디넷코리아",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OM3ZmTkdTVjhKX1NNRTFncDBkZVFVamEyRG1GOC1WMXl4cjExMWxjVGxXejI1WVFwTmFMUFh1ZFJqZHkyQS0wYUhndUs5UDRQVkcwUjB3?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 5.5,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": null,
+   "q": "국방 정비 인공지능",
+   "cats": [
+    "parts",
+    "mro",
+    "policy"
+   ],
+   "kw": [
+    "국산화"
+   ],
+   "ents": [
+    "방위사업청"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 3.5,
+    "dh": 2,
+    "rel": 5.5
+   }
+  },
+  {
+   "id": "ac4635f6162d",
+   "date": "2026-12-04",
+   "ts": "2026-12-04T14:01",
+   "title": "Beyond the Classroom: 597th Transportation Brigade Drives Operational Readiness Through ARTRANS Green Belt Training",
+   "source": "Army.mil",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdzVUcjZkVnBYcWRTN1pXYmlvUExyTTRqaFRVMEtTM2FaSl9NdEVISmRLbEEzVE05QzdWbE10Q2djcTE1blJPSlJ1QW1HSTNuVXZkOUVNb3VIeGJaV2RSSTdYT2tJRjl3U2ozenlvWWZCRXVINFdoaFVuaE9qb09XTGZZdjRjTTF6aGZneTJpbXp3Nm5jcEF0ZE1xQXFUMDJCemw3aFppdGZEUEREaERZc1FqYkNPVndMcjV6MF9hNnp5Z3JTdGs0ODBhSmwwTzlnY1JtaEJMTkpYWWNCVzhQZDhhUHpoZUIwX2fSAeoBQVVfeXFMUHc1VHI2ZFZwWHFkUzdaV2Jpb1BMck00amhUVTBLUzNhWkpfTXRFSEpkS2xBM1RNOUM3VmxNdENnY3ExNW5ST0pSdUFtR0kzblV2ZDlFTW91SHhiWldkUkk3WE9rSUY5d1NqM3p5b1lmQkV1SDRXaGhVbmhPam9PV0xmWXY0Y00xemhmZ3kyaW16dzZuY3BBdGRNcUFxVDAyQnpsN2haaXRmRFBERGhEWXNRamJDT1Z3THI1ejBfYTZ6eWdyU3RrNDgwYUpsME85Z2NSbWhCTE5KWFljQlc4UGQ4YVB6aGVCMF9n?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 3.0,
+   "also": [],
+   "origin": "rss",
+   "src": "armymil",
+   "hint": "us",
+   "q": "",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 2.5,
+    "dh": 1,
+    "rel": 3.0
+   }
+  },
+  {
+   "id": "4069499f8511",
+   "date": "2026-12-04",
+   "ts": "2026-12-04T10:55",
+   "title": "전북대, 국방 첨단소재·부품 분야 시험평가 기관 선정…79억 규모 거점 구축",
+   "source": "전자신문",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE53VHUtTGpnQ3ZhTjRvZDcyN2ZHTXdKbXJPbWVrUnZGVHBVSkZnYWNMNzFlN0xlZk9xVTBTUk9tXzRXamtwbklrM1BfaVM2dw?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 3.5,
+   "also": [],
+   "origin": "rss",
+   "src": "krit",
+   "hint": "kr",
+   "q": "",
+   "cats": [
+    "parts"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [
+    "parts"
+   ],
+   "region": "kr",
+   "domains": [
+    "fcst"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 4.0,
+    "dh": 1,
+    "rel": 3.5
+   }
+  },
+  {
+   "id": "f35202ee5dcd",
+   "date": "2026-12-04",
+   "ts": "2026-12-04T05:21",
+   "title": "Press Release: Eric Sorensen Introduces Bill to Support Military Aircraft Readiness and Manufacturing",
+   "source": "Quiver Quantitative",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNFlpUlQzN3NuenRnTUY4cWppb2N0UEVYMmVjUm5ON3h0SWFDOFE3N2U0NnRiN2c0UFhXNFJ2S2EwTGJQUS1FWU5sdjBMbngwa2FRWld1XzhkNmFmS2ZUTVBaQVk5SXVIQk5XYk5uU0F0djktRGZVRXVEVzhPcy1jclg3RDhKYkxwVzVmcHB1ZG52NG45VHZJVDJybWpOaUFMUXNWd3FaSGd1S3V0c00yQ3Qtc3EwS0JCcnhLNWVSWEUzXzlpX25CMVpkcjdvcVB5R3c?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 4.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": null,
+   "q": "aircraft readiness maintenance data military",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "etc",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [
+    "air"
+   ],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "낮음",
+    "r": 0,
+    "dh": 2,
+    "rel": 4.0
+   }
+  },
+  {
+   "id": "3634ee4015cb",
+   "date": "2026-12-04",
+   "ts": "2026-12-04T05:13",
+   "title": "AMCOM 2026: Advancing readiness through people, partnerships and innovation",
+   "source": "Army.mil",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMFR2T21yMDBTa3dNVVFUWFU0eXpiRWR3ejVFOUdXNlFsdnJEX1Z4QXlPQlkyb1dPMVlHbkpnSlVLcG96NVlCeW52cGFmTHlOWWFQQmRtNmpJN1dwRzFCT0duNnlrX2FMWEFBc1VtMUw1cjcxYjZKLVdNbzhRcFVzNlZuUkdVZFdmREtoYUV0ZjJQVHlrWG5OYlBoTi1BM0Iwc1VCTUkxOU5Cd1FCY2fSAbMBQVVfeXFMUEFWQWI4a2xjclhyaXlBeWVnYkgwS0JjZnAyVEh2b1MwcWwtOVBvbnJNYWQ2UXpndGZFQXViVUtmUkIxTVduVmo2Y1JHODcxSmgyb1g4eDFuaTQzX2NGREtQSmRxOE1yYVdadHN4Mzk2bzNvc2E3dE5PQVk5WmRuWEVER1FvaXFrUGszR0ZGam9oaHgzRnJ1M1pOZGxvbHhYdUpUYWFzQTA1OUlDVkFXOG9uMVU?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 3.0,
+   "also": [],
+   "origin": "rss",
+   "src": "armymil",
+   "hint": "us",
+   "q": "",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 2.5,
+    "dh": 1,
+    "rel": 3.0
+   }
+  },
+  {
+   "id": "326aed5153fd",
+   "date": "2026-12-04",
+   "ts": "2026-12-04T03:08",
+   "title": "Navy awards electronic consolidated automated support system full-rate production contract, boosting aviation maintenance readiness",
+   "source": "DVIDS",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9IQWIzMW9QZnRZejBPcVJ2YmsyZnJHbjZ5RmdTTUl2WFJhUzVnQll6TmZEbDFqeWdwZ0JiOTZIX29XS3ViSFFFbkJoNHQzX09UeGE1RW5RSVlmUQ?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 5.5,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": "us",
+   "q": "weapon system sustainment contract awarded",
+   "cats": [
+    "ram",
+    "mro",
+    "ind"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 3.5,
+    "dh": 2,
+    "rel": 5.5
+   }
+  },
+  {
+   "id": "bfaccbc29a61",
+   "date": "2026-12-04",
+   "ts": "2026-12-04T02:04",
+   "title": "Ready Force, Resilient Team: 597th Transportation Brigade Sharpens Mission Readiness During Annual F2F Training Day",
+   "source": "Army.mil",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxObkZOZzZEM1ZidXozR29nRVdOSGQxNkJLb2E0UTMwTWR4MlVIVkxJV2h1QjNpVDV2TVhSbnNOQi0zMmg1M0UwUVlXU0x3RmNQbTdBNXNhdGVEM2F1TENyT2lxbVh3bmw4NzdhTGR3S0Z3SUpkMndCMEpOVTJIaFEzWFI2N3ZOcHFWYUlGMFdGazNoTUFVS3JjVkRNSXVLVzNORkNIaU8wY3BUelgyanZfelFuRlhjUUhyZ3NkSFc2MnBBNHltQ1lhbUNRNWVtcTBHY0ttMS0zYW1aRlU5TkVNbk10c9IB6AFBVV95cUxQTnU2dE5IR0ZoR0JxUjlOVUhKRThVTXA0U1M1OUJNS1VhR0dyNzJVaUl0RExjazlkTThad3FVWktUN3RpSUZqTHNnM04tR1NkYXFBRjl0ajhvTDZMbmx0a1FPWjd2MlJ4ZV96UGl5UURMYzRncHQtanc3b3JUY1lxLURWalc4WlltUk9sdjBIci11S1hxbnJDMl9RUXhaNEpzRnFsR3N1UnppT0VQR0w3anZnT1RablpwOGxNcGQ3bldWSzB1M2JHeUZNNjd2aFNkYnR5ZF95RTBERVVoQmc3WlhaMDNtWlQ0?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 3.0,
+   "also": [],
+   "origin": "rss",
+   "src": "armymil",
+   "hint": "us",
+   "q": "",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 2.5,
+    "dh": 1,
+    "rel": 3.0
+   }
+  },
+  {
    "id": "0f7d50faf08e",
    "date": "2026-12-04",
    "ts": "2026-12-04T01:36",
@@ -175,6 +694,11 @@
      "source": "국방전자조달(D2B) · 공군제15특수임무비행단",
      "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
      "title": "[조달계획] 90t 크레인 외주정비"
+    },
+    {
+     "source": "국방전자조달(D2B) · 제20전투비행단",
+     "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+     "title": "[조달계획] 26-크레인 외주정비 용역"
     }
    ],
    "origin": "api",
@@ -610,6 +1134,44 @@
    }
   },
   {
+   "id": "5fe8939152ec",
+   "date": "2026-12-03",
+   "ts": "2026-12-03T09:00",
+   "title": "Usns Oscar V Peterson (T-Ao 206) Voyage Repair Availability (Vra)",
+   "source": "SAM.gov · Dept Of The Navy",
+   "url": "https://sam.gov/workspace/contract/opp/ec96f16012464677b2a11015645c45e7/view",
+   "lang": "en",
+   "summary": "Solicitation · N6264927RL008 · DEPT OF THE NAVY > NAVSUP · 마감 2026-12-15",
+   "score": 5.5,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "ram",
+    "mro"
+   ],
+   "kw": [
+    "신뢰도·가용도"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5.5,
+    "dh": 0,
+    "rel": 5.5
+   }
+  },
+  {
    "id": "2a2c673e03f5",
    "date": "2026-12-03",
    "ts": "2026-12-03T05:42",
@@ -893,6 +1455,47 @@
     "r": 6.0,
     "dh": 1,
     "rel": 3.0
+   }
+  },
+  {
+   "id": "c25894fdd57d",
+   "date": "2026-12-02",
+   "ts": "2026-12-02T15:40",
+   "title": "OpenText OpenStudio: One Aligned, Inc. helps the United States Navy shift to predictive maintenance",
+   "source": "OpenText Blogs",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5tWW55U0pJdWpPcFJENmZZekpoTmg0Zk5PdXc0eGVDdHVmTjlxR3ROTEY2T282R21icU1IVWF5ZEp5Q2MzdmM0dUNkTGhVUzV0S2h6cVRKLXZTeTVSQS1ZQWNxbmx3NUFDNHhR?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 5.5,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": "us",
+   "q": "Navy readiness maintenance AI ships",
+   "cats": [
+    "ram",
+    "mro"
+   ],
+   "kw": [
+    "예측정비"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 5.5,
+    "dh": 2,
+    "rel": 5.5
    }
   },
   {
@@ -1751,6 +2354,43 @@
     "r": 2.5,
     "dh": 1,
     "rel": 3.0
+   }
+  },
+  {
+   "id": "b6a351c8787b",
+   "date": "2026-12-01",
+   "ts": "2026-12-01T23:47",
+   "title": "국방수도 논산, 방산·항공정비 기업 1,078억 원 투자 유치",
+   "source": "글로컬타임스",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xbkRvVjBmTmthWWlKNll2VFoxSm9UUHE2MUZNd3M1T1JFUUdiN0s0MjF4VEl5REtUVnY4OF8zbnU4U2FGZXlONnU4UVl4ZjJpMWExYzRGZUg4V0k2a2FNWURIOC1rd05J0gFsQVVfeXFMUHdVQXMwNENkNVcxYkh4Mi14WEpDWGswaFBGdDlrbFdkR3JWZk5rU3FHQUdSdi1iV2Q1NS1OU3VxRVFOekdraWxPbTZxRFJhcmdkNFR4SGJhWlZHNzRrVWVVdHEyVlVyRWhUWHNl?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 3.5,
+   "also": [],
+   "origin": "rss",
+   "src": "kida",
+   "hint": "kr",
+   "q": "",
+   "cats": [
+    "mro",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 4.0,
+    "dh": 1,
+    "rel": 3.5
    }
   },
   {

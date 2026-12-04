@@ -1,13 +1,28 @@
 {
- "at": "2026-12-04 06:10",
+ "at": "2026-12-04 19:49",
  "base": "https://apis.data.go.kr/1690000/PrcurePlanInfoService",
  "ops": {
   "getDmstcPrcurePlanList": {
    "ok": true,
    "code": "00",
    "n": 100,
-   "head": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><beffatStndrdOthbcAt>미공개</beffatStndrdOthbcAt><bidMth>총액제</bidMth><cntrctMth>협상에의한계약(전자)</cntrctMth><dcsNo>51096</dcsNo><demandYear>2026</demandYear><excutTy>용역</excutTy><orderPrearngeMt>202701</order",
+   "head": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><beffatStndrdOthbcAt>미공개</beffatStndrdOthbcAt><bidMth>총액제</bidMth><cntrctMth>제한경쟁</cntrctMth><dcsNo>00030</dcsNo><demandYear>2027</demandYear><excutTy>용역</excutTy><orderPrearngeMt>202701</orderPrearngeMt><ornt>",
    "sample": [
+    {
+     "beffatStndrdOthbcAt": "미공개",
+     "bidMth": "총액제",
+     "cntrctMth": "제한경쟁",
+     "dcsNo": "00030",
+     "demandYear": "2027",
+     "excutTy": "용역",
+     "orderPrearngeMt": "202701",
+     "ornt": "국군재정관리단",
+     "orntCode": "UMM",
+     "progrsSttus": "조달판단중",
+     "progrsSttusCode": "19",
+     "reprsntPrdlstNm": "27-D-자운대 지역 통합 방제 용역",
+     "spcifyPrcureAt": "N"
+    },
     {
      "beffatStndrdOthbcAt": "미공개",
      "bidMth": "총액제",
@@ -26,33 +41,17 @@
     {
      "beffatStndrdOthbcAt": "미공개",
      "bidMth": "총액제",
-     "budgetAmount": "34760800",
+     "budgetAmount": "6036800",
      "cntrctMth": "수의계약",
-     "dcsNo": "53155",
+     "dcsNo": "53234",
      "demandYear": "2026",
-     "excutTy": "구매",
+     "excutTy": "제조/구매",
      "orderPrearngeMt": "202612",
-     "ornt": "3군단",
-     "orntCode": "LGT",
+     "ornt": "국방보안지원단",
+     "orntCode": "DSG",
      "progrsSttus": "계약완료",
      "progrsSttusCode": "35",
-     "reprsntPrdlstNm": "'26-12차 장성 참모부 OA비품 구매(26-GP-132)",
-     "spcifyPrcureAt": "N"
-    },
-    {
-     "beffatStndrdOthbcAt": "미공개",
-     "bidMth": "총액제",
-     "budgetAmount": "2890686143",
-     "cntrctMth": "수의계약",
-     "dcsNo": "9007",
-     "demandYear": "2026",
-     "excutTy": "제조",
-     "orderPrearngeMt": "202612",
-     "ornt": "유도무기총괄계약팀",
-     "orntCode": "ESA",
-     "progrsSttus": "원가계산중",
-     "progrsSttusCode": "26",
-     "reprsntPrdlstNm": "27년 패키지탄약(30mm차륜형대공포 3차 양산)",
+     "reprsntPrdlstNm": "26-4차 행정용품 구매(복사기 토너)",
      "spcifyPrcureAt": "N"
     }
    ]
@@ -134,8 +133,20 @@
    "ok": true,
    "code": "00",
    "n": 100,
-   "head": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><bidMth>총액제</bidMth><budgetAmount>0</budgetAmount><cntrctMth>일반경쟁</cntrctMth><cntrwkNm>26-A-00부대 건설사업관리용역(A351)</cntrwkNm><cntrwkNo>2026-20664</cntrwkNo><cntrwkSe>감리용역 </cntrwkSe><orderPrearng",
+   "head": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><bidMth>총액제</bidMth><budgetAmount>0</budgetAmount><cntrctMth>일반경쟁</cntrctMth><cntrwkNm>26-F-관사 신축(120세대) 전기감리용역(D052)</cntrwkNm><cntrwkNo>2026-20848</cntrwkNo><cntrwkSe>감리용역 </cntrwkSe><or",
    "sample": [
+    {
+     "bidMth": "총액제",
+     "budgetAmount": "0",
+     "cntrctMth": "일반경쟁",
+     "cntrwkNm": "26-F-관사 신축(120세대) 전기감리용역(D052)",
+     "cntrwkNo": "2026-20848",
+     "cntrwkSe": "감리용역",
+     "orderPrearngeMt": "202612",
+     "ornt": "국군재정관리단",
+     "orntCode": "UMM",
+     "progrsSttus": "집행계획"
+    },
     {
      "bidMth": "총액제",
      "budgetAmount": "0",
@@ -152,24 +163,12 @@
      "bidMth": "총액제",
      "budgetAmount": "0",
      "cntrctMth": "일반경쟁",
-     "cntrwkNm": "26-A-00부대 건설사업관리용역(A452)",
-     "cntrwkNo": "2026-20104",
-     "cntrwkSe": "기타용역",
+     "cntrwkNm": "20비 관사 신축(120세대) 소방감리용역",
+     "cntrwkNo": "2026-20833",
+     "cntrwkSe": "감리용역",
      "orderPrearngeMt": "202612",
-     "ornt": "국군재정관리단",
-     "orntCode": "UMM",
-     "progrsSttus": "집행계획"
-    },
-    {
-     "bidMth": "총액제",
-     "budgetAmount": "0",
-     "cntrctMth": "제한경쟁",
-     "cntrwkNm": "26-A-00부대 시설공사(1799)",
-     "cntrwkNo": "2026-20381",
-     "cntrwkSe": "일반공사",
-     "orderPrearngeMt": "202612",
-     "ornt": "국군재정관리단",
-     "orntCode": "UMM",
+     "ornt": "제20전투비행단",
+     "orntCode": "HDQ",
      "progrsSttus": "집행계획"
     }
    ]
