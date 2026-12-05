@@ -1,9 +1,22 @@
 {
- "sent": {},
- "chats": {},
+ "sent": {
+  "2026-12-04": "2026-12-05 10:19"
+ },
+ "chats": {
+  "-1005630327823": "Logistics Information System"
+ },
  "last": {
-  "at": "2026-12-05 10:15",
-  "msg": "텔레그램: 보낼 채널을 아직 못 찾음(봇을 채널 관리자로 넣고 채널에 글을 하나 올려 주세요)",
+  "at": "2026-12-05 10:19",
+  "msg": "텔레그램: 2026-12-04 요약 1곳 전송",
   "token": true
+ },
+ "diag": {
+  "bot": "Logistics_Information_System_BOT",
+  "updates": 2,
+  "kinds": [
+   "channel_post",
+   "my_chat_member"
+  ],
+  "webhook": false
  }
 }
