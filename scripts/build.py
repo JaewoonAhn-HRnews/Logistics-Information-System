@@ -309,6 +309,16 @@ def _claude_raw(prompt, max_tokens=3000, timeout=150):
         return json.loads(m2.group(0)) if m2 else {}
 
 
+_META = re.compile(r"(발췌|본문은 없|본문이 없|제목만으로|제목 범위|제목에서 (알 수|확인되는)|제목에 나타난|제목 외|세부 내용은 (확인|알 수))")
+
+
+def clean_meta(s):
+    """요약 속 '발췌가 없어 제목 범위로만 정리했다' 같은 작업 설명 문장을 뺀다(근거 표시는 b 필드가 맡음)."""
+    parts = re.split(r"(?<=[.다요])\s+", (s or "").strip())
+    keep = [t for t in parts if not _META.search(t)]
+    return " ".join(keep).strip() or (parts[0] if parts else "")
+
+
 def ai_article_summaries(arts, limit=160):
     """기사별 요약 + 미니 인포그래픽 카드(분야 라벨·한 줄 제목·핵심 3줄·아이콘). data/article_sums.json에 캐시."""
     path = DATA / "article_sums.json"
@@ -323,7 +333,7 @@ def ai_article_summaries(arts, limit=160):
                       "필드: s=1~2문장 요약(최대 120자), c=분야 라벨 2~6자(예: 조직·투자, 획득·계약, 예측정비, 수리부속, 정비인력, 정보체계, 공급망, 정책·예산), "
                       "h=핵심 한 줄 제목(최대 20자, 명사형으로 끝맺기), p=핵심 포인트 3개 배열(각 최대 26자, 명사형), "
                       f"i=아이콘 하나({', '.join(ICONS)} 중), b=근거('본문' 또는 '제목').\n"
-                      "규칙: 주어진 제목·본문 발췌에 있는 사실만 쓰고 추측하지 마세요. 발췌가 없으면 제목에서 알 수 있는 범위로만 쓰고 포인트를 2개로 줄여도 됩니다. 고유명사·숫자는 유지하세요.\n"
+                      "규칙: 주어진 제목·본문 발췌에 있는 사실만 쓰고 추측하지 마세요. 발췌가 없으면 제목에서 알 수 있는 범위로만 쓰고 포인트를 2개로 줄여도 됩니다. 이때 '발췌가 없어 제목 범위로 정리했다' 같은 작업 설명 문장은 쓰지 말고 b에만 '제목'으로 표시하세요. 고유명사·숫자는 유지하세요.\n"
                       '출력: JSON 객체 하나만. {"<id>": {"s": "", "c": "", "h": "", "p": ["", "", ""], "i": "", "b": ""}}\n\n'
                       + json.dumps(items, ensure_ascii=False))
             try:
@@ -338,6 +348,16 @@ def ai_article_summaries(arts, limit=160):
                 print(f"  ! 기사 카드 생성 실패: {e}", file=sys.stderr)
                 break
         save_json(path, cache)
+    fixed = 0
+    for v in cache.values():
+        if isinstance(v, dict) and v.get("s") and _META.search(v["s"]):
+            c = clean_meta(v["s"])
+            if c != v["s"]:
+                v["s"], fixed = c, fixed + 1
+                v["b"] = v.get("b") or "제목"
+    if fixed:
+        save_json(path, cache)
+        print(f"  요약 속 작업 설명 문장 {fixed}건 정리")
     n = 0
     for a in arts:
         v = cache.get(a["id"])
