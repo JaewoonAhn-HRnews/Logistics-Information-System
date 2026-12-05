@@ -85,6 +85,7 @@ def discover_chats(token, st):
             res = json.loads(r.read())
     except Exception as e:  # noqa: BLE001
         print(f"  ! 텔레그램 채널 찾기 실패: {e}", file=sys.stderr)
+        st["find_err"] = str(e)[:200].replace(token, "***")
         return []
     found = dict(st.get("chats", {}))
     for u in res.get("result", []):
@@ -106,14 +107,19 @@ def main():
     day = a.day or (now_kst().date() - timedelta(days=1)).isoformat()
     st_path = DATA / "telegram_state.json"
     st = load_json(st_path, {"sent": {}})
+    def note(msg):
+        print(msg)
+        if not a.dry:
+            st["last"] = {"at": now_kst().strftime("%Y-%m-%d %H:%M"), "msg": msg.lstrip("- "), "token": bool(token)}
+            save_json(st_path, st)
     if not a.dry and not token:
-        print("- 텔레그램: TELEGRAM_BOT_TOKEN 없음 — 건너뜀")
+        note("- 텔레그램: TELEGRAM_BOT_TOKEN 없음 — 건너뜀")
         return
     if not a.dry and not chats:
         chats = ",".join(discover_chats(token, st))
         save_json(st_path, st)
         if not chats:
-            print("- 텔레그램: 보낼 채널을 아직 못 찾음(봇을 채널 관리자로 넣고 채널에 글을 하나 올려 주세요)")
+            note("- 텔레그램: 보낼 채널을 아직 못 찾음(봇을 채널 관리자로 넣고 채널에 글을 하나 올려 주세요)")
             return
         print(f"- 텔레그램: 채널 자동 인식 {len(chats.split(','))}곳")
     if day in st["sent"] and not a.force:
@@ -132,11 +138,12 @@ def main():
             ok += 1 if send(token, c, msg) else 0
         except Exception as e:  # noqa: BLE001
             print(f"  ! 텔레그램 전송 실패({c[:4]}…): {e}", file=sys.stderr)
+            st["send_err"] = (getattr(e, "read", lambda: b"")().decode("utf-8", "ignore") or str(e))[:200]
     if ok:
         st["sent"][day] = now_kst().strftime("%Y-%m-%d %H:%M")
         st["sent"] = dict(sorted(st["sent"].items())[-60:])
         save_json(st_path, st)
-    print(f"- 텔레그램: {day} 요약 {ok}곳 전송")
+    note(f"- 텔레그램: {day} 요약 {ok}곳 전송")
 
 
 if __name__ == "__main__":
