@@ -2,6 +2,202 @@
  "month": "2026-12",
  "articles": [
   {
+   "id": "a7e5b68dcb06",
+   "date": "2026-12-06",
+   "ts": "2026-12-06T02:30",
+   "title": "[조달계획] 26-280, 항공기정비대대, 책상 등 3종",
+   "source": "국방전자조달(D2B) · 공군 제8전투비행단",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 공군 제8전투비행단 · 구매 · 수의계약 · 발주예정 2026.12 · 조달판단완료 · 판단번호 53470",
+   "score": 4.5,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "mro",
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [
+    "공군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [
+    "air"
+   ],
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 6.0,
+    "dh": 2,
+    "rel": 4.5
+   }
+  },
+  {
+   "id": "70f0b3427abe",
+   "date": "2026-12-06",
+   "ts": "2026-12-06T02:30",
+   "title": "[조달계획] AI기반 ACMI 수집분석체계 유지보수",
+   "source": "국방전자조달(D2B) · 공군제17전투비행단",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 공군제17전투비행단 · 용역 · 수의계약 · 발주예정 2026.12 · 조달판단완료 · 판단번호 53433",
+   "score": 2.5,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "ai",
+    "policy",
+    "ind"
+   ],
+   "kw": [
+    "AI"
+   ],
+   "ents": [
+    "공군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 6.0,
+    "dh": 0,
+    "rel": 2.5
+   }
+  },
+  {
+   "id": "926631d2bbc3",
+   "date": "2026-12-06",
+   "ts": "2026-12-06T02:30",
+   "title": "[조달계획] 두산아파트 cctv 정비 설치 납품",
+   "source": "국방전자조달(D2B) · 제50보병사단",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 제50보병사단 · 제조/구매 · 일반경쟁 · 발주예정 2026.12 · 조달판단중 · 판단번호 53409",
+   "score": 1.5,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "mro",
+    "policy"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 1,
+    "rel": 1.5
+   }
+  },
+  {
+   "id": "8555b1bc3ef5",
+   "date": "2026-12-05",
+   "ts": "2026-12-05T09:00",
+   "title": "Area Of Interest – Project Vector, Validated Executive-Led Commercial-Organic Transformation And Optimization For Readiness",
+   "source": "SAM.gov · Dept Of The Navy",
+   "url": "https://sam.gov/workspace/contract/opp/cdcda160462445c68e72d42bfc254367/view",
+   "lang": "en",
+   "summary": "Combined Synopsis/Solicitation · AoI-DIB-27-N02 · DEPT OF THE NAVY > NAVSUP · 마감 2026-12-21",
+   "score": 4.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 5.5,
+    "dh": 1,
+    "rel": 4.0
+   }
+  },
+  {
+   "id": "5d8e31d5a3db",
+   "date": "2026-12-05",
+   "ts": "2026-12-05T09:00",
+   "title": "Area Of Interest – Project Spar, Sustainment Parts Acceleration For Readiness",
+   "source": "SAM.gov · Dept Of The Navy",
+   "url": "https://sam.gov/workspace/contract/opp/4e516f465bb54d3da5da63b8da75ef7b/view",
+   "lang": "en",
+   "summary": "Combined Synopsis/Solicitation · AoI-DIB-27-003 · DEPT OF THE NAVY > NAVSUP · 마감 2026-12-21",
+   "score": 8.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "ram",
+    "parts",
+    "log"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "높음",
+    "r": 5.5,
+    "dh": 2,
+    "rel": 8.0
+   }
+  },
+  {
    "id": "3b3c4d72bb15",
    "date": "2026-12-05",
    "ts": "2026-12-05T08:12",
@@ -574,6 +770,47 @@
     "r": 3.5,
     "dh": 2,
     "rel": 5.5
+   }
+  },
+  {
+   "id": "6edf68eb94b1",
+   "date": "2026-12-04",
+   "ts": "2026-12-04T14:15",
+   "title": "Text - H.R.9366 - 119th Congress (2025-2026): Eastern Frontier Defense Infrastructure Readiness Act",
+   "source": "Congress.gov",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9wOEZRUW5vMEFPR0hMZEtoYW5IUGhuc0tMREJ3YUp5ZkpOTEJWS19lUVE3X2tUdUI0emp2bmxNZXlMOTQ5Y0pjZTRGYXhzVWpxTHVGbi1xQ1VoQVJhX1NqeHRxOTF2TDVGYUk4S0V0RFV5emM?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 4.0,
+   "also": [],
+   "origin": "rss",
+   "src": "crs",
+   "hint": "us",
+   "q": "",
+   "cats": [
+    "ram",
+    "policy"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 4.5,
+    "dh": 1,
+    "rel": 4.0
    }
   },
   {

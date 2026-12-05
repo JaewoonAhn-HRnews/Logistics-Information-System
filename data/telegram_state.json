@@ -6,8 +6,8 @@
   "-1005630327823": "Logistics Information System"
  },
  "last": {
-  "at": "2026-12-05 10:19",
-  "msg": "텔레그램: 2026-12-04 요약 1곳 전송",
+  "at": "2026-12-06 02:34",
+  "msg": "텔레그램: 2026-12-05 요약 0곳 전송",
   "token": true
  },
  "diag": {
@@ -18,5 +18,6 @@
    "my_chat_member"
   ],
   "webhook": false
- }
+ },
+ "send_err": "{\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: chat not found\"}"
 }
