@@ -2,7 +2,7 @@
 
 GitHub Secrets: TELEGRAM_BOT_TOKEN(봇 토큰), TELEGRAM_CHAT_ID(받을 대화 id, 여러 개면 쉼표로)
 - 전날(KST) 하루치 요약을 하루 한 번 보냅니다(아침 06:40 수집 뒤). 이미 보낸 날은 data/telegram_state.json에 기록해 다시 보내지 않습니다.
-- 테스트: python scripts/notify_telegram.py --day 2026-12-04 --force
+- 테스트: python scripts/notify_telegram.py --day 2026-12-04 --force (채널 ID 없이 토큰만 있으면 봇이 관리자인 채널을 자동 인식)
 """
 import argparse
 import html
