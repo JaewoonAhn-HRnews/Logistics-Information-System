@@ -88,6 +88,16 @@ def discover_chats(token, st):
         st["find_err"] = str(e)[:200].replace(token, "***")
         return []
     found = dict(st.get("chats", {}))
+    try:
+        with urllib.request.urlopen(f"https://api.telegram.org/bot{token}/getMe", timeout=20) as r:
+            me = json.loads(r.read()).get("result", {})
+        with urllib.request.urlopen(f"https://api.telegram.org/bot{token}/getWebhookInfo", timeout=20) as r:
+            wh = json.loads(r.read()).get("result", {})
+    except Exception:  # noqa: BLE001
+        me, wh = {}, {}
+    st["diag"] = {"bot": me.get("username"), "updates": len(res.get("result", [])),
+                  "kinds": sorted({k for u in res.get("result", []) for k in u if k != "update_id"}),
+                  "webhook": bool(wh.get("url"))}
     for u in res.get("result", []):
         for k in ("channel_post", "message", "my_chat_member"):
             c = (u.get(k) or {}).get("chat")
