@@ -737,6 +737,9 @@
       <div class="tut"><div class="tut-v"><video id="tut-video" controls preload="metadata" playsinline poster="assets/video/intro-poster.jpg"><source src="assets/video/intro.mp4" type="video/mp4">이 브라우저는 영상 재생을 지원하지 않습니다. <a href="assets/video/intro.mp4">영상 파일 내려받기</a></video>
         <div class="tut-act"><a class="btn ghost sm" href="assets/video/intro.mp4" download="군수정보인텔리전스_사용법.mp4">영상 내려받기(MP4)</a><span class="note">1080p · 한국어 내레이션·자막</span></div></div>
       <ol class="tut-ch" id="tut-ch">${TUT.map(([t, s, h, d, go], i) => `<li data-s="${s}"><button type="button"><span class="mono">${t}</span><b>${esc(h)}</b><span class="note">${esc(d)}</span></button>${go ? `<a href="${go}" class="tut-go">화면 열기 →</a>` : ""}</li>`).join("")}</ol></div>
+      <div class="tut2">${[["explain-lis","설명 영상 ① LIS와 군수지원체계","1분 30초 · 무기가 ‘싸울 수 있게’ 만드는 군수지원체계와, 그 정보 신경망인 국방군수통합정보체계(DELIIS)를 쉽게 설명합니다."],
+        ["scenario-2036","설명 영상 ② 2036 군수 현장 시나리오","2분 27초 · 수집 기사·국방 기획문서·통계를 종합해, 10년 뒤 함정 기지의 하루로 AI 군수정보체계의 활용 장면을 그립니다(전망 시나리오)."]].map(([f, h, d]) => `<div class="panel tut2-c"><video controls preload="none" playsinline poster="assets/video/${f}-poster.jpg"><source src="assets/video/${f}.mp4" type="video/mp4"></video>
+        <h3>${esc(h)}</h3><p class="note">${esc(d)}</p><a class="btn ghost sm" href="assets/video/${f}.mp4" download="${esc(h)}.mp4">영상 내려받기(MP4)</a></div>`).join("")}</div>
       <div class="panel prose"><h2>처음 쓰는 분을 위한 3단계</h2>
         <p><b>① 매일 아침</b> — <a href="#home">첫 화면</a>의 ‘일자별 뉴스 요약’과 착안점으로 전날 소식을 확인합니다.</p>
         <p><b>② 매주 말</b> — <a href="#weekly">주간 정리</a>에서 3분 브리핑·전주 대비·주간 흐름을 보고, ‘PPT 파일로 다운로드’로 보고에 씁니다. 지난 보고서는 <a href="#reports">보고서 게시판</a>에 쌓입니다.</p>
