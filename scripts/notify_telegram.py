@@ -78,6 +78,24 @@ def send(token, chat, text):
         return json.loads(r.read()).get("ok")
 
 
+def discover_chats(token, st):
+    """TELEGRAM_CHAT_ID가 없으면 봇이 관리자로 들어간 채널·그룹을 getUpdates에서 찾아 기록."""
+    try:
+        with urllib.request.urlopen(f"https://api.telegram.org/bot{token}/getUpdates?allowed_updates=%5B%22channel_post%22%2C%22message%22%2C%22my_chat_member%22%5D", timeout=20) as r:
+            res = json.loads(r.read())
+    except Exception as e:  # noqa: BLE001
+        print(f"  ! 텔레그램 채널 찾기 실패: {e}", file=sys.stderr)
+        return []
+    found = dict(st.get("chats", {}))
+    for u in res.get("result", []):
+        for k in ("channel_post", "message", "my_chat_member"):
+            c = (u.get(k) or {}).get("chat")
+            if c and c.get("type") in ("channel", "group", "supergroup"):
+                found[str(c["id"])] = c.get("title", "")
+    st["chats"] = found
+    return list(found)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--day")
@@ -88,9 +106,16 @@ def main():
     day = a.day or (now_kst().date() - timedelta(days=1)).isoformat()
     st_path = DATA / "telegram_state.json"
     st = load_json(st_path, {"sent": {}})
-    if not a.dry and (not token or not chats):
-        print("- 텔레그램: TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID 없음 — 건너뜀")
+    if not a.dry and not token:
+        print("- 텔레그램: TELEGRAM_BOT_TOKEN 없음 — 건너뜀")
         return
+    if not a.dry and not chats:
+        chats = ",".join(discover_chats(token, st))
+        save_json(st_path, st)
+        if not chats:
+            print("- 텔레그램: 보낼 채널을 아직 못 찾음(봇을 채널 관리자로 넣고 채널에 글을 하나 올려 주세요)")
+            return
+        print(f"- 텔레그램: 채널 자동 인식 {len(chats.split(','))}곳")
     if day in st["sent"] and not a.force:
         print(f"- 텔레그램: {day} 이미 보냄")
         return
