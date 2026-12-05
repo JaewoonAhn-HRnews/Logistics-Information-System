@@ -47,6 +47,46 @@
    }
   },
   {
+   "id": "9dbe41dc0372",
+   "date": "2026-12-05",
+   "ts": "2026-12-05T02:48",
+   "title": "Army connects training modernization to overall combat readiness at I/ITSEC 2026",
+   "source": "Army.mil",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSFAtMzdEMkZBZl9JVi14SDE0RVdacTRyOFJSSGlPNXdfQk02c3VqRldkVGZPbTZVRC10NjlhRGl0NUNxc0ZsbEJWWTVOUGQtZklmY1VCQkVrOGgtZFNWUmNfbnZoQ2M5MnJ6RHZXNkNiaGprSjZLWTVzX3duZk5laEdwNmhtUmhpU3JSUEgyNU5QMTljYjNVQW5DRzZ2TmpDYkNiWWdqZHVVVDV6Q0lmSDBJY2ZYQdIBuwFBVV95cUxNMVpIdjdKSWdKZUg0eUJMdnBEb0hNX0w3YTVLNG1KMEJWMlFUVzZFVjZfd1ZhTDdlT2lqX2JyMUFGQWxtQ0ZMVEZDaVhyZTZNOUE0ZGJlX2pWTkN4aVVTMFZGeVFNdGh5ajl1TFh4cXBrRFV1YkRuc296NGhxRGpNQ0l1alFXdTVDa1FNUlhSc3NPS01RTFVkLW11c01GT1ludUk5a056WUJhM2JKaWtXaThtRW5oY2trOEdJ?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 4.0,
+   "also": [],
+   "origin": "rss",
+   "src": "armymil",
+   "hint": "us",
+   "q": "",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 3.5,
+    "dh": 1,
+    "rel": 4.0
+   }
+  },
+  {
    "id": "313113373398",
    "date": "2026-12-05",
    "ts": "2026-12-05T02:26",
@@ -626,7 +666,13 @@
    "lang": "ko",
    "summary": "",
    "score": 3.5,
-   "also": [],
+   "also": [
+    {
+     "source": "전북제일신문",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ScUotQ0w3Q015RDdDN3pmeEtlQ3N6dHl4V2xpa0ZQTGJCR3F1NkN6WWJCaFlUZFpFc2tXS2NQWWFZaG5iM1RCcy1BODZNczZFWVg4SnZQVTQyN0Y3OVBXcUtGNVUxZzMyWEE?oc=5",
+     "title": "전북대, 79억 원 규모 국방 첨단소재·부품 시험평가 거점 구축"
+    }
+   ],
    "origin": "rss",
    "src": "krit",
    "hint": "kr",
@@ -1428,6 +1474,46 @@
     "r": 5,
     "dh": 1,
     "rel": 2.5
+   }
+  },
+  {
+   "id": "2218fea4143e",
+   "date": "2026-12-03",
+   "ts": "2026-12-03T17:00",
+   "title": "Fort McCoy organizations, garrison personnel support training, readiness during November 2026 training ops at installation",
+   "source": "Army.mil",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQQXNsVUFoY1VvVERvUmJfM25UNHZxWFB2QUYwUzVJclJuUDlQaGFrQkFZOEllcEI0SlVwZ1ROMVp4QkVPa0JHSEdjd2JqMnI2MGJkOGxsTjZrSDZ3YUxHZTdvd1lOZVRVQXVFaVN2elo2SEtVZjZMLVNhdEt6LS0tTFJZRzg3MUppUkN4TzJBNmlXZjRrMzNGNmIzUGU0Q1I1SktsdzJJaGFJMElaZXRZdzJZSGVSTFdmNjNiYTBlMU5lVWtSdmg5WDVETEFYb3VtN3RlalktN1djU3VLZWk2Zld1Vjhfa1NZYm9zbFBfZWQ4QdIB8gFBVV95cUxQQXNsVUFoY1VvVERvUmJfM25UNHZxWFB2QUYwUzVJclJuUDlQaGFrQkFZOEllcEI0SlVwZ1ROMVp4QkVPa0JHSEdjd2JqMnI2MGJkOGxsTjZrSDZ3YUxHZTdvd1lOZVRVQXVFaVN2elo2SEtVZjZMLVNhdEt6LS0tTFJZRzg3MUppUkN4TzJBNmlXZjRrMzNGNmIzUGU0Q1I1SktsdzJJaGFJMElaZXRZdzJZSGVSTFdmNjNiYTBlMU5lVWtSdmg5WDVETEFYb3VtN3RlalktN1djU3VLZWk2Zld1Vjhfa1NZYm9zbFBfZWQ4QQ?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 3.0,
+   "also": [],
+   "origin": "rss",
+   "src": "armymil",
+   "hint": "us",
+   "q": "",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 2.5,
+    "dh": 1,
+    "rel": 3.0
    }
   },
   {
