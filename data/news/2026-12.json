@@ -2,6 +2,51 @@
  "month": "2026-12",
  "articles": [
   {
+   "id": "3b3c4d72bb15",
+   "date": "2026-12-05",
+   "ts": "2026-12-05T08:12",
+   "title": "DLA Distribution Red River visit spotlights Army material audit readiness, supply chain precision",
+   "source": "Defense Logistics Agency (DLA) (.mil)",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RNGo4T2hjWTdaY2NiYWJwRzVQRC1rYXIwc0ctYjNNMG5pcU9aZkJFdWxIeXRxRTVsVmNVcV9RWENvV0lFZ25oS05kOU5BTzdLXzN6aG1odi1jMDN4YWRNalR1MnFLS1k?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 7.0,
+   "also": [],
+   "origin": "rss",
+   "src": "dla",
+   "hint": "us",
+   "q": "",
+   "cats": [
+    "ram",
+    "log"
+   ],
+   "kw": [
+    "가동률·준비태세",
+    "공급망"
+   ],
+   "ents": [
+    "DLA"
+   ],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "lis",
+    "wpn"
+   ],
+   "kind": "policy",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 5.5,
+    "dh": 1,
+    "rel": 7.0
+   }
+  },
+  {
    "id": "313113373398",
    "date": "2026-12-05",
    "ts": "2026-12-05T02:26",
@@ -362,16 +407,22 @@
    }
   },
   {
-   "id": "4a4ef73921bb",
+   "id": "25071bc4f238",
    "date": "2026-12-04",
-   "ts": "2026-12-04T18:23",
-   "title": "윌로그-국방혁신기술보안협회-한국해군과학기술학회, 국방 스마트 물류 고도화 업무협약 맺어",
-   "source": "디지털경제뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Cc1ZrUnFPMFRLYW1KNm45YmhXWURYMHRYNk1fR0RWWjhpY09UdEo1RTBIOS1zYjhSTG9vTUc5TzNXVmRqdTFUcFI0VTdralViS2liUUx5TEFkQnVxNGhpdkl5aWVkUGRRa1E?oc=5",
+   "ts": "2026-12-04T16:20",
+   "title": "윌로그, 국방혁신기술보안協·해군과학기술학회와 스마트 물류 MOU 체결",
+   "source": "헬로티",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wcDR4NnJFQndSbmlsdnVNb1VDTGdlUnM5aTFhOUFIbDBsLS13VWMxNXZBWUNUb1hOVWx4dDNidDVmU01OaFNtMDJJNDZJMmpUekVMQ00xX0ZQckRzVjRz?oc=5",
    "lang": "ko",
    "summary": "",
    "score": 4.5,
-   "also": [],
+   "also": [
+    {
+     "source": "디지털경제뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Cc1ZrUnFPMFRLYW1KNm45YmhXWURYMHRYNk1fR0RWWjhpY09UdEo1RTBIOS1zYjhSTG9vTUc5TzNXVmRqdTFUcFI0VTdralViS2liUUx5TEFkQnVxNGhpdkl5aWVkUGRRa1E?oc=5",
+     "title": "윌로그-국방혁신기술보안협회-한국해군과학기술학회, 국방 스마트 물류 고도화 업무협약 맺어"
+    }
+   ],
    "origin": "rss",
    "src": "gnews",
    "hint": null,
@@ -398,7 +449,7 @@
    "conf": {
     "src": "C",
     "lv": "중간",
-    "r": 5.5,
+    "r": 3.5,
     "dh": 1,
     "rel": 4.5
    }
@@ -811,6 +862,120 @@
     "r": 5,
     "dh": 1,
     "rel": 1.0
+   }
+  },
+  {
+   "id": "7ed342aa7454",
+   "date": "2026-12-04",
+   "ts": "2026-12-04T09:00",
+   "title": "Facility Investment Services For 99Th Readiness Division (Rd), Region 4",
+   "source": "SAM.gov · Dept Of The Army",
+   "url": "https://sam.gov/workspace/contract/opp/e406d1f256c1456e818416ee8d543960/view",
+   "lang": "en",
+   "summary": "Sources Sought · W912BU27RA0R4 · DEPT OF THE ARMY > US ARMY CORPS OF ENGINEERS · 마감 2026-12-11",
+   "score": 4.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [
+    "미 육군"
+   ],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 5.5,
+    "dh": 1,
+    "rel": 4.0
+   }
+  },
+  {
+   "id": "2dcf071cc36f",
+   "date": "2026-12-04",
+   "ts": "2026-12-04T09:00",
+   "title": "Digital Transformation & Enterprise Decision Support Rfi",
+   "source": "SAM.gov · Dept Of The Army",
+   "url": "https://sam.gov/workspace/contract/opp/78ac00c98e854dbdbea908eeef0592ef/view",
+   "lang": "en",
+   "summary": "Special Notice · W50RAJ27RFI_DT · DEPT OF THE ARMY > US ARMY ACQUISITION SUPPORT CENTER · 마감 2026-12-18",
+   "score": 1.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "policy"
+   ],
+   "kw": [],
+   "ents": [
+    "미 육군"
+   ],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "lis"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5.5,
+    "dh": 1,
+    "rel": 1.0
+   }
+  },
+  {
+   "id": "59e25b3f423b",
+   "date": "2026-12-04",
+   "ts": "2026-12-04T09:00",
+   "title": "Journal Of Defense Analytics And Logistics Publishing Service Bpa",
+   "source": "SAM.gov · Dept Of The Air Force",
+   "url": "https://sam.gov/workspace/contract/opp/72c5ea75de764ccc929756c5ee1b6e26/view",
+   "lang": "en",
+   "summary": "Combined Synopsis/Solicitation · \t FA860127Q0022 · DEPT OF THE AIR FORCE > AIR FORCE MATERIEL COMMAND · 마감 2026-12-09",
+   "score": 4.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "ai",
+    "log"
+   ],
+   "kw": [
+    "빅데이터"
+   ],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 0,
+    "rel": 4.0
    }
   },
   {

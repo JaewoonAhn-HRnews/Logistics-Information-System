@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05 02:26",
+ "at": "2026-12-05 09:36",
  "base": "https://apis.data.go.kr/1690000/PrcurePlanInfoService",
  "ops": {
   "getDmstcPrcurePlanList": {
@@ -41,17 +41,16 @@
     {
      "beffatStndrdOthbcAt": "미공개",
      "bidMth": "총액제",
-     "budgetAmount": "6036800",
      "cntrctMth": "수의계약",
-     "dcsNo": "53234",
+     "dcsNo": "53387",
      "demandYear": "2026",
-     "excutTy": "제조/구매",
+     "excutTy": "구매",
      "orderPrearngeMt": "202612",
-     "ornt": "국방보안지원단",
-     "orntCode": "DSG",
-     "progrsSttus": "계약완료",
-     "progrsSttusCode": "35",
-     "reprsntPrdlstNm": "26-4차 행정용품 구매(복사기 토너)",
+     "ornt": "종합보급창",
+     "orntCode": "LCJ",
+     "progrsSttus": "조달판단중",
+     "progrsSttusCode": "19",
+     "reprsntPrdlstNm": "(26육-물116)26년 병영도서관 도서 2차 구매",
      "spcifyPrcureAt": "N"
     }
    ]
