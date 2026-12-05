@@ -46,12 +46,12 @@ def _model(key, wk, per, by, sums):
     if wk.get("flow"):
         kbd = load_json(DATA / "kb" / "kb.json", {"tech": [], "tasks": [], "stasks": [], "sfields": []})
         f = wk["flow"]
-        flow = {"ov": f.get("ov", ""), "flows": f.get("flows", []),
+        flow = {"ov": f.get("ov", ""), "flows": f.get("flows", []), "regions": f.get("regions", {}),
                 "tech": [dict(x, desc=KB.describe(kbd, x["id"]) or "") for x in f.get("tech", [])],
                 "tasks": [dict(x, desc=KB.describe(kbd, x["id"]) or "") for x in f.get("tasks", [])]}
     return {"key": key, "start": per["start"], "end": per["end"], "week": key.replace("-W", "년 ") + "주차",
             "tag": v2.get("tag") or wk.get("core", ""), "core": wk.get("core", ""), "groups": groups, "imps": imps,
-            "recs": wk.get("recs", []), "flow": flow, "cmp": wk.get("cmp"), "n": no, "total": wk.get("n") or per.get("n", 0), "at": v2.get("at") or wk.get("at", "")}
+            "recs": wk.get("recs", []), "flow": flow, "cmp": wk.get("cmp"), "reg": {r: dict(v, items=[{"id": i, "h": (sums.get(i, {}).get("h") or by[i]["title"][:40]), "src": by[i].get("source", ""), "url": by[i].get("url", ""), "date": by[i]["date"]} for i in v.get("top", []) if i in by]) for r, v in (wk.get("reg") or {}).items()}, "n": no, "total": wk.get("n") or per.get("n", 0), "at": v2.get("at") or wk.get("at", "")}
 
 
 def _md(M, final):
@@ -75,6 +75,16 @@ def _md(M, final):
         L += ["## 주간 흐름 분석", "", f["ov"], ""] + [f"- **{x.get('t', '')}**({x.get('dir', '')}) — {x.get('d', '')}" for x in f["flows"]] + [""]
         if f["tech"] or f["tasks"]:
             L += ["**기술·과제 연계(국방기술기획서·전력지원체계 소요기획서)**", ""] + [f"- {x['desc'].split(':')[0]} — {x.get('why', '')}" for x in f["tech"] + f["tasks"]] + [""]
+    if M.get("reg"):
+        RN = {"us": "미국", "eu": "유럽", "kr": "한국", "etc": "그 외"}
+        L += ["## 국가별 주간 주요내용", ""]
+        for r in ("us", "eu", "kr", "etc"):
+            v = M["reg"].get(r)
+            if not v or not v.get("n"):
+                continue
+            L.append(f"**{RN[r]}** {v['n']}건 ({'+' if v['d'] >= 0 else ''}{v['d']}) — {((M.get('flow') or {}).get('regions') or {}).get(r, '')}  ")
+            L += [f"- [{x['h']}]({x['url']}) <sub>{x['src']} · {x['date']}</sub>" for x in v.get("items", [])[:3]]
+            L.append("")
     if M["imps"]:
         L += ["## 이번 주 핵심 시사점", ""] + [f"{i + 1}. **{r.get('t', '')}** — {r.get('d', '')}" for i, r in enumerate(M["imps"])] + [""]
     L += ["---", "군수정보 인텔리전스 자동 수집·정리. 원문은 각 기사 링크 참고."]
@@ -112,11 +122,13 @@ def save(wb, periods, arts, sums, today=None):
     items = sorted(idx.values(), key=lambda r: r["key"])
     for i, r in enumerate(items):
         r["no"] = i + 1
+        if (MDIR / f"{r['key']}.pptx").exists():
+            r["ppt"] = f"reports/{r['key']}.pptx"
     items.reverse()
     save_json(RDIR / "index.json", {"updated": now, "items": items})
     rows = ["| 번호 | 보고서 | 기간 | 3분 브리핑 | 기사 | 상태 | 작성 |", "|---:|---|---|---|---:|---|---|"]
     for r in items:
-        rows.append(f"| {r['no']} | [{r['week']}]({r['key']}.md) | {r['start']} ~ {r['end'][5:]} | {r['tag']} | {r['n']} | "
+        rows.append(f"| {r['no']} | [{r['week']}]({r['key']}.md){' · [PPT](' + r['key'] + '.pptx)' if r.get('ppt') else ''} | {r['start']} ~ {r['end'][5:]} | {r['tag']} | {r['n']} | "
                     f"{'확정' if r['final'] else '진행 중'} | {r['created'][:10]} |")
     (MDIR / "README.md").write_text(
         "# 주간 보고서 게시판\n\n매주 자동 수집 기사로 만든 ‘국방 군수·AI 주간 보고서’를 쌓아 둡니다. "

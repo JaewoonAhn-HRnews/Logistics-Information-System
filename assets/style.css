@@ -751,3 +751,13 @@ th { color: var(--muted); font-weight: 600; font-size: 12px; position: sticky; t
 .tut-ch button b { font-size: 14.5px; } .tut-ch button .note { font-size: 12.5px; }
 .tut-go { font-size: 12px; font-weight: 600; white-space: nowrap; padding: 0 12px; }
 @media (max-width: 900px) { .tut { grid-template-columns: 1fr; } .tut-ch { max-height: none; } }
+
+/* ---------- 국가별 주간 주요내용 ---------- */
+.reg-g { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.reg-c { border: 1px solid var(--line); border-top: 5px solid var(--rc, var(--accent)); border-radius: 10px; padding: 12px 14px; background: var(--surface); }
+.reg-us { --rc: #1f4fa3; } .reg-eu { --rc: #6a3fb0; } .reg-kr { --rc: #0b7a70; } .reg-etc { --rc: #a26a0c; }
+.reg-h { display: flex; align-items: center; gap: 8px; } .reg-h b { font-size: 16px; } .reg-f { font-size: 18px; }
+.reg-n { margin-left: auto; font-family: var(--font-mono); font-size: 13px; } .reg-n em { font-style: normal; font-weight: 700; }
+.reg-t { margin: 8px 0 6px; font-size: 14px; line-height: 1.55; color: var(--ink); }
+.reg-l { margin: 4px 0 0; padding-left: 18px; font-size: 13.5px; } .reg-l li { margin: 3px 0; }
+@media (max-width: 900px) { .reg-g { grid-template-columns: 1fr; } }

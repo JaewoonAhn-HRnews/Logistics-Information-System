@@ -292,7 +292,21 @@ def _claude_raw(prompt, max_tokens=3000, timeout=150):
         res = json.loads(r.read())
     txt = "".join(b.get("text", "") for b in res.get("content", []))
     m = re.search(r"\{.*\}", txt, re.S)
-    return json.loads(m.group(0)) if m else {}
+    if not m:
+        return {}
+    try:
+        return json.loads(m.group(0))
+    except json.JSONDecodeError:
+        # 따옴표 이스케이프 누락 등: 한 번 더 '유효한 JSON으로만 고쳐 달라'고 요청
+        fix = json.dumps({"model": model, "max_tokens": max_tokens, "messages": [{"role": "user", "content":
+              "다음 텍스트를 내용은 바꾸지 말고 유효한 JSON 하나로만 고쳐 출력하세요(문자열 안의 큰따옴표는 이스케이프).\n\n" + m.group(0)}]}).encode()
+        req2 = urllib.request.Request("https://api.anthropic.com/v1/messages", data=fix, headers={
+            "x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"})
+        with urllib.request.urlopen(req2, timeout=timeout) as r:
+            res2 = json.loads(r.read())
+        t2 = "".join(b.get("text", "") for b in res2.get("content", []))
+        m2 = re.search(r"\{.*\}", t2, re.S)
+        return json.loads(m2.group(0)) if m2 else {}
 
 
 def ai_article_summaries(arts, limit=160):
@@ -487,19 +501,21 @@ def weekly_flow(wb, groups, links, kbd, recent=3):
         items = [a for a in sorted(groups["week"].get(k, []), key=weight, reverse=True) if a.get("origin") != "api"][:45]
         if not items:
             continue
-        h = _h.sha1(("flow|" + "|".join(sorted(a["id"] for a in items))).encode()).hexdigest()[:10]
+        h = _h.sha1(("flow2|" + "|".join(sorted(a["id"] for a in items))).encode()).hexdigest()[:10]
         if wk.get("flow", {}).get("h") == h:
             continue
         cands = _kb_cands([a["id"] for a in items], links, kbd, 14)
         prev = wb.get(sorted(wb)[sorted(wb).index(k) - 1], {}) if sorted(wb).index(k) > 0 else {}
-        lines = [f"- [{a['date'][5:]}] {a['title'][:90]} ({a.get('source', '')[:20]})" for a in items]
+        RN = {"us": "미국", "eu": "유럽", "kr": "한국", "etc": "그외"}
+        lines = [f"- [{a['date'][5:]}][{RN.get(a.get('region'), '그외')}] {a['title'][:90]} ({a.get('source', '')[:20]})" for a in items]
         prompt = (f"다음은 {k} 한 주 동안 수집한 국방 군수·정비·군수 AI 기사, 지난주 핵심 요약, 관련될 수 있는 우리 군 공개 기획문서 항목입니다.\n"
                   "이번 주의 '일반적인 흐름'을 분석하세요. 출력은 JSON 하나만:\n"
                   '{"ov": "주간 흐름 개관 2~3문장(최대 220자, 지난주와 달라진 점 포함)", '
                   '"flows": [{"t": "흐름 제목(최대 16자)", "d": "설명(최대 90자)", "dir": "확대|지속|전환|신규 중 하나"}], '
                   '"tech": [{"id": "기획문서 항목 id", "why": "이번 주 기사와의 기술 연계성(최대 60자)"}], '
-                  '"tasks": [{"id": "기획문서 항목 id", "why": "과제 연계성·우리 군 시사점(최대 60자)"}]}\n'
-                  "규칙: flows 3개. tech는 T-·F- 항목에서, tasks는 K-·S- 항목에서 각 최대 3개, 실제 연계가 있을 때만. 기사·문서에 없는 사실은 쓰지 않음.\n\n"
+                  '"tasks": [{"id": "기획문서 항목 id", "why": "과제 연계성·우리 군 시사점(최대 60자)"}], '
+                  '"regions": {"us": "미국의 이번 주 주요내용 2문장(최대 130자)", "eu": "유럽", "kr": "한국", "etc": "그외 국가"}}\n'
+                  "규칙: flows 3개. regions는 기사 앞의 [지역] 표시 기준으로, 해당 지역 기사가 없으면 빈 문자열. tech는 T-·F- 항목에서, tasks는 K-·S- 항목에서 각 최대 3개, 실제 연계가 있을 때만. 기사·문서에 없는 사실은 쓰지 않음.\n\n"
                   f"[지난주 요약] {prev.get('core', '')}\n\n[이번 주 기사]\n" + "\n".join(lines)
                   + "\n\n[기획문서 후보]\n" + "\n".join(f"{c['id']}: {c['desc']}" for c in cands))
         try:
@@ -509,6 +525,7 @@ def weekly_flow(wb, groups, links, kbd, recent=3):
                 wk["flow"] = {"h": h, "ov": got["ov"], "flows": got.get("flows", [])[:3],
                               "tech": [x for x in got.get("tech", []) if isinstance(x, dict) and x.get("id") in ok][:3],
                               "tasks": [x for x in got.get("tasks", []) if isinstance(x, dict) and x.get("id") in ok][:3],
+                              "regions": {k: str(v)[:200] for k, v in (got.get("regions") or {}).items() if k in ("us", "eu", "kr", "etc") and v},
                               "at": now_kst().strftime("%Y-%m-%d %H:%M")}
         except Exception as e:  # noqa: BLE001
             print(f"  ! 주간 흐름 실패({k}): {e}", file=sys.stderr)
@@ -571,6 +588,11 @@ def week_compare(wb, periods, arts):
                     break
             themes.append({"streak": streak, "prev": match})
         n, pn = cur.get("n", 0), prev.get("n", 0)
+        reg = {}
+        for r in ("us", "eu", "kr", "etc"):
+            ra = sorted([a for a in arts if a.get("region") == r and week_key(to_date(a["date"])) == k and a.get("origin") != "api"], key=weight, reverse=True)
+            reg[r] = {"n": cur.get("regions", {}).get(r, 0), "d": cur.get("regions", {}).get(r, 0) - prev.get("regions", {}).get(r, 0), "top": [a["id"] for a in ra[:4]]}
+        wb[k]["reg"] = reg
         wb[k]["cmp"] = {"prev": pk, "prev_label": prev.get("label", pk), "n": n, "pn": pn, "d": n - pn, "pct": round((n - pn) / pn * 100) if pn else None,
                         "regions": dd(cur.get("regions", {}), prev.get("regions", {})), "domains": dd(cur.get("domains", {}), prev.get("domains", {})),
                         "kinds": dd(cur.get("kinds", {}), prev.get("kinds", {})), "new_kw": new_kw, "up_kw": up_kw, "down_kw": down_kw, "themes": themes}

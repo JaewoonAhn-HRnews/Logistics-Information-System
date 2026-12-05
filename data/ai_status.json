@@ -1,10 +1,9 @@
 {
- "checked": "2026-12-05 02:26",
- "has_key": true,
- "key_kind": "sk-ant-usr…",
+ "checked": "2026-12-05 09:33",
+ "has_key": false,
+ "key_kind": "없음",
  "model": "claude-sonnet-5-5",
- "ok": true,
- "calls_ok": 10,
- "calls_fail": 2,
- "last_err": "JSONDecodeError: Expecting ',' delimiter: line 1 column 736 (char 735)"
+ "calls_ok": 0,
+ "calls_fail": 0,
+ "last_err": ""
 }

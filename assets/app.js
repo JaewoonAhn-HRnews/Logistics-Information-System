@@ -310,7 +310,7 @@
         <button class="navbtn" id="p-next" ${i <= 0 ? "disabled" : ""} aria-label="다음">›</button>
         <span class="note">기록이 있는 기간만 표시 · 전체 ${keys.length}개</span>
       </div>
-      ${kind === "week" ? briefHTML(key, s) + flowHTML(key) + igHTML(key, s) : ""}
+      ${kind === "week" ? briefHTML(key, s) + flowHTML(key) + regHTML(WB[key]?.reg, WB[key]?.flow) + igHTML(key, s) : ""}
       ${kind === "day" ? insHTML(key) : ""}
       <div class="grid-2">
         <div class="panel">
@@ -450,7 +450,7 @@
     });
     const imps = (v2.imps && v2.imps.length ? v2.imps : (b.recs || [])).slice(0, 4);
     return { key, start: s.start, end: s.end, week: key.replace("-W", "년 ") + "주차", tag: v2.tag || b.core || "", core: b.core || "",
-      groups, imps, recs: b.recs || [], flow: b.flow || null, cmp: b.cmp || null, n: no, total: b.n || s.n, at: v2.at || b.at || "" };
+      groups, imps, recs: b.recs || [], flow: b.flow || null, cmp: b.cmp || null, reg: b.reg || null, n: no, total: b.n || s.n, at: v2.at || b.at || "" };
   }
   function wrBanner(icon, col, W = 400, H = 92) {
     const m = WR_MOTIF[icon] || WR_MOTIF.gear, id = "g" + Math.random().toString(36).slice(2, 7);
@@ -495,7 +495,7 @@
   function svgToPng(svg, w, h) {
     return new Promise(res => {
       const img = new Image(), cv = document.createElement("canvas"); cv.width = w; cv.height = h;
-      img.onload = () => { const x = cv.getContext("2d"); x.drawImage(img, 0, 0, w, h); res(cv.toDataURL("image/png")); };
+      img.onload = () => { const x = cv.getContext("2d"); x.drawImage(img, 0, 0, w, h); res(cv.toDataURL("image/jpeg", 0.86)); };
       img.onerror = () => res(null);
       img.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
     });
@@ -643,6 +643,22 @@
           { text: x.why || "", options: { fontSize: 10, color: "1F2937", fontFace: F } }]); });
         sf.addTable(rows, { x: 0.35, y: 3.92, w: 12.6, colW: [2.6, 4.6, 5.4], border: { type: "solid", color: "DCE3EC", pt: 0.6 }, valign: "middle", margin: 0.05 });
       }
+    }
+    // 2-2) 국가별 주간 주요내용
+    if (M.reg) {
+      const sr = P.addSlide(); sr.background = { color: "F4F7FB" };
+      sr.addShape(P.ShapeType.rect, { x: 0, y: 0, w: 13.333, h: 0.78, fill: { color: NAVY } });
+      sr.addText("국가별 주간 주요내용", { x: 0.35, y: 0.1, w: 9, h: 0.58, fontSize: 24, bold: true, color: "FFFFFF", fontFace: F, valign: "middle", margin: 0 });
+      sr.addText(M.week, { x: 9.3, y: 0.1, w: 3.75, h: 0.58, fontSize: 11, color: "FFFFFF", fontFace: F, align: "right", valign: "middle", margin: 0 });
+      const RC = { us: "1F4FA3", eu: "6A3FB0", kr: "0B7A70", etc: "A26A0C" }, txt = (M.flow && M.flow.regions) || {};
+      ["us", "eu", "kr", "etc"].forEach((r, i) => {
+        const v = M.reg[r] || { n: 0, d: 0 }, it = regItems(v).slice(0, 3), x = 0.35 + (i % 2) * 6.38, y = 0.98 + Math.floor(i / 2) * 3.2;
+        sr.addShape(P.ShapeType.roundRect, { x, y, w: 6.25, h: 3.05, fill: { color: "FFFFFF" }, line: { color: RC[r], width: 1.25 }, rectRadius: 0.06 });
+        sr.addShape(P.ShapeType.rect, { x: x + 0.01, y: y + 0.01, w: 6.23, h: 0.5, fill: { color: RC[r] } });
+        sr.addText(`${RFLAG[r][1]}   ${v.n}건 (전주 대비 ${v.d > 0 ? "+" : ""}${v.d})`, { x: x + 0.2, y: y + 0.01, w: 5.9, h: 0.5, fontSize: 15, bold: true, color: "FFFFFF", fontFace: F, valign: "middle", margin: 0 });
+        sr.addText(txt[r] || (v.n ? "" : "이번 주 수집 기사 없음"), { x: x + 0.2, y: y + 0.6, w: 5.85, h: 1.05, fontSize: 11.5, color: "1F2937", fontFace: F, margin: 0, valign: "top", fit: "shrink" });
+        if (it.length) sr.addText(it.map(a => ({ text: `• ${a.h}`, options: { breakLine: true, hyperlink: a.url ? { url: a.url } : undefined } })), { x: x + 0.2, y: y + (txt[r] ? 1.7 : 0.65), w: 5.85, h: txt[r] ? 1.25 : 2.3, fontSize: 10.5, color: "16233A", fontFace: F, margin: 0, valign: "top", paraSpaceAfter: 3, fit: "shrink" });
+      });
     }
     // 3) 시사점·제언
     const s3 = P.addSlide(); s3.background = { color: "F4F7FB" };
@@ -883,14 +899,29 @@
     const v = INS[d]; if (!v || !(v.pts || []).length) return "";
     return `<div class="ins"><div class="ins-h">착안점</div>${v.pts.map(x => `<div class="ins-i"><b>${esc(x.t)}</b><span>${esc(x.d)}</span>${(x.kb || []).map(k => `<a href="#kb/${encodeURIComponent(k)}" class="ins-kb">${esc(k)}</a>`).join("")}</div>`).join("")}</div>`;
   }
-  function flowHTML(key) {
-    const f = WB[key]?.flow; if (!f) return "";
+  function flowHTML(key, fo) {
+    const f = fo || WB[key]?.flow; if (!f || !f.ov) return "";
     const DIRC = { 확대: "#c0453a", 지속: "#1b6aa0", 전환: "#6a3fb0", 신규: "#0f7a5c" };
     const kb = (f.tech || []).concat(f.tasks || []);
     return `<div class="panel wkflow" id="wk-flow"><div class="sec-head"><h2>주간 흐름 분석</h2><span class="note">AI 분석 · ${esc(f.at || "")}</span></div>
       <p class="flow-ov">${esc(f.ov)}</p>
       <div class="flow-g">${(f.flows || []).map((x, i) => `<div class="flow-c" style="--c:${DIRC[x.dir] || "#475569"}"><div><span class="flow-n">${i + 1}</span><b>${esc(x.t)}</b><em>${esc(x.dir || "")}</em></div><p>${esc(x.d)}</p></div>`).join("")}</div>
       ${kb.length ? `<h3 class="flow-kh">기술·과제 연계 <span class="note">국방기술기획서·전력지원체계 소요기획서 기준</span></h3><div class="kb-grid" id="flow-kb" data-kb='${esc(JSON.stringify(kb))}'><p class="note">불러오는 중…</p></div>` : ""}</div>`;
+  }
+
+  const RFLAG = { us: ["🇺🇸", "미국"], eu: ["🇪🇺", "유럽"], kr: ["🇰🇷", "한국"], etc: ["🌐", "그 외"] };
+  function regItems(v) {
+    if (v.items) return v.items;
+    return (v.top || []).filter(i => BYID[i]).map(i => ({ id: i, h: SUMS[i]?.h || BYID[i].title, src: BYID[i].source || "", url: BYID[i].url, date: BYID[i].date }));
+  }
+  function regHTML(reg, flow) {
+    if (!reg) return "";
+    const txt = (flow && flow.regions) || {};
+    return `<div class="panel" id="wk-reg"><div class="sec-head"><h2>국가별 주간 주요내용</h2><span class="note">기사 수는 전주 대비 증감 · 요약은 AI 분석</span></div>
+      <div class="reg-g">${["us", "eu", "kr", "etc"].map(r => { const v = reg[r] || { n: 0, d: 0 }; const it = regItems(v);
+        return `<div class="reg-c reg-${r}"><div class="reg-h"><span class="reg-f">${RFLAG[r][0]}</span><b>${RFLAG[r][1]}</b><span class="reg-n">${v.n}건 ${arrow(v.d)}</span></div>
+        ${txt[r] ? `<p class="reg-t">${esc(txt[r])}</p>` : (v.n ? "" : '<p class="note">이번 주 수집 기사 없음</p>')}
+        ${it.length ? `<ul class="reg-l">${it.slice(0, 3).map(x => `<li>${BYID[x.id] ? `<a href="#" data-nc="${x.id}">${esc(x.h)}</a>` : `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.h)}</a>`}<span class="note"> · ${esc((x.src || "").slice(0, 24))}</span></li>`).join("")}</ul>` : ""}</div>`; }).join("")}</div></div>`;
   }
   async function fillFlowKB() {
     const el = $("#flow-kb"); if (!el) return;
@@ -946,7 +977,9 @@
       sec.innerHTML = head + `<div class="rp-nav"><a class="btn ghost" href="#reports">← 목록</a>
           <span class="rp-st ${M.final ? "fin" : ""}">${M.final ? "확정" : "진행 중"}</span><span class="note">No.${r ? r.no : ""} · 작성 ${esc(M.created || "")} · 최종 갱신 ${esc(M.updated || "")}</span>
           <span class="rp-pn">${prev ? `<a href="#reports/${prev.key}">‹ ${esc(prev.week)}</a>` : ""}${next ? `<a href="#reports/${next.key}">${esc(next.week)} ›</a>` : ""}</span></div>
-        ${wrHTML(M, { extra: `<a class="btn ghost" href="https://github.com/JaewoonAhn-HRnews/Logistics-Information-System/blob/main/reports/${arg}.md" target="_blank" rel="noopener">GitHub 원문(.md)</a><a class="btn ghost" href="#weekly/${arg}">그 주 전체 분석</a>` })}`;
+        ${wrHTML(M, { extra: `${r && r.ppt ? `<a class="btn ghost" href="${esc(r.ppt)}" download>저장된 PPT 파일</a>` : ""}<a class="btn ghost" href="https://github.com/JaewoonAhn-HRnews/Logistics-Information-System/blob/main/reports/${arg}.md" target="_blank" rel="noopener">GitHub 원문(.md)</a><a class="btn ghost" href="#weekly/${arg}">그 주 전체 분석</a>` })}
+        ${flowHTML(arg, M.flow)}${regHTML(M.reg, M.flow)}`;
+      fillFlowKB();
       $("#wb-ppt", sec).onclick = () => wrPPT(M);
       $("#wb-save", sec).onclick = () => savePNG("#wb-card", `주간보고서_${arg}.png`, "#ffffff");
       return;
