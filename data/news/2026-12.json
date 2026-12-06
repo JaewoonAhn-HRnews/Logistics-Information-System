@@ -2,6 +2,46 @@
  "month": "2026-12",
  "articles": [
   {
+   "id": "5ff1ff5b36bb",
+   "date": "2026-12-06",
+   "ts": "2026-12-06T23:10",
+   "title": "US Navy Readiness in Focus as China Studies Iran War",
+   "source": "www.stl.news",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlak1EV2ZjVFdCdTRuYTlVaGpVMV9aVFFrdlMtVW8xUG1hd0dib29BWGc1RXZlMHlZRldtUGlYMmI5Q3pub3UzNVFGZ1UtSDRVbGlnMFlUcEVwNm5jZUIwbzJvUHVVNWlnejZfLXFSLWh2M3pyZnN1MzRqMkctbXc?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 4.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": "us",
+   "q": "Navy readiness maintenance AI ships",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 3.5,
+    "dh": 1,
+    "rel": 4.0
+   }
+  },
+  {
    "id": "cde37a2ebdb3",
    "date": "2026-12-06",
    "ts": "2026-12-06T17:58",
@@ -35,6 +75,48 @@
     "r": 6.0,
     "dh": 0,
     "rel": 1.0
+   }
+  },
+  {
+   "id": "b5326f102489",
+   "date": "2026-12-06",
+   "ts": "2026-12-06T08:16",
+   "title": "DLA Distribution leaders align on modernization, readiness, audit at summit",
+   "source": "Defense Logistics Agency (DLA) (.mil)",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ib0NKWEVLX3BERmY3M0lYNTVBWk8wa1U5SkRIMnBUcG1LdjYwc1VmLUlIdTJiSk96MFZlRTRjbVN0VnBETVNZWTRiWXZiOTNDSDRZU0FkWFc5cVF5N1RWS2x0Y2NPU0U?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 4.0,
+   "also": [],
+   "origin": "rss",
+   "src": "dla",
+   "hint": "us",
+   "q": "",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [
+    "DLA"
+   ],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "policy",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 4.5,
+    "dh": 1,
+    "rel": 4.0
    }
   },
   {

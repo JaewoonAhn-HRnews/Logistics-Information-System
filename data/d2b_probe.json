@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06 17:58",
+ "at": "2026-12-07 02:29",
  "base": "https://apis.data.go.kr/1690000/PrcurePlanInfoService",
  "ops": {
   "getDmstcPrcurePlanList": {
@@ -41,17 +41,17 @@
     {
      "beffatStndrdOthbcAt": "미공개",
      "bidMth": "총액제",
-     "budgetAmount": "1497000",
+     "budgetAmount": "4552400",
      "cntrctMth": "수의계약",
-     "dcsNo": "53511",
+     "dcsNo": "53563",
      "demandYear": "2026",
      "excutTy": "구매",
      "orderPrearngeMt": "202612",
-     "ornt": "공군교육사령부",
-     "orntCode": "HCM",
-     "progrsSttus": "계약완료",
-     "progrsSttusCode": "35",
-     "reprsntPrdlstNm": "26-11-360 군사경찰대대 일자책상 등 2품목",
+     "ornt": "공군작사근무지원단",
+     "orntCode": "HDT",
+     "progrsSttus": "조달판단완료",
+     "progrsSttusCode": "22",
+     "reprsntPrdlstNm": "에어컨 1품목(근-26-137, 138, 147)",
      "spcifyPrcureAt": "N"
     }
    ]
