@@ -102,7 +102,16 @@ def discover_chats(token, st):
         for k in ("channel_post", "message", "my_chat_member"):
             c = (u.get(k) or {}).get("chat")
             if c and c.get("type") in ("channel", "group", "supergroup"):
+                if k == "my_chat_member":
+                    stt = ((u[k].get("new_chat_member") or {}).get("status"))
+                    if stt in ("left", "kicked"):
+                        st.setdefault("bad_chats", {})[str(c["id"])] = "removed"
+                        found.pop(str(c["id"]), None)
+                        continue
+                    st.get("bad_chats", {}).pop(str(c["id"]), None)
                 found[str(c["id"])] = c.get("title", "")
+    for b in st.get("bad_chats", {}):
+        found.pop(b, None)
     st["chats"] = found
     return list(found)
 
@@ -143,17 +152,45 @@ def main():
         print(msg)
         return
     ok = 0
-    for c in [x.strip() for x in chats.split(",") if x.strip()]:
-        try:
-            ok += 1 if send(token, c, msg) else 0
-        except Exception as e:  # noqa: BLE001
-            print(f"  ! 텔레그램 전송 실패({c[:4]}…): {e}", file=sys.stderr)
-            st["send_err"] = (getattr(e, "read", lambda: b"")().decode("utf-8", "ignore") or str(e))[:200]
+    env_chat = bool(os.environ.get("TELEGRAM_CHAT_ID", "").strip())
+    tried, bad = set(), st.setdefault("bad_chats", {})
+    targets = [x.strip() for x in chats.split(",") if x.strip()]
+    for round_ in range(2):
+        for c in targets:
+            if c in tried:
+                continue
+            tried.add(c)
+            try:
+                ok += 1 if send(token, c, msg) else 0
+                st.setdefault("ok_chats", {})[c] = now_kst().strftime("%Y-%m-%d %H:%M")
+            except Exception as e:  # noqa: BLE001
+                body = (getattr(e, "read", lambda: b"")().decode("utf-8", "ignore") or str(e))[:300]
+                print(f"  ! 텔레그램 전송 실패({c[:6]}…): {body}", file=sys.stderr)
+                st["send_err"] = {"chat": c, "src": "secret" if env_chat else "auto", "err": body}
+                try:
+                    mig = json.loads(body).get("parameters", {}).get("migrate_to_chat_id")
+                except Exception:  # noqa: BLE001
+                    mig = None
+                if mig:
+                    st.setdefault("chats", {})[str(mig)] = st.get("chats", {}).pop(c, "")
+                    targets.append(str(mig))
+                elif any(k in body for k in ("chat not found", "kicked", "not a member", "Forbidden")):
+                    bad[c] = now_kst().strftime("%Y-%m-%d %H:%M")
+                    st.get("chats", {}).pop(c, None)
+        if ok or round_ == 1:
+            break
+        # 실패한 채널은 빼고, 봇이 지금 들어가 있는 채널을 다시 찾아 한 번 더 시도
+        fresh = [x for x in discover_chats(token, st) if x not in tried and x not in bad]
+        save_json(st_path, st)
+        if not fresh:
+            break
+        print(f"- 텔레그램: 채널 다시 찾음 {len(fresh)}곳 → 재시도")
+        targets = fresh
     if ok:
         st["sent"][day] = now_kst().strftime("%Y-%m-%d %H:%M")
         st["sent"] = dict(sorted(st["sent"].items())[-60:])
         save_json(st_path, st)
-    note(f"- 텔레그램: {day} 요약 {ok}곳 전송")
+    note(f"- 텔레그램: {day} 요약 {ok}곳 전송" + ("" if ok else " (send_err 확인)"))
 
 
 if __name__ == "__main__":
