@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06 11:43",
+ "at": "2026-12-06 17:58",
  "base": "https://apis.data.go.kr/1690000/PrcurePlanInfoService",
  "ops": {
   "getDmstcPrcurePlanList": {
@@ -41,16 +41,17 @@
     {
      "beffatStndrdOthbcAt": "미공개",
      "bidMth": "총액제",
+     "budgetAmount": "1497000",
      "cntrctMth": "수의계약",
-     "dcsNo": "53469",
+     "dcsNo": "53511",
      "demandYear": "2026",
      "excutTy": "구매",
      "orderPrearngeMt": "202612",
-     "ornt": "공군 제8전투비행단",
-     "orntCode": "HDF",
-     "progrsSttus": "조달판단중",
-     "progrsSttusCode": "19",
-     "reprsntPrdlstNm": "26-284, 공병대대, 분말소화기 등 2종",
+     "ornt": "공군교육사령부",
+     "orntCode": "HCM",
+     "progrsSttus": "계약완료",
+     "progrsSttusCode": "35",
+     "reprsntPrdlstNm": "26-11-360 군사경찰대대 일자책상 등 2품목",
      "spcifyPrcureAt": "N"
     }
    ]
@@ -150,8 +151,8 @@
      "bidMth": "총액제",
      "budgetAmount": "0",
      "cntrctMth": "일반경쟁",
-     "cntrwkNm": "26-A-00부대 건설폐기물처리용역(A412)",
-     "cntrwkNo": "2026-20949",
+     "cntrwkNm": "26-A-00부대 건설폐기물처리용역(A443)",
+     "cntrwkNo": "2026-20959",
      "cntrwkSe": "폐기물 용역",
      "orderPrearngeMt": "202612",
      "ornt": "국군재정관리단",
@@ -162,9 +163,9 @@
      "bidMth": "총액제",
      "budgetAmount": "0",
      "cntrctMth": "일반경쟁",
-     "cntrwkNm": "26-A-00부대 건설사업관리용역(A351)",
-     "cntrwkNo": "2026-20664",
-     "cntrwkSe": "감리용역",
+     "cntrwkNm": "26-A-00부대 건설폐기물처리용역(A412)",
+     "cntrwkNo": "2026-20949",
+     "cntrwkSe": "폐기물 용역",
      "orderPrearngeMt": "202612",
      "ornt": "국군재정관리단",
      "orntCode": "UMM",

@@ -1,23 +1,31 @@
 {
  "sent": {
-  "2026-12-04": "2026-12-05 10:19"
+  "2026-12-04": "2026-12-05 10:19",
+  "2026-12-05": "2026-12-06 18:04"
  },
  "chats": {
   "-1005630327823": "Logistics Information System"
  },
  "last": {
-  "at": "2026-12-06 11:48",
-  "msg": "텔레그램: 2026-12-05 요약 0곳 전송",
+  "at": "2026-12-06 18:04",
+  "msg": "텔레그램: 2026-12-05 요약 1곳 전송",
   "token": true
  },
  "diag": {
   "bot": "Logistics_Information_System_BOT",
-  "updates": 2,
-  "kinds": [
-   "channel_post",
-   "my_chat_member"
-  ],
+  "updates": 0,
+  "kinds": [],
   "webhook": false
  },
- "send_err": "{\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: chat not found\"}"
+ "send_err": {
+  "chat": "-1005615531825",
+  "src": "secret",
+  "err": "{\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: chat not found\"}"
+ },
+ "bad_chats": {
+  "-1005615531825": "2026-12-06 18:04"
+ },
+ "ok_chats": {
+  "-1005630327823": "2026-12-06 18:04"
+ }
 }

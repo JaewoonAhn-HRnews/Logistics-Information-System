@@ -2,6 +2,42 @@
  "month": "2026-12",
  "articles": [
   {
+   "id": "cde37a2ebdb3",
+   "date": "2026-12-06",
+   "ts": "2026-12-06T17:58",
+   "title": "[조달계획] '27-00지역 승강기 유지보수 용역",
+   "source": "국방전자조달(D2B) · 국방부계룡대근무지원단",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 국방부계룡대근무지원단 · 용역 · 수의계약 · 발주예정 2026.12 · 조달판단완료 · 판단번호 00035",
+   "score": 1.0,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [
+    "국방부"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 6.0,
+    "dh": 0,
+    "rel": 1.0
+   }
+  },
+  {
    "id": "a7e5b68dcb06",
    "date": "2026-12-06",
    "ts": "2026-12-06T02:30",
@@ -1029,6 +1065,11 @@
      "source": "전북제일신문",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ScUotQ0w3Q015RDdDN3pmeEtlQ3N6dHl4V2xpa0ZQTGJCR3F1NkN6WWJCaFlUZFpFc2tXS2NQWWFZaG5iM1RCcy1BODZNczZFWVg4SnZQVTQyN0Y3OVBXcUtGNVUxZzMyWEE?oc=5",
      "title": "전북대, 79억 원 규모 국방 첨단소재·부품 시험평가 거점 구축"
+    },
+    {
+     "source": "전북타임즈",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE45eDJqVGkxV1NUSnNEVlFJN3c3ZGZFMkx2dkktbU9NWENnby05ZC1DZExpMWlURml0Wk9OcVFrLURkNk9NTG50Qm4xRnM5VUNtRXk1bE9qc1BsRnBZaGJMdnhn?oc=5",
+     "title": "전북대, 79억 원 규모 국방 첨단소재·부품 시험평가 거점 구축 전북타임즈"
     }
    ],
    "origin": "rss",
@@ -2563,6 +2604,52 @@
     "r": 6.0,
     "dh": 1,
     "rel": 3.0
+   }
+  },
+  {
+   "id": "2462bc62b857",
+   "date": "2026-12-02",
+   "ts": "2026-12-02T19:15",
+   "title": "국방부·산업통상부, 군수 빅데이터 기반 「RAM-C AI 에이전트」 기술개발 착수",
+   "source": "서울Pn",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRm11NFNCOXRad0xKN3p6MUlFQ05vUXAyeDhtcEg2LVY1b1gzSENtVjQzaFRqb2tYdHNLZXM0WlAyTUQwaXhOaFJ6cGlZNWdfQU1naXZDM28wTlFMc0ZuUG1wSk4tZWswYXFTY0x5QXF6cHl3ZmRxRFB4akRTN1NBZndjd1pwc2NQZnc?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 6.5,
+   "also": [],
+   "origin": "rss",
+   "src": "kida",
+   "hint": "kr",
+   "q": "",
+   "cats": [
+    "ai",
+    "ram"
+   ],
+   "kw": [
+    "AI",
+    "생성형 AI·에이전트",
+    "빅데이터",
+    "신뢰도·가용도"
+   ],
+   "ents": [
+    "국방부"
+   ],
+   "axes": [
+    "ram"
+   ],
+   "region": "kr",
+   "domains": [
+    "lis"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 6.0,
+    "dh": 1,
+    "rel": 6.5
    }
   },
   {
