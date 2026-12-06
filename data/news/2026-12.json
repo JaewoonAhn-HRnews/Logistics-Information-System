@@ -118,6 +118,87 @@
    }
   },
   {
+   "id": "45614b16783d",
+   "date": "2026-12-06",
+   "ts": "2026-12-06T02:03",
+   "title": "Behind the Mobilization: Yearlong Preparation Drives Readiness for Deploying Army Sustainment Command",
+   "source": "Army.mil",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONUxzZDJaZS1MWXJsMDRtakxZaUxMaHRlWXRjeGRGdnhjZkR3RTJGVzFPMjRSMWdKdFU0YndFZGZPbHZNV05wTG1fSFpxQ3lrc3J3LXFFMjloUkZjT1NxUlpUWU5IQWRKdDMxZzU3SlZlbTI5QjJXNVo1Rjg5SmJwaDBuSVBOWnRuelhBNGE0V0tHUU9nXzRhVk8yS0JSeDlKY0p3QmE1Q3kwa0VRSjhDM3I0eTY2aTZMT2hNMklhUWItYmdrc1dpaDMxd3dzRUVYMWfSAdcBQVVfeXFMTmJON0wzZTRPeVpQQnR2VlBsa2VrNGo2RjlmU3RHb25ackNPYndFX0FCdGJHN2dRU1dvQ2VBNHBRMEdQNmc1cmU5a0hvMFNGXy0zNDV0MG9YR2dWczlVbnpSbHp4Yldoa1hTaDR4Y3BnWjQ2Uk1pNmRpeU5vYUxJbFluOV9qQnFwVkIyVno2SmZzSjBQaER3YUlyeEVVMjgzUTNWQ01hMDV5LVpGbzJRTFFWMnRXQkRpSzJCR1BXNEI2WHVpZEdVdGMwaHVHVFpoVDZuT2cwWG8?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 6.5,
+   "also": [],
+   "origin": "rss",
+   "src": "armymil",
+   "hint": "us",
+   "q": "",
+   "cats": [
+    "ram",
+    "log"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "A",
+    "lv": "높음",
+    "r": 3.5,
+    "dh": 2,
+    "rel": 6.5
+   }
+  },
+  {
+   "id": "6a8729c2a27a",
+   "date": "2026-12-05",
+   "ts": "2026-12-05T14:20",
+   "title": "군 작전·군수 프로그램 돌리는 미 공군 클라우드 해킹 보도... 미확인 취약점 악용 정황",
+   "source": "보안뉴스",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Da0FpMjN4QmNUY1luOWw0eHBwTmxqZHlBdEJGZ0ozUmJ5Nk51RXItamt0WVNoUkJndC1neWM2RzBkUzBJa2c4ejlrZDZ4Z2gxUldNMVc5LXJRVXpibXFMSzBuT3Z3ZmRrQzZB?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 5.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": null,
+   "q": "국방 데이터 플랫폼 군수",
+   "cats": [
+    "sys"
+   ],
+   "kw": [
+    "클라우드"
+   ],
+   "ents": [
+    "공군"
+   ],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "lis"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "낮음",
+    "r": 0.5,
+    "dh": 1,
+    "rel": 5.0
+   }
+  },
+  {
    "id": "8555b1bc3ef5",
    "date": "2026-12-05",
    "ts": "2026-12-05T09:00",
@@ -240,6 +321,46 @@
     "r": 5.5,
     "dh": 1,
     "rel": 7.0
+   }
+  },
+  {
+   "id": "743d8572a5c5",
+   "date": "2026-12-05",
+   "ts": "2026-12-05T06:20",
+   "title": "2024 DLA Supply Chain Alliance Conference and Exhibition",
+   "source": "Defense Logistics Agency (DLA) (.mil)",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbk42MUg1ZmJVM0xyMktJclVVcjY2TW03ZVRrcmJDcTFJUnlSa0k0QlhWVUZGTEZWd29kZTAxUmJjUy1KbF95UkdYVURxMnJkX1B0bkRoenVITk5EdkdSWGdGcVpZV0hxVUkwTVZfN0l2bGxzTG1Bc2RwajgyTUh4elRwNA?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 3.0,
+   "also": [],
+   "origin": "rss",
+   "src": "dla",
+   "hint": "us",
+   "q": "",
+   "cats": [
+    "log"
+   ],
+   "kw": [
+    "공급망"
+   ],
+   "ents": [
+    "DLA"
+   ],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "lis"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 4.5,
+    "dh": 1,
+    "rel": 3.0
    }
   },
   {
@@ -3301,6 +3422,59 @@
     "r": 5.5,
     "dh": 2,
     "rel": 2.5
+   }
+  },
+  {
+   "id": "d2a55836a631",
+   "date": "2026-12-02",
+   "ts": "2026-12-02T09:00",
+   "title": "미 공군, AI 탄약고 적재 계획 도구(A-MSP)를 전 주요 사령부로 확대",
+   "source": "Air & Space Forces Magazine · 뉴스레터 제82호",
+   "url": "https://www.airandspaceforces.com/usaf-expands-ai-tool-plan-munitions-storage/",
+   "lang": "ko",
+   "summary": "미 공군이 스프레드시트와 수기 계산의 비효율과 인적 오류를 없애기 위해 AI 기업 버추얼리틱스(Virtualitics)의 자동 마스터 저장 계획(A-MSP) 소프트웨어를 전 주요 사령부로 확대 적용하기로 계약. 국방부가 2만5천여 개 노후 탄약고 현대화를 추진하는 가운데 AIM-260 등 신형 무기의 특수 보관 요건과 공간 부족을 해결하려는 조치다. A-MSP는 AI 데이터 분석과 3D 체적 시각화로 안전 규정을 지키며 벙커 적재 공간을 극대화하고, 지하 탄약고 등 통신 제한 환경을 위한 오프라인 태블릿 인터페이스와 자연어 챗봇, 추천 근거와 신뢰도를 보여주는 설명 가능성을 갖췄다. 지구권타격사령부(AFGSC) 선행 운용에서 계획 수립 시간이 약 70% 줄고 5만 맨아워가 절감됐으며, 폭발물 한도 오기재 같은 감사 지적 오류를 막고 개발 중인 미래 탄약의 공간 소요까지 미리 예측할 수 있다.",
+   "score": 7.5,
+   "also": [],
+   "origin": "nl",
+   "src": "nlarchive",
+   "hint": "us",
+   "q": "nl:82",
+   "cats": [
+    "ai",
+    "ram",
+    "log",
+    "policy",
+    "ind"
+   ],
+   "kw": [
+    "AI",
+    "빅데이터",
+    "신뢰도·가용도"
+   ],
+   "ents": [
+    "국방부",
+    "공군"
+   ],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn",
+    "fcst"
+   ],
+   "kind": "contract",
+   "plat": [
+    "missile"
+   ],
+   "orig_title": "USAF Expands Use of AI Tool to Plan Munitions Storage Across the Service",
+   "nl": 82,
+   "conf": {
+    "src": "B",
+    "lv": "낮음",
+    "r": 1.0,
+    "dh": 1,
+    "rel": 7.5
    }
   },
   {
