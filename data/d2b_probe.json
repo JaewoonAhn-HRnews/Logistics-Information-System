@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07 02:29",
+ "at": "2026-12-07 11:52",
  "base": "https://apis.data.go.kr/1690000/PrcurePlanInfoService",
  "ops": {
   "getDmstcPrcurePlanList": {
@@ -41,17 +41,17 @@
     {
      "beffatStndrdOthbcAt": "미공개",
      "bidMth": "총액제",
-     "budgetAmount": "4552400",
+     "budgetAmount": "160424300000",
      "cntrctMth": "수의계약",
-     "dcsNo": "53563",
+     "dcsNo": "0221",
      "demandYear": "2026",
-     "excutTy": "구매",
+     "excutTy": "제조",
      "orderPrearngeMt": "202612",
-     "ornt": "공군작사근무지원단",
-     "orntCode": "HDT",
-     "progrsSttus": "조달판단완료",
-     "progrsSttusCode": "22",
-     "reprsntPrdlstNm": "에어컨 1품목(근-26-137, 138, 147)",
+     "ornt": "기동총괄계약팀",
+     "orntCode": "EKA",
+     "progrsSttus": "조달판단중",
+     "progrsSttusCode": "19",
+     "reprsntPrdlstNm": "K1E2전차 포수조준경",
      "spcifyPrcureAt": "N"
     }
    ]
@@ -133,27 +133,15 @@
    "ok": true,
    "code": "00",
    "n": 100,
-   "head": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><bidMth>총액제</bidMth><budgetAmount>0</budgetAmount><cntrctMth>일반경쟁</cntrctMth><cntrwkNm>26-A-00부대 시설공사(1617)</cntrwkNm><cntrwkNo>2026-20919</cntrwkNo><cntrwkSe>일반공사</cntrwkSe><orderPrearngeMt>202612</o",
+   "head": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><bidMth>총액제</bidMth><budgetAmount>0</budgetAmount><cntrctMth>일반경쟁</cntrctMth><cntrwkNm>26-A-00부대 전기공사(1767)</cntrwkNm><cntrwkNo>2026-20946</cntrwkNo><cntrwkSe>일반공사</cntrwkSe><orderPrearngeMt>202612</o",
    "sample": [
     {
      "bidMth": "총액제",
      "budgetAmount": "0",
      "cntrctMth": "일반경쟁",
-     "cntrwkNm": "26-A-00부대 시설공사(1617)",
-     "cntrwkNo": "2026-20919",
+     "cntrwkNm": "26-A-00부대 전기공사(1767)",
+     "cntrwkNo": "2026-20946",
      "cntrwkSe": "일반공사",
-     "orderPrearngeMt": "202612",
-     "ornt": "국군재정관리단",
-     "orntCode": "UMM",
-     "progrsSttus": "집행계획"
-    },
-    {
-     "bidMth": "총액제",
-     "budgetAmount": "0",
-     "cntrctMth": "일반경쟁",
-     "cntrwkNm": "26-A-00부대 건설폐기물처리용역(A443)",
-     "cntrwkNo": "2026-20959",
-     "cntrwkSe": "폐기물 용역",
      "orderPrearngeMt": "202612",
      "ornt": "국군재정관리단",
      "orntCode": "UMM",
@@ -166,6 +154,18 @@
      "cntrwkNm": "26-A-00부대 건설폐기물처리용역(A412)",
      "cntrwkNo": "2026-20949",
      "cntrwkSe": "폐기물 용역",
+     "orderPrearngeMt": "202612",
+     "ornt": "국군재정관리단",
+     "orntCode": "UMM",
+     "progrsSttus": "집행계획"
+    },
+    {
+     "bidMth": "총액제",
+     "budgetAmount": "0",
+     "cntrctMth": "일반경쟁",
+     "cntrwkNm": "26-A-00부대 건설사업관리용역(A351)",
+     "cntrwkNo": "2026-20664",
+     "cntrwkSe": "감리용역",
      "orderPrearngeMt": "202612",
      "ornt": "국군재정관리단",
      "orntCode": "UMM",
