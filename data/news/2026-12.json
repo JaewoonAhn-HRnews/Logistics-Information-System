@@ -2,6 +2,118 @@
  "month": "2026-12",
  "articles": [
   {
+   "id": "7bcac95f5f77",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T07:08",
+   "title": "[조달계획] 방사능측정세트(SVG-2) 외주정비",
+   "source": "국방전자조달(D2B) · 공군제17전투비행단",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 공군제17전투비행단 · 용역 · 수의계약 · 발주예정 2026.12 · 조달판단완료 · 판단번호 53655",
+   "score": 3.5,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "mro",
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [
+    "공군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 6.0,
+    "dh": 1,
+    "rel": 3.5
+   }
+  },
+  {
+   "id": "8c12a19996d7",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T07:08",
+   "title": "[조달계획] '27년 우주정보분석용 SW 유지보수 용역",
+   "source": "국방전자조달(D2B) · 공군작사근무지원단",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 공군작사근무지원단 · 용역 · 수의계약 · 발주예정 2026.12 · 조달판단완료 · 판단번호 00036",
+   "score": 1.0,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [
+    "공군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [],
+   "kind": "contract",
+   "plat": [
+    "space"
+   ],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 6.0,
+    "dh": 0,
+    "rel": 1.0
+   }
+  },
+  {
+   "id": "17c31037fd2b",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T07:08",
+   "title": "[조달계획] (26군-물110)1보급단 물류취급장비(리치트럭) 구매",
+   "source": "국방전자조달(D2B) · 종합보급창",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 종합보급창 · 구매 · 수의계약 · 발주예정 2026.12 · 조달판단완료 · 판단번호 53695",
+   "score": 1.5,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "log",
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "kr",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 0,
+    "rel": 1.5
+   }
+  },
+  {
    "id": "7d5f07024fe2",
    "date": "2026-12-07",
    "ts": "2026-12-07T11:52",
@@ -120,7 +232,7 @@
    "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
    "lang": "ko",
    "summary": "국내 조달계획 · 육군인사사령부 · 용역 · 수의계약 · 발주예정 2026.12 · 조달판단중 · 판단번호 53588",
-   "score": 1.5,
+   "score": 1.0,
    "also": [
     {
      "source": "국방전자조달(D2B) · 국방대학교",
@@ -240,7 +352,7 @@
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBvTHI0RjZncDFiNjE5eUlRXzlwR0V2aS15VHRDVHBhbTZtSUlyWUthQzNxRDgxZmFHakZwdDJkVkNHNUlSNUZVOGEzZk5aeVdBZTItRQ?oc=5",
    "lang": "ko",
    "summary": "",
-   "score": 4.0,
+   "score": 4.5,
    "also": [
     {
      "source": "디지털투데이",
@@ -251,6 +363,31 @@
      "source": "머니투데이",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UVEd1VURlVEhkSXU0TmE4dlZNTksyb2dFNWZwNlVETkY5ZFZ4eVBhQkk1U3VfSlA5NFlmYk1yMHhQaFNZV0lSZm40UnZORkF0Q1Bxak5keHVaY3FfZTZEQ3ZYM2NWOWxj0gFuQVVfeXFMT09GWGt0dTg4dnd2NWl6cmdlNVNRdDFodzhLMVpKYjdMZjd2TXhrRUVyck9JWW9BR2ZncTl5S25rSnFxYTFKajV5VHNEczFNS296cDVCN3FqeDk5czcyUkNtbGR4M0NON1pKOVlrSEE?oc=5",
      "title": "마키나락스, K-DEX 2026 참가…함정 정비·국방도면 AI 선보여"
+    },
+    {
+     "source": "팍스경제TV",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1dEJCVWxIYjlsRTNHd2VSc2VMT2k2eUl0ZjloeDcwV0tndEYyYVIyaWV1MHRUdlJRZ0NtTmQ0TGtVVHBmSVRSMkFDbWhIQ1JEdEt3RS1pcUxhelVjY0g0ekE5akc4dXFP?oc=5",
+     "title": "마키나락스, K-DEX 2026서 함정 정비 AI·국방 도면 AI 선보인다"
+    },
+    {
+     "source": "전자신문",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDQjMtZW5zM1Q5X0RpNlo1RDRvbWVoUWFGRXVhdmZWbmNoZ2V4REdVSFItaGRnWG1FU2ZUSTNmUlJvUkJUVnR4OFRDd2Zudw?oc=5",
+     "title": "마키나락스, K-DEX 2026서 함정 정비·국방도면 AI 선보인다"
+    },
+    {
+     "source": "Chosunbiz",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUEVSeTdvaFBLbml4emQxVEpZTnhUX1hHUnk4Ui1zMzAwaVEwUkg4MmNHVTh5eHJIOXNBMWRsa21QcFJHZGNrUi1hTTh1VmIwN3Z5aU8yNld1cWw2aVFBRnBPZFhPcUlmRDRsUkFVSXg5bTBQTllHa1dHWWRXc3phcVlNWnd2bk1sc2VpTmFveC1MMDRCeVHSAZYBQVVfeXFMTlBFUnk3b2hQS25peHpkMVRKWU54VF9YR1J5OFItczMwMGlRMFJIODJjR1U4eXhySDlzQTFkbGttUHBSR2Rja1ItYU04dVZiMDd2eWlPMjZXdXFsNmlRQUZwT2RYT3FJZkQ0bFJBVUl4OW0wUE5ZR2tXR1lkV3N6YXFZTVp3dm5NbHNlaU5hb3gtTDA0QnlR?oc=5",
+     "title": "마키나락스, K-DEX 2026서 함정 정비·국방도면 AI 공개"
+    },
+    {
+     "source": "매일경제",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9ubjdlTGFLeW1OY0IxNEk3Smk2emlYTmN0TGVDMHJRRlhaWERORGd4S3VLWU03cEVvaG9lUnI0cGQ0cmUwb3c?oc=5",
+     "title": "마키나락스, K-DEX서 함정 정비·국방도면 AI 선보인다"
+    },
+    {
+     "source": "이지경제",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9vLWNtb0tkNWR5RjRLR1AtNlN4aHQ3LTR3R2s2eTZ1R1FyMzY0b1lJNHd5aTV1bzZIZ3hhaFQ3WGFNTS0tZWxNV04zQnBYb1h6dUllbjlVV1p4UElmM1Q0ZXRTSTE4TDFnaVRnSlBR?oc=5",
+     "title": "마키나락스, K-DEX서 함정 정비 AI 선보인다…국방 AI 전환 속도"
     }
    ],
    "origin": "rss",
@@ -281,6 +418,414 @@
     "r": 1.5,
     "dh": 2,
     "rel": 4.0
+   }
+  },
+  {
+   "id": "a874eab71cc7",
+   "date": "2026-12-07",
+   "ts": "2026-12-07T09:00",
+   "title": "Contractor Logistics Support And Services Of The F-15 Radar Enterprise V (Rev) Program",
+   "source": "SAM.gov · Dept Of The Air Force",
+   "url": "https://sam.gov/workspace/contract/opp/d135d46641e54cb490981832320d5a19/view",
+   "lang": "en",
+   "summary": "Sources Sought · FA8505-27-REV · DEPT OF THE AIR FORCE > AIR FORCE MATERIEL COMMAND · 마감 2026-12-22",
+   "score": 2.5,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "log"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [],
+   "kind": "contract",
+   "plat": [
+    "air"
+   ],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 0,
+    "rel": 2.5
+   }
+  },
+  {
+   "id": "ad73b4e45874",
+   "date": "2026-12-07",
+   "ts": "2026-12-07T09:00",
+   "title": "Kc135 Directional Sleeve Spares Buy",
+   "source": "SAM.gov · Dept Of The Air Force",
+   "url": "https://sam.gov/workspace/contract/opp/b7fd6ec40893476c81901615012565c2/view",
+   "lang": "en",
+   "summary": "Solicitation · FA811827RB002 · DEPT OF THE AIR FORCE > AIR FORCE MATERIEL COMMAND · 마감 2027-01-07",
+   "score": 1.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "fcst"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 1,
+    "rel": 1.0
+   }
+  },
+  {
+   "id": "fa0d1bcadd52",
+   "date": "2026-12-07",
+   "ts": "2026-12-07T09:00",
+   "title": "B-52J Cerp Production Modification Kits & Ics",
+   "source": "SAM.gov · Dept Of The Air Force",
+   "url": "https://sam.gov/workspace/contract/opp/b5b61347431b4a4ab59ac2be30ca65a0/view",
+   "lang": "en",
+   "summary": "Presolicitation · FA810726RB001 · DEPT OF THE AIR FORCE > AIR FORCE MATERIEL COMMAND · 마감 2026-06-17",
+   "score": 1.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 0,
+    "rel": 1.0
+   }
+  },
+  {
+   "id": "7f3544edf234",
+   "date": "2026-12-07",
+   "ts": "2026-12-07T09:00",
+   "title": "Afrl Fingerprinting Services",
+   "source": "SAM.gov · Dept Of The Air Force",
+   "url": "https://sam.gov/workspace/contract/opp/b421a2e7262242eea96ee06f2702d6f4/view",
+   "lang": "en",
+   "summary": "Combined Synopsis/Solicitation · FA239627QB002 · DEPT OF THE AIR FORCE > AIR FORCE MATERIEL COMMAND · 마감 2026-12-14",
+   "score": 1.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 0,
+    "rel": 1.0
+   }
+  },
+  {
+   "id": "8d88c3e91c45",
+   "date": "2026-12-07",
+   "ts": "2026-12-07T09:00",
+   "title": "Notice Of Intent  To Sole Source Requirements For Area Maintenance Support Activity (Amsa) At Jber, Alaska",
+   "source": "SAM.gov · Dept Of The Army",
+   "url": "https://sam.gov/workspace/contract/opp/aa618a85936049a7ae60dd6283e1a8ba/view",
+   "lang": "en",
+   "summary": "Special Notice · W912QR27AMSAJBER · DEPT OF THE ARMY > US ARMY CORPS OF ENGINEERS · 마감 2026-12-22",
+   "score": 2.5,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "mro"
+   ],
+   "kw": [],
+   "ents": [
+    "미 육군"
+   ],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5.5,
+    "dh": 1,
+    "rel": 2.5
+   }
+  },
+  {
+   "id": "a4e4d68c942f",
+   "date": "2026-12-07",
+   "ts": "2026-12-07T09:00",
+   "title": "Usns Alan Shepard (T-Ake 3) -  Regular Overhaul/ Dry Docking",
+   "source": "SAM.gov · Dept Of The Navy",
+   "url": "https://sam.gov/workspace/contract/opp/8beea7240a154c26bb816b7652ca19ab/view",
+   "lang": "en",
+   "summary": "Presolicitation · N3220527R0012 · DEPT OF THE NAVY > MSC",
+   "score": 3.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "mro"
+   ],
+   "kw": [
+    "MRO"
+   ],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 1,
+    "rel": 3.0
+   }
+  },
+  {
+   "id": "43af2be22e67",
+   "date": "2026-12-07",
+   "ts": "2026-12-07T09:00",
+   "title": "B-52 Commercial Engine Replacement Program (Cerp) Production Kits And Ics",
+   "source": "SAM.gov · Dept Of The Air Force",
+   "url": "https://sam.gov/workspace/contract/opp/4a628f754f65450d9100b66349013c71/view",
+   "lang": "en",
+   "summary": "Presolicitation · CERP_Production_01 · DEPT OF THE AIR FORCE > AIR FORCE MATERIEL COMMAND · 마감 2027-04-01",
+   "score": 1.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [],
+   "kind": "contract",
+   "plat": [
+    "air"
+   ],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 0,
+    "rel": 1.0
+   }
+  },
+  {
+   "id": "79613fc96e01",
+   "date": "2026-12-07",
+   "ts": "2026-12-07T09:00",
+   "title": "Nuclear And Space Enterprise Support Office (Neso) Items",
+   "source": "SAM.gov · Defense Logistics Agency",
+   "url": "https://sam.gov/workspace/contract/opp/40ada409a3c549a99921518f9d7ad020/view",
+   "lang": "en",
+   "summary": "Presolicitation · SPE1C1-26-R-0080 · DEFENSE LOGISTICS AGENCY > TROOP SUPPORT CLOTHING & TEXTILE · 마감 2026-12-24",
+   "score": 2.5,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "log"
+   ],
+   "kw": [],
+   "ents": [
+    "DLA"
+   ],
+   "axes": [],
+   "region": "us",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 0,
+    "rel": 2.5
+   }
+  },
+  {
+   "id": "11de6ddec6a9",
+   "date": "2026-12-07",
+   "ts": "2026-12-07T09:00",
+   "title": "Commercial Satellite Communications Office (Csco) Enterprise Support J&A",
+   "source": "SAM.gov · Dept Of The Air Force",
+   "url": "https://sam.gov/workspace/contract/opp/3c870601c9734c25a3f419c60581315a/view",
+   "lang": "en",
+   "summary": "Justification · FA2541_LSJ_CSCOSupport · DEPT OF THE AIR FORCE > SPACE SYSTEMS COMMAND",
+   "score": 1.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [],
+   "kind": "contract",
+   "plat": [
+    "space"
+   ],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 0,
+    "rel": 1.0
+   }
+  },
+  {
+   "id": "eb9330655cbe",
+   "date": "2026-12-07",
+   "ts": "2026-12-07T09:00",
+   "title": "Overhaul Of The B52 Control Column",
+   "source": "SAM.gov · Dept Of The Air Force",
+   "url": "https://sam.gov/workspace/contract/opp/2f1f99f6779e40c6be287fae68bbb581/view",
+   "lang": "en",
+   "summary": "Presolicitation · FD20302700551 · DEPT OF THE AIR FORCE > AIR FORCE MATERIEL COMMAND · 마감 2026-12-21",
+   "score": 3.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "mro"
+   ],
+   "kw": [
+    "MRO"
+   ],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 1,
+    "rel": 3.0
+   }
+  },
+  {
+   "id": "09220c21f3d7",
+   "date": "2026-12-07",
+   "ts": "2026-12-07T09:00",
+   "title": "Perpetual Ansys Licenses",
+   "source": "SAM.gov · Dept Of The Navy",
+   "url": "https://sam.gov/workspace/contract/opp/2cc4c8d90b8242fd86912ee0b3b37803/view",
+   "lang": "en",
+   "summary": "Special Notice · N0017327Q5805 · DEPT OF THE NAVY > ONR · 마감 2026-12-09",
+   "score": 1.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 0,
+    "rel": 1.0
+   }
+  },
+  {
+   "id": "e4d8e517ff97",
+   "date": "2026-12-07",
+   "ts": "2026-12-07T09:00",
+   "title": "Clean Room Maintenance Services",
+   "source": "SAM.gov · Dept Of The Army",
+   "url": "https://sam.gov/workspace/contract/opp/247d12ff5615425a898594cbc873567c/view",
+   "lang": "en",
+   "summary": "Solicitation · W51AA127QA009 · DEPT OF THE ARMY > AMC · 마감 2026-12-21",
+   "score": 2.5,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "mro"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 1,
+    "rel": 2.5
    }
   },
   {
