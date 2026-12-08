@@ -2,6 +2,45 @@
  "month": "2026-12",
  "articles": [
   {
+   "id": "0921956db8fc",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T04:30",
+   "title": "Five thousand courses planned for growing defence firms",
+   "source": "UK Defence Journal",
+   "url": "https://ukdefencejournal.org.uk/five-thousand-courses-planned-for-growing-defence-firms/",
+   "lang": "en",
+   "summary": "Minister for Defence Readiness and Industry Luke Pollard told the UK Defence Journal that around 5,000 short courses are planned for growing defence firms that lack their own apprenticeship schemes. The post Five thousand courses planned for growing defence firms first appeared on UK Defence Journal .",
+   "score": 4.0,
+   "also": [],
+   "origin": "rss",
+   "src": "ukdj",
+   "hint": "eu",
+   "q": "",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "eu",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "conf": {
+    "src": "B",
+    "lv": "중간",
+    "r": 4.5,
+    "dh": 1,
+    "rel": 4.0
+   }
+  },
+  {
    "id": "d311af8bd11a",
    "date": "2026-12-08",
    "ts": "2026-12-08T16:17",
@@ -117,6 +156,289 @@
     "r": 5,
     "dh": 1,
     "rel": 5.0
+   }
+  },
+  {
+   "id": "d463188bc9f5",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T09:00",
+   "title": "Scarng Regional Aviation Phase Support Center For Ah-64E Aircraft Maintenance Support",
+   "source": "SAM.gov · Dept Of The Army",
+   "url": "https://sam.gov/workspace/contract/opp/fd8db540ced94b8aa7ee8c62ecf2bd8b/view",
+   "lang": "en",
+   "summary": "Combined Synopsis/Solicitation · W912QG27RA001 · DEPT OF THE ARMY > NATIONAL GUARD BUREAU · 마감 2026-12-21",
+   "score": 2.5,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "mro"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [
+    "air"
+   ],
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 5,
+    "dh": 2,
+    "rel": 2.5
+   }
+  },
+  {
+   "id": "db58f158a85a",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T09:00",
+   "title": "Usns Tippecanoe (T-Ao 199) Fy27 Mid-Term Availability.",
+   "source": "SAM.gov · Dept Of The Navy",
+   "url": "https://sam.gov/workspace/contract/opp/bf070f74527540d397f00ca393dae5bb/view",
+   "lang": "en",
+   "summary": "Award Notice · N3220527C0004 · DEPT OF THE NAVY > MSC",
+   "score": 4.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "신뢰도·가용도"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 0,
+    "rel": 4.0
+   }
+  },
+  {
+   "id": "3e953133b832",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T09:00",
+   "title": "Erai Reported Companies Database, Part Sourcing, And High Risk And Suspect Counterfeit Parts Database With Automated Programming Interface Unlimited Enterprise License",
+   "source": "SAM.gov · National Geospatial-Intelligence Agency (Nga)",
+   "url": "https://sam.gov/workspace/contract/opp/7c5351ab9a7b46a68677342c1d938150/view",
+   "lang": "en",
+   "summary": "Combined Synopsis/Solicitation · ERAI-RFQ-12-7-2026 · NATIONAL GEOSPATIAL-INTELLIGENCE AGENCY (NGA) > ATTN: MS S84 - OCS · 마감 2026-12-11",
+   "score": 1.5,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "parts"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 0,
+    "rel": 1.5
+   }
+  },
+  {
+   "id": "0ef434ee1e03",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T09:00",
+   "title": "Mini Tech Exchange: Sof At&L Dir-Eis: Enterprise Backup, Recovery, And Cyber Resilience Modernization",
+   "source": "SAM.gov · Us Special Operations Command (Ussocom)",
+   "url": "https://sam.gov/workspace/contract/opp/7aee58197ac345f7af2c9d4aa401f303/view",
+   "lang": "en",
+   "summary": "Special Notice · H92403Backup · US SPECIAL OPERATIONS COMMAND (USSOCOM) · 마감 2026-12-22",
+   "score": 0.5,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [],
+   "kw": [
+    "사이버보안"
+   ],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 0,
+    "rel": 0.5
+   }
+  },
+  {
+   "id": "eecea436b7e0",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T09:00",
+   "title": "Notice Of Intent To Sole Source: Robotic Process Automation (Rpa) Development, Sustainment, And Maintenance Support",
+   "source": "SAM.gov · Dept Of The Navy",
+   "url": "https://sam.gov/workspace/contract/opp/710927f3fcba41f1bcd333f00ed9e722/view",
+   "lang": "en",
+   "summary": "Special Notice · N66601-27-Q-6031 · DEPT OF THE NAVY > SPAWAR · 마감 2026-12-22",
+   "score": 5.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "mro",
+    "log"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 5,
+    "dh": 2,
+    "rel": 5.0
+   }
+  },
+  {
+   "id": "92d89908ebb3",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T09:00",
+   "title": "Uae Frequency Converter Spares - Sole Source To Raytheon",
+   "source": "SAM.gov · Defense Logistics Agency",
+   "url": "https://sam.gov/workspace/contract/opp/6767f93f29c84fe886ef13999ac7219f/view",
+   "lang": "en",
+   "summary": "Solicitation · SPRRA227RSP04 · DEFENSE LOGISTICS AGENCY > DLA AVIATION · 마감 2027-02-08",
+   "score": 3.5,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "log"
+   ],
+   "kw": [],
+   "ents": [
+    "DLA"
+   ],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "fcst"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 8.5,
+    "dh": 1,
+    "rel": 3.5
+   }
+  },
+  {
+   "id": "b54e134fc332",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T09:00",
+   "title": "Request For Information: Tactical Ground Radios Life Cycle Sustainments And Technical Support Services",
+   "source": "SAM.gov · Dept Of The Navy",
+   "url": "https://sam.gov/workspace/contract/opp/56e41ce992e742e7a331c4e07fa89e78/view",
+   "lang": "en",
+   "summary": "Sources Sought · M67854-27-I-2012 · DEPT OF THE NAVY > USMC · 마감 2026-12-22",
+   "score": 1.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [],
+   "kw": [],
+   "ents": [
+    "미 해병대"
+   ],
+   "axes": [],
+   "region": "us",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5.5,
+    "dh": 0,
+    "rel": 1.0
+   }
+  },
+  {
+   "id": "4e44d01531e5",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T09:00",
+   "title": "Usns Guadalupe Fy26 Mid-Term Availability",
+   "source": "SAM.gov · Dept Of The Navy",
+   "url": "https://sam.gov/workspace/contract/opp/56cc557c1cc245078f839d2d313d149f/view",
+   "lang": "en",
+   "summary": "Justification · N3220526C1230P00008 · DEPT OF THE NAVY > MSC",
+   "score": 4.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "신뢰도·가용도"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 0,
+    "rel": 4.0
    }
   },
   {
@@ -1067,6 +1389,52 @@
     "r": 5,
     "dh": 1,
     "rel": 2.5
+   }
+  },
+  {
+   "id": "0c9e99e10b64",
+   "date": "2026-12-07",
+   "ts": "2026-12-07T03:13",
+   "title": "Text - H.R.10515 - 119th Congress (2025-2026): Artificial Intelligence Education and Workforce Readiness Act of 2026",
+   "source": "Congress.gov",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YdlpfTFAwU2ZIV0FESXN1R2M4d1NLMnhEWVRmczJaRHNOLXhIMVRTWU15djVDaWRndXlHZ3VmYllDY3FaMTlEamVhdXBpY2x3WHhpeWV5MjYwNkFIOUp1d05naXNUSmlLU1BDRGRrUjJpTlY5?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 6.5,
+   "also": [],
+   "origin": "rss",
+   "src": "crs",
+   "hint": "us",
+   "q": "",
+   "cats": [
+    "ai",
+    "ram",
+    "mro",
+    "policy"
+   ],
+   "kw": [
+    "AI",
+    "가동률·준비태세",
+    "정비인력"
+   ],
+   "ents": [],
+   "axes": [
+    "ram",
+    "manpower"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 4.5,
+    "dh": 1,
+    "rel": 6.5
    }
   },
   {
