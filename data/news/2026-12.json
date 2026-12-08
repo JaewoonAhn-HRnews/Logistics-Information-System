@@ -2,6 +2,124 @@
  "month": "2026-12",
  "articles": [
   {
+   "id": "d311af8bd11a",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T16:17",
+   "title": "[조달계획] '26~'27 중거리 항공통제레이다(FPS-303K) 유지보수",
+   "source": "국방전자조달(D2B) · 공군군수사령부",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 공군군수사령부 · 용역 · 수의계약 · 발주예정 2026.12 · 수의협상중 · 판단번호 54009",
+   "score": 2.0,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [
+    "공군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 8.0,
+    "dh": 0,
+    "rel": 2.0
+   }
+  },
+  {
+   "id": "dfbc21a947da",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T16:17",
+   "title": "[조달계획] (26-물품-105) 26-12차 화생방장비 수리부속(KDS-1)",
+   "source": "국방전자조달(D2B) · 제11기동사단",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 제11기동사단 · 제조 · 수의계약 · 발주예정 2026.12 · 계약준비중(낙찰단가처리중) · 판단번호 53756",
+   "score": 3.0,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "parts",
+    "policy",
+    "ind"
+   ],
+   "kw": [
+    "수리부속"
+   ],
+   "ents": [],
+   "axes": [
+    "parts"
+   ],
+   "region": "kr",
+   "domains": [
+    "fcst"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 1,
+    "rel": 3.0
+   }
+  },
+  {
+   "id": "eb0f7d097219",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T16:17",
+   "title": "[조달계획] 전투원용 무전기 수리부속 구매",
+   "source": "국방전자조달(D2B) · 제1862부대",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 제1862부대 · 구매 · 수의계약 · 발주예정 2026.12 · 계약준비중(낙찰단가처리중) · 판단번호 53786",
+   "score": 5.0,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "parts",
+    "policy",
+    "ind"
+   ],
+   "kw": [
+    "수리부속"
+   ],
+   "ents": [],
+   "axes": [
+    "parts"
+   ],
+   "region": "kr",
+   "domains": [
+    "fcst"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 5,
+    "dh": 1,
+    "rel": 5.0
+   }
+  },
+  {
    "id": "7bcac95f5f77",
    "date": "2026-12-08",
    "ts": "2026-12-08T07:08",
@@ -49,8 +167,14 @@
    "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
    "lang": "ko",
    "summary": "국내 조달계획 · 공군작사근무지원단 · 용역 · 수의계약 · 발주예정 2026.12 · 조달판단완료 · 판단번호 00036",
-   "score": 1.0,
-   "also": [],
+   "score": 2.0,
+   "also": [
+    {
+     "source": "국방전자조달(D2B) · 공군군수사령부",
+     "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+     "title": "[조달계획] '27년 항공기 도면관리체계 유지보수 용역"
+    }
+   ],
    "origin": "api",
    "src": "d2b-api",
    "hint": "kr",
@@ -111,6 +235,50 @@
     "r": 5,
     "dh": 0,
     "rel": 1.5
+   }
+  },
+  {
+   "id": "d2b0894ac721",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T03:32",
+   "title": "Offshore Oil and Gas: Interior Should Take Action to Better Ensure Oil Spill Preparedness",
+   "source": "GAO 보고서",
+   "url": "https://www.gao.gov/products/gao-27-108438",
+   "lang": "en",
+   "summary": "What GAO Found The U.S. Department of the Interior’s Bureau of Safety and Environmental Enforcement’s (BSEE) Oil Spill Preparedness Division’s regulations for industry oil spill response plans are outdated. This increases the risk that owners or operators will not be prepared to respond to an oil spill. Oil spill response plans describe industry’s readiness to respond to an offshore spill, including planned response actions and an inventory of av",
+   "score": 6.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gao",
+   "hint": "us",
+   "q": "",
+   "cats": [
+    "ram",
+    "parts",
+    "policy"
+   ],
+   "kw": [
+    "가동률·준비태세",
+    "재고관리"
+   ],
+   "ents": [],
+   "axes": [
+    "ram",
+    "parts"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn",
+    "fcst"
+   ],
+   "kind": "policy",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 6.5,
+    "dh": 1,
+    "rel": 6.0
    }
   },
   {
@@ -802,6 +970,79 @@
    "url": "https://sam.gov/workspace/contract/opp/247d12ff5615425a898594cbc873567c/view",
    "lang": "en",
    "summary": "Solicitation · W51AA127QA009 · DEPT OF THE ARMY > AMC · 마감 2026-12-21",
+   "score": 2.5,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "mro"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 1,
+    "rel": 2.5
+   }
+  },
+  {
+   "id": "10c00bce4a9a",
+   "date": "2026-12-07",
+   "ts": "2026-12-07T09:00",
+   "title": "N0001927R1025 E-6B Mercury Depot Maintenance Repair And Overhaul (Mro): Request For Proposal (Rfp)",
+   "source": "SAM.gov · Dept Of The Navy",
+   "url": "https://sam.gov/workspace/contract/opp/cb40e2a89e4e48b1a7e70d5d3b3149e1/view",
+   "lang": "en",
+   "summary": "Solicitation · N0001927R1025 · DEPT OF THE NAVY > NAVAIR · 마감 2026-12-30",
+   "score": 3.5,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "mro"
+   ],
+   "kw": [
+    "MRO",
+    "창정비"
+   ],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 5.5,
+    "dh": 3,
+    "rel": 3.5
+   }
+  },
+  {
+   "id": "e754ea2b3505",
+   "date": "2026-12-07",
+   "ts": "2026-12-07T09:00",
+   "title": "(Lcs) Ground Maintenance Services Camp Carroll And Drmo (A-Po), Usag Daegu",
+   "source": "SAM.gov · Dept Of The Army",
+   "url": "https://sam.gov/workspace/contract/opp/a8133de232224dab818d606dfb83e7f6/view",
+   "lang": "en",
+   "summary": "Award Notice · W90VN926QA053 · DEPT OF THE ARMY > AMC",
    "score": 2.5,
    "also": [],
    "origin": "api",
