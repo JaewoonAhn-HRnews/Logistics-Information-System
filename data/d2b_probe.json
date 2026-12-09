@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09 05:52",
+ "at": "2026-12-09 15:06",
  "base": "https://apis.data.go.kr/1690000/PrcurePlanInfoService",
  "ops": {
   "getDmstcPrcurePlanList": {
@@ -41,17 +41,17 @@
     {
      "beffatStndrdOthbcAt": "미공개",
      "bidMth": "총액제",
-     "budgetAmount": "8491000",
-     "cntrctMth": "일반경쟁",
-     "dcsNo": "54333",
+     "budgetAmount": "16360000",
+     "cntrctMth": "수의계약",
+     "dcsNo": "54455",
      "demandYear": "2026",
-     "excutTy": "구매",
+     "excutTy": "용역",
      "orderPrearngeMt": "202612",
-     "ornt": "제7보병사단",
-     "orntCode": "LHN",
-     "progrsSttus": "계약완료",
-     "progrsSttusCode": "35",
-     "reprsntPrdlstNm": "26-3차 환경개선 비품 구매",
+     "ornt": "국군제1386부대",
+     "orntCode": "DSS",
+     "progrsSttus": "조달판단완료",
+     "progrsSttusCode": "22",
+     "reprsntPrdlstNm": "26년 온나라시스템 유지보수 용역",
      "spcifyPrcureAt": "N"
     }
    ]
@@ -133,15 +133,27 @@
    "ok": true,
    "code": "00",
    "n": 100,
-   "head": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><bidMth>총액제</bidMth><budgetAmount>0</budgetAmount><cntrctMth>일반경쟁</cntrctMth><cntrwkNm>26-A-00부대 전기공사(1767)</cntrwkNm><cntrwkNo>2026-20946</cntrwkNo><cntrwkSe>일반공사</cntrwkSe><orderPrearngeMt>202612</o",
+   "head": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><bidMth>총액제</bidMth><budgetAmount>0</budgetAmount><cntrctMth>일반경쟁</cntrctMth><cntrwkNm>26-F-관사 신축(120세대) 전기감리용역(D052)</cntrwkNm><cntrwkNo>2026-20848</cntrwkNo><cntrwkSe>감리용역 </cntrwkSe><or",
    "sample": [
     {
      "bidMth": "총액제",
      "budgetAmount": "0",
      "cntrctMth": "일반경쟁",
-     "cntrwkNm": "26-A-00부대 전기공사(1767)",
-     "cntrwkNo": "2026-20946",
-     "cntrwkSe": "일반공사",
+     "cntrwkNm": "26-F-관사 신축(120세대) 전기감리용역(D052)",
+     "cntrwkNo": "2026-20848",
+     "cntrwkSe": "감리용역",
+     "orderPrearngeMt": "202612",
+     "ornt": "국군재정관리단",
+     "orntCode": "UMM",
+     "progrsSttus": "집행계획"
+    },
+    {
+     "bidMth": "총액제",
+     "budgetAmount": "1343175000",
+     "cntrctMth": "일반경쟁",
+     "cntrwkNm": "26-A-00부대 건설사업관리용역(A314)",
+     "cntrwkNo": "2026-21416",
+     "cntrwkSe": "기타용역",
      "orderPrearngeMt": "202612",
      "ornt": "국군재정관리단",
      "orntCode": "UMM",
@@ -154,18 +166,6 @@
      "cntrwkNm": "26-M-시설보강사업 전략환경영향평가용역(C065)",
      "cntrwkNo": "2026-21258",
      "cntrwkSe": "기타용역",
-     "orderPrearngeMt": "202612",
-     "ornt": "국군재정관리단",
-     "orntCode": "UMM",
-     "progrsSttus": "집행계획"
-    },
-    {
-     "bidMth": "총액제",
-     "budgetAmount": "0",
-     "cntrctMth": "일반경쟁",
-     "cntrwkNm": "26-A-00부대 건설폐기물처리용역(A412)",
-     "cntrwkNo": "2026-20949",
-     "cntrwkSe": "폐기물 용역",
      "orderPrearngeMt": "202612",
      "ornt": "국군재정관리단",
      "orntCode": "UMM",
