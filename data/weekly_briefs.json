@@ -297,16 +297,16 @@
      "d": 2
     },
     {
-     "k": "eu",
-     "now": 3,
-     "prev": 3,
-     "d": 0
-    },
-    {
      "k": "etc",
      "now": 3,
      "prev": 1,
      "d": 2
+    },
+    {
+     "k": "eu",
+     "now": 3,
+     "prev": 3,
+     "d": 0
     }
    ],
    "domains": [
@@ -7701,27 +7701,128 @@
   }
  },
  "2026-W50": {
-  "core": "국방 AI 인프라·정비 AI 확산, 인력이 관건",
+  "core": "국방 AI, 고장예측·인프라로 군수 현장 진입",
   "themes": [
    {
     "no": 1,
-    "cat": "AI 인프라",
-    "head": "네이버클라우드 국방 AI 제안",
+    "cat": "정비·AI",
+    "head": "정비·고장예측 AI 확산",
     "points": [
-     "K-DEX 2026서 데이터센터-군 현장 연계 제안",
-     "보안 독파모의 국방 AX 사업 활용 의지",
-     "내년 국방 AIDC 기획 단계부터 참여"
+     "마키나락스, 함정 정비·국방도면 AI 전시",
+     "원프레딕트, KAI·서울대 항공기 PHM 연구",
+     "AI 고장예측으로 방산 시장 공략"
+    ],
+    "icon": "gear",
+    "refs": [
+     1,
+     2,
+     3,
+     14
+    ],
+    "ids": [
+     "57805b822657",
+     "a1369f6d4e27",
+     "a5c0f773b60f",
+     "289e676e0da3"
+    ],
+    "arch": {
+     "l": [
+      {
+       "d": "2026-11-04",
+       "t": "KAI 빅데이터·AI MRO 경쟁력 강화",
+       "s": "매일일보",
+       "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5JclkyWW5GQ092dDk5Zmg4MGZoTGNlcWNnbVN2SHlZUjcyRUxoVU91VHEwUDVfMEtQN1VqNW1kTmJHSXc3ZEhxM3ZHLXJzM3BZdU9Pano1YnhqVmd6R3J4YkJmTFo?oc=5",
+       "nl": null,
+       "id": "77a598deee98",
+       "k": [
+        "KAI"
+       ]
+      },
+      {
+       "d": "2026-11-04",
+       "t": "KAI, AI로 무기 가동률 제고",
+       "s": "뉴스투데이",
+       "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBHazdaZS1BVGxSTlUtS2EwOWVYOWthYklUYzFadlM2dF9BUVdITmZfZXFqajVlT0wzd1Z1Q3FKSnUwYWtPQWtOcTdhWjB4OWtYZllVbzBDUTZhSU9MS3c?oc=5",
+       "nl": null,
+       "id": "03523acdfe54",
+       "k": [
+        "KAI"
+       ]
+      },
+      {
+       "d": "2026-11-04",
+       "t": "KAI 군수분석 플랫폼 구축 착수",
+       "s": "이뉴스투데이",
+       "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBJYnRuN2dDMnBzQ2xzcUg3cHJ2cklvMUpyQ3RsdWVpbHJCR0ExVWJocFljQnBjVS1aWnVHYjZnUHlsOWl4eHlNLW5uUURLNXhYWkp1Tk5HZnpxX1NTNE85Qm9zcGlkRDhJQlpHa2JQc2XSAXRBVV95cUxOQkJRWjQtZHpHbUduMWlHUENCYlYxcEh5NTBGS2NFQkhzcUl2TGNFd3NVdmxxOTk1eGdyWkxwY0RUdTQ1RFBNM3B5YVdIOFNiOFNIRWxJc05aQWxyNDl5bXM2UElGWG5nUU02THNadVI2REY3Nw?oc=5",
+       "nl": null,
+       "id": "bc071092c4dc",
+       "k": [
+        "KAI"
+       ]
+      },
+      {
+       "d": "2026-11-07",
+       "t": "KAI, FA-50 국방 AI 사업 착수",
+       "s": "Korea IT Times",
+       "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5uUXFZSE1lWXk4ek1XdHBaU2U5aTFtQkEwWlNSOGgwRHB3aFpVMzRLNFBsRGhtN1gxYmYtLUFLUlVJZkpsbFVTVktQX1hVRzViWHFzWU1IR2FGUW93V19QQXVNc2hCbU9FRUtXQkt6SDI?oc=5",
+       "nl": null,
+       "id": "ca4485e992e0",
+       "k": [
+        "KAI",
+        "국방 AI"
+       ]
+      },
+      {
+       "d": "2026-11-20",
+       "t": "KAI, AI 통합 군수 플랫폼 구축",
+       "s": "쿠키뉴스",
+       "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBmUVpPeXZuempkN3pBTGczYnAzTEFNYzh0WEhaNnNFVm9rd010QUNuT3g2WVlFTHRMLUtJN0FHNU5CQXJWMHJvMFU0YWMzZjR0SzM0MnhBanhZUHFMS3U3SFRGWQ?oc=5",
+       "nl": null,
+       "id": "6f0b4588e35e",
+       "k": [
+        "KAI"
+       ]
+      }
+     ],
+     "n": 11,
+     "since": "2026-10-08",
+     "terms": [
+      "KAI",
+      "MRO 수출",
+      "국방 AI"
+     ]
+    },
+    "tr": "KAI 중심 플랫폼 구축에서 다수 기업 고장예측 경쟁으로 확산",
+    "im": "고장예측 모델이 군수통합정보체계와 연동되도록 정비이력 데이터 품질·표준 확보 필요",
+    "ah": "b8f716c60a"
+   },
+   {
+    "no": 2,
+    "cat": "AI 인프라",
+    "head": "국방 AX·AI 인프라 진출",
+    "points": [
+     "네이버클라우드, 데이터센터-군 현장 연결 제안",
+     "국방 AIDC 기획 단계부터 참여, 투트랙 전략",
+     "메가존클라우드, AI 에이전트 도입 지원"
     ],
     "icon": "network",
     "refs": [
      5,
      7,
-     10
+     8,
+     9,
+     15,
+     21,
+     24
     ],
     "ids": [
      "311f75fc6268",
+     "001ce615c03d",
+     "dd68c070844f",
+     "10c925011227",
      "5352c586a5d1",
-     "9e659ad7771d"
+     "9e659ad7771d",
+     "cedd132ca54d"
     ],
     "arch": {
      "l": [
@@ -7783,119 +7884,127 @@
        ]
       }
      ],
-     "n": 21,
-     "since": "2026-04-30",
+     "n": 48,
+     "since": "2025-05-20",
      "terms": [
       "네이버클라우드",
       "국방 AI",
-      "데이터센터"
+      "국방 AX"
      ]
     },
-    "tr": "군 AI 통제권·해군 MOU 논의에서 국방 AIDC 참여 제안으로",
-    "im": "국방군수통합정보체계 데이터를 군 통제 아래 AI와 연계할 기준 필요",
-    "ah": "8222eff5ad"
+    "tr": "해군 MOU 협력에서 AIDC 기획 참여 인프라로 확장",
+    "im": "군수 데이터 통제권을 유지하는 AI 인프라 설계로 수리부속 예측 기반 마련",
+    "ah": "d9786c310f"
    },
    {
-    "no": 2,
-    "cat": "정비·PHM",
-    "head": "정비·PHM AI 방산 확산",
+    "no": 3,
+    "cat": "준비태세·지속지원",
+    "head": "미군 준비태세·정비지원",
     "points": [
-     "마키나락스 함정 정비·도면 AI 전시",
-     "원프레딕트, KAI·서울대 항공기 PHM 공동연구",
-     "민간 AI 기업의 방산 분야 확장"
+     "GAO, 공군 MRA 개념 이행 조치 지적",
+     "Amentum, 7억 달러 해군 준비태세 계약",
+     "DLA·Sierra Depot·CSIS 지속지원 논의"
     ],
-    "icon": "gear",
+    "icon": "truck",
     "refs": [
-     1,
-     2
+     12,
+     13,
+     16,
+     19,
+     22
     ],
     "ids": [
-     "57805b822657",
-     "a5c0f773b60f"
+     "11e733dea0b2",
+     "26b381706938",
+     "889691c733d1",
+     "cf394f7a03ab",
+     "c4b2c9af47c0"
     ],
     "arch": {
      "l": [
       {
-       "d": "2026-11-04",
-       "t": "KAI 빅데이터·AI MRO 경쟁력 강화",
-       "s": "매일일보",
-       "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5JclkyWW5GQ092dDk5Zmg4MGZoTGNlcWNnbVN2SHlZUjcyRUxoVU91VHEwUDVfMEtQN1VqNW1kTmJHSXc3ZEhxM3ZHLXJzM3BZdU9Pano1YnhqVmd6R3J4YkJmTFo?oc=5",
-       "nl": null,
-       "id": "77a598deee98",
+       "d": "2026-04-29",
+       "t": "Pentagon, GenAI.mil에 Google Gemini 3.1 Pro 추가… 사용자 130만 명 돌파",
+       "s": "Defense One",
+       "u": "https://www.defenseone.com/defense-systems/2026/04/pentagon-adds-googles-latest-model-genaimil-usage-soars/413126/",
+       "nl": 51,
+       "id": null,
        "k": [
-        "KAI"
+        "DLA"
        ]
       },
       {
-       "d": "2026-11-04",
-       "t": "KAI, AI로 무기 가동률 제고",
-       "s": "뉴스투데이",
-       "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBHazdaZS1BVGxSTlUtS2EwOWVYOWthYklUYzFadlM2dF9BUVdITmZfZXFqajVlT0wzd1Z1Q3FKSnUwYWtPQWtOcTdhWjB4OWtYZllVbzBDUTZhSU9MS3c?oc=5",
-       "nl": null,
-       "id": "03523acdfe54",
+       "d": "2026-11-18",
+       "t": "미 회계감사원(GAO), 생성형 AI 4종 모두 보안 우회 시 공격 기획에 악용 가능 확인",
+       "s": "MeriTalk",
+       "u": "https://www.meritalk.com/articles/gao-finds-4-ai-platforms-helped-plan-attacks-during-testing/",
+       "nl": 80,
+       "id": null,
        "k": [
-        "KAI"
+        "GAO"
        ]
       },
       {
-       "d": "2026-11-04",
-       "t": "KAI 군수분석 플랫폼 구축 착수",
-       "s": "이뉴스투데이",
-       "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBJYnRuN2dDMnBzQ2xzcUg3cHJ2cklvMUpyQ3RsdWVpbHJCR0ExVWJocFljQnBjVS1aWnVHYjZnUHlsOWl4eHlNLW5uUURLNXhYWkp1Tk5HZnpxX1NTNE85Qm9zcGlkRDhJQlpHa2JQc2XSAXRBVV95cUxOQkJRWjQtZHpHbUduMWlHUENCYlYxcEh5NTBGS2NFQkhzcUl2TGNFd3NVdmxxOTk1eGdyWkxwY0RUdTQ1RFBNM3B5YVdIOFNiOFNIRWxJc05aQWxyNDl5bXM2UElGWG5nUU02THNadVI2REY3Nw?oc=5",
-       "nl": null,
-       "id": "bc071092c4dc",
+       "d": "2026-12-03",
+       "t": "미 회계감사원(GAO), 국방부 획득 개혁 속도 지연 경고",
+       "s": "Air & Space Forces Magazine",
+       "u": "https://www.airandspaceforces.com/congressional-watchdog-gao-pentagon-acquisition-reforms-too-slow/",
+       "nl": 82,
+       "id": null,
        "k": [
-        "KAI"
+        "GAO",
+        "미 공군"
        ]
       },
       {
-       "d": "2026-11-07",
-       "t": "KAI, FA-50 국방 AI 사업 착수",
-       "s": "Korea IT Times",
-       "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5uUXFZSE1lWXk4ek1XdHBaU2U5aTFtQkEwWlNSOGgwRHB3aFpVMzRLNFBsRGhtN1gxYmYtLUFLUlVJZkpsbFVTVktQX1hVRzViWHFzWU1IR2FGUW93V19QQXVNc2hCbU9FRUtXQkt6SDI?oc=5",
+       "d": "2026-12-05",
+       "t": "레드리버 방문, 감사 대비 조명",
+       "s": "Defense Logistics Agency (DLA) (.mil)",
+       "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RNGo4T2hjWTdaY2NiYWJwRzVQRC1rYXIwc0ctYjNNMG5pcU9aZkJFdWxIeXRxRTVsVmNVcV9RWENvV0lFZ25oS05kOU5BTzdLXzN6aG1odi1jMDN4YWRNalR1MnFLS1k?oc=5",
        "nl": null,
-       "id": "ca4485e992e0",
+       "id": "3b3c4d72bb15",
        "k": [
-        "KAI"
+        "DLA"
        ]
       },
       {
-       "d": "2026-11-20",
-       "t": "KAI, AI 통합 군수 플랫폼 구축",
-       "s": "쿠키뉴스",
-       "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBmUVpPeXZuempkN3pBTGczYnAzTEFNYzh0WEhaNnNFVm9rd010QUNuT3g2WVlFTHRMLUtJN0FHNU5CQXJWMHJvMFU0YWMzZjR0SzM0MnhBanhZUHFMS3U3SFRGWQ?oc=5",
+       "d": "2026-12-05",
+       "t": "2024 DLA 공급망 컨퍼런스",
+       "s": "Defense Logistics Agency (DLA) (.mil)",
+       "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbk42MUg1ZmJVM0xyMktJclVVcjY2TW03ZVRrcmJDcTFJUnlSa0k0QlhWVUZGTEZWd29kZTAxUmJjUy1KbF95UkdYVURxMnJkX1B0bkRoenVITk5EdkdSWGdGcVpZV0hxVUkwTVZfN0l2bGxzTG1Bc2RwajgyTUh4elRwNA?oc=5",
        "nl": null,
-       "id": "6f0b4588e35e",
+       "id": "743d8572a5c5",
        "k": [
-        "KAI"
+        "DLA"
        ]
       }
      ],
-     "n": 11,
-     "since": "2026-10-08",
+     "n": 40,
+     "since": "2022-12-08",
      "terms": [
-      "MRO 수출",
-      "KAI"
+      "GAO",
+      "미 공군",
+      "미 해군"
      ]
     },
-    "tr": "KAI 중심 군수 AI 구축에서 민간 AI 기업 참여 확산으로",
-    "im": "PHM 데이터로 수리부속·정비인력 수요를 예측하는 체계 검토 필요",
-    "ah": "98b43e2777"
+    "tr": "GAO의 AI·획득 경고에서 정비지원 이행 점검으로 이동",
+    "im": "준비태세 개념의 이행을 가동률·수리부속 지표로 사후 검증할 체계 필요",
+    "ah": "100485f16d"
    },
    {
-    "no": 3,
+    "no": 4,
     "cat": "인력·교육",
-    "head": "방산·국방 인력 확보",
+    "head": "인력 공백과 교육 대응",
     "points": [
-     "미 국방부 사이버 공석 24,000개, 데이터 활용",
-     "전 DISA 수장, 공석은 준비태세 손실 지적",
-     "영국 방산기업 대상 단기과정 약 5,000개 계획"
+     "미 국방부, 사이버 공석 24,000개 데이터 활용",
+     "미 의회, AI 교육·인력 준비 법안(H.R.10515)",
+     "영국, 방산기업용 단기과정 5,000개 계획"
     ],
     "icon": "learn",
     "refs": [
-     3,
-     6,
-     9
+     4,
+     10,
+     17
     ],
     "ids": [
      "0c9e99e10b64",
@@ -7966,108 +8075,26 @@
       "DISA"
      ]
     },
-    "tr": "DISA 체계 현대화 논의에서 운용 인력 공백 쟁점으로 이동",
-    "im": "정비·정보체계 운영인력 수급을 데이터로 예측·관리할 체계 필요",
-    "ah": "701d739696"
-   },
-   {
-    "no": 4,
-    "cat": "군수·준비태세",
-    "head": "DLA·Agile Phoenix 협력",
-    "points": [
-     "Agile Phoenix·DLA 협력",
-     "전투 준비태세 개선 기여",
-     "DLA 발표 기사"
-    ],
-    "icon": "truck",
-    "refs": [
-     8
-    ],
-    "ids": [
-     "889691c733d1"
-    ],
-    "arch": {
-     "l": [
-      {
-       "d": "2026-04-29",
-       "t": "Pentagon, GenAI.mil에 Google Gemini 3.1 Pro 추가… 사용자 130만 명 돌파",
-       "s": "Defense One",
-       "u": "https://www.defenseone.com/defense-systems/2026/04/pentagon-adds-googles-latest-model-genaimil-usage-soars/413126/",
-       "nl": 51,
-       "id": null,
-       "k": [
-        "DLA"
-       ]
-      },
-      {
-       "d": "2026-09-14",
-       "t": "미 국방병참지원국(DLA), 'AI 디지털 직원' 185~190개 봇 운영 — 우크라이나·이란전 교훈 반영",
-       "s": "Government Executive",
-       "u": "https://www.govexec.com/technology/2026/09/digital-employees-are-coming-defense-logistics-agency/415963/",
-       "nl": 71,
-       "id": null,
-       "k": [
-        "DLA"
-       ]
-      },
-      {
-       "d": "2026-10-21",
-       "t": "미 국방부, AI 기반 군수망 혁신을 위한 전군 데이터 통합 추진",
-       "s": "MeriTalk",
-       "u": "https://www.meritalk.com/articles/dod-officials-detail-push-to-make-data-ready-for-mission-ai/",
-       "nl": 76,
-       "id": null,
-       "k": [
-        "DLA"
-       ]
-      },
-      {
-       "d": "2026-12-05",
-       "t": "레드리버 방문, 감사 대비 조명",
-       "s": "Defense Logistics Agency (DLA) (.mil)",
-       "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RNGo4T2hjWTdaY2NiYWJwRzVQRC1rYXIwc0ctYjNNMG5pcU9aZkJFdWxIeXRxRTVsVmNVcV9RWENvV0lFZ25oS05kOU5BTzdLXzN6aG1odi1jMDN4YWRNalR1MnFLS1k?oc=5",
-       "nl": null,
-       "id": "3b3c4d72bb15",
-       "k": [
-        "DLA"
-       ]
-      },
-      {
-       "d": "2026-12-05",
-       "t": "2024 DLA 공급망 컨퍼런스",
-       "s": "Defense Logistics Agency (DLA) (.mil)",
-       "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbk42MUg1ZmJVM0xyMktJclVVcjY2TW03ZVRrcmJDcTFJUnlSa0k0QlhWVUZGTEZWd29kZTAxUmJjUy1KbF95UkdYVURxMnJkX1B0bkRoenVITk5EdkdSWGdGcVpZV0hxVUkwTVZfN0l2bGxzTG1Bc2RwajgyTUh4elRwNA?oc=5",
-       "nl": null,
-       "id": "743d8572a5c5",
-       "k": [
-        "DLA"
-       ]
-      }
-     ],
-     "n": 40,
-     "since": "2026-04-14",
-     "terms": [
-      "DLA"
-     ]
-    },
-    "tr": "AI·데이터 통합 추진에서 DLA 협력 기반 준비태세 개선으로",
-    "im": "수리부속 보급 데이터를 연계해 가동률·준비태세 개선 근거 확보",
-    "ah": "64a1ec13cc"
+    "tr": "체계·조달 현대화 중심에서 인력·교육 공백 대응으로 이동",
+    "im": "정비인력 수급을 데이터로 예측하고 AI 활용 교육을 군수 직무와 연계",
+    "ah": "84f244e881"
    },
    {
     "no": 5,
-    "cat": "국산화",
-    "head": "레이다 부품 국산화 협력",
+    "cat": "공급망·국산화",
+    "head": "공급망 보안·부품 국산화",
     "points": [
-     "로카디·한국생산기술연구원 협력",
-     "레이다 부품 국산화 추진",
-     "수리부속 수급 관점의 시사점"
+     "영국 국방부, 업계와 공급망 사이버 보안 협력",
+     "DCC 인증 공급업체 참여 확대 권고",
+     "로카디·생기원, 레이다 부품 국산화 협력"
     ],
     "icon": "parts",
     "refs": [
-     11
+     20,
+     23
     ],
     "ids": [
+     "298c2434d0fd",
      "7a3afb435764"
     ],
     "arch": {
@@ -8079,265 +8106,280 @@
    },
    {
     "no": 6,
-    "cat": "정책·규제",
-    "head": "GAO, 유출유 대응규정 지적",
+    "cat": "조직·입법",
+    "head": "군 개편·입법 동향",
     "points": [
-     "BSEE 유출유 대응계획 규정 노후",
-     "사업자의 해양 유출 대응 부실 위험",
-     "국방 직접 관련성은 제한적"
+     "독일, 2029년 말까지 신규 부대 150개 창설",
+     "연방군 개편, 국가·동맹 방어 목적",
+     "미 상원, 플로리다 해안 준비태세 보호 법안"
     ],
-    "icon": "policy",
+    "icon": "org",
     "refs": [
-     4
+     11,
+     18
     ],
     "ids": [
-     "d2b0894ac721"
+     "0233382e27f5",
+     "cbb96cb10dda"
     ],
     "arch": {
-     "l": [
-      {
-       "d": "2026-08-27",
-       "t": "미군, 중국 항모·마약 비행장 포착에 상용위성 활용…GAO \"우주군, 상용정보 활용 미흡\"",
-       "s": "Defense One",
-       "u": "https://www.defenseone.com/technology/2026/08/us-military-bought-commercial-satellite-images-alleged-narco-airstrips-chinese-naval-fleet/415684/",
-       "nl": 68,
-       "id": null,
-       "k": [
-        "GAO"
-       ]
-      },
-      {
-       "d": "2026-10-07",
-       "t": "미 회계감사원(GAO), 연방 IT 대시보드의 위험도 평가 부정확 지적",
-       "s": "MeriTalk",
-       "u": "https://www.meritalk.com/articles/gao-federal-it-dashboards-risk-ratings-are-often-inaccurate/",
-       "nl": 74,
-       "id": null,
-       "k": [
-        "GAO"
-       ]
-      },
-      {
-       "d": "2026-10-16",
-       "t": "미 회계감사원(GAO), 2027~2032 전략계획에서 AI·사이버보안 감시 강화 예고",
-       "s": "MeriTalk",
-       "u": "https://www.meritalk.com/articles/gao-targets-ai-cybersecurity-oversight-in-new-strategic-plan/",
-       "nl": 76,
-       "id": null,
-       "k": [
-        "GAO"
-       ]
-      },
-      {
-       "d": "2026-11-18",
-       "t": "미 회계감사원(GAO), 생성형 AI 4종 모두 보안 우회 시 공격 기획에 악용 가능 확인",
-       "s": "MeriTalk",
-       "u": "https://www.meritalk.com/articles/gao-finds-4-ai-platforms-helped-plan-attacks-during-testing/",
-       "nl": 80,
-       "id": null,
-       "k": [
-        "GAO"
-       ]
-      },
-      {
-       "d": "2026-12-03",
-       "t": "미 회계감사원(GAO), 국방부 획득 개혁 속도 지연 경고",
-       "s": "Air & Space Forces Magazine",
-       "u": "https://www.airandspaceforces.com/congressional-watchdog-gao-pentagon-acquisition-reforms-too-slow/",
-       "nl": 82,
-       "id": null,
-       "k": [
-        "GAO"
-       ]
-      }
-     ],
-     "n": 32,
-     "since": "2022-12-08",
-     "terms": [
-      "GAO"
-     ]
-    },
-    "tr": "GAO 지적이 IT·AI·획득에서 해양 규제 노후로 확장",
-    "im": "국방 직접 관련은 적으나 노후 기준의 정기 점검 필요성은 참고",
-    "ah": "58e99a312b"
+     "l": [],
+     "n": 0,
+     "since": null,
+     "terms": []
+    }
    }
   ],
   "recs": [
    {
-    "t": "정비 AI 연계 검증",
-    "d": "PHM·정비AI 결과를 군수정보체계에 연계 검토"
+    "t": "PHM·신뢰도 연계",
+    "d": "고장예측 결과를 군수정보체계 신뢰도 예측에 연계할지 결정"
    },
    {
-    "t": "수리부속 국산화 반영",
-    "d": "레이다 부품 국산화를 수리부속 수요예측에 반영"
+    "t": "정비인력 예측",
+    "d": "인력 공백 데이터 활용 사례를 정비인력 예측 모형에 반영"
    },
    {
-    "t": "정비인력 예측 강화",
-    "d": "인력 공석 사례 참고, 정비인력 수급 예측 고도화"
+    "t": "부속·공급망 대응",
+    "d": "부품 국산화·공급망 보안을 수리부속 수급 예측에 반영"
    }
   ],
-  "h": "7e48c6fcaf",
-  "at": "2026-12-09 15:07",
-  "n": 11,
+  "h": "3dabe52379",
+  "at": "2026-12-10 08:48",
+  "n": 24,
   "v2": {
-   "tag": "AI 인프라·정비 확산 × 인력 확보",
+   "tag": "AI 정비 확산 × 인력·보안 과제",
    "groups": [
     {
      "g": 1,
-     "title": "AI 인프라",
-     "sub": "네이버클라우드 국방 AI 제안",
+     "title": "정비·고장예측 AI",
+     "sub": "고장예측·도면 AI 상용화 경쟁",
      "items": [
       {
+       "n": 2,
+       "h": "원프레딕트 국방AI 확대",
+       "d": "KAI·서울대와 고장예측~정비 사업 확대",
+       "id": "a1369f6d4e27"
+      },
+      {
        "n": 3,
-       "h": "국방 AIDC 기획 단계 참여",
-       "d": "내년 국방 AI 인프라 분야 강화 표명",
-       "id": "9e659ad7771d"
+       "h": "KAI·서울대 PHM 공동연구",
+       "d": "항공기 PHM 공동연구로 방산 확대",
+       "id": "a5c0f773b60f"
       },
       {
        "n": 1,
-       "h": "K-DEX 국방 AI 인프라 제안",
-       "d": "데이터센터와 군 현장을 잇는 인프라 제안",
-       "id": "311f75fc6268"
+       "h": "마키나락스 K-DEX 전시",
+       "d": "함정 정비 AI·국방도면 AI 전시",
+       "id": "57805b822657"
       },
       {
-       "n": 2,
-       "h": "보안 독파모, 국방 AX 활용",
-       "d": "국방 AX 사업에 보안 독파모 활용 입장",
-       "id": "5352c586a5d1"
+       "n": 4,
+       "h": "원프레딕트, AI 고장예측",
+       "d": "AI 고장예측 기술로 방산 시장 공략",
+       "id": "289e676e0da3"
       }
      ]
     },
     {
      "g": 2,
-     "title": "정비·PHM AI",
-     "sub": "정비·PHM AI 방산 확산",
+     "title": "국방 AX·AI 인프라",
+     "sub": "네이버클라우드 중심 시장 선점",
      "items": [
       {
-       "n": 5,
-       "h": "원프레딕트 항공기 PHM 연구",
-       "d": "KAI·서울대와 공동연구, 방산 확대",
-       "id": "a5c0f773b60f"
+       "n": 10,
+       "h": "국방 AIDC 기획부터 참여",
+       "d": "내년 국방 AI 인프라 분야 강화",
+       "id": "9e659ad7771d"
       },
       {
-       "n": 4,
-       "h": "마키나락스 정비·도면 AI",
-       "d": "K-DEX서 함정 정비 AI·국방도면 AI 전시",
-       "id": "57805b822657"
+       "n": 8,
+       "h": "국방 AIDC·소형 팔란티어",
+       "d": "국방 AIDC부터 소형 팔란티어까지 겨냥",
+       "id": "10c925011227"
+      },
+      {
+       "n": 5,
+       "h": "데이터센터·군 현장 연결",
+       "d": "K-DEX서 국방 AI 인프라 제안",
+       "id": "311f75fc6268"
+      },
+      {
+       "n": 6,
+       "h": "군 작전 판단 지원 AI",
+       "d": "K-DEX서 국방AX 시장 공략",
+       "id": "001ce615c03d"
+      },
+      {
+       "n": 9,
+       "h": "보안 독파모 국방 활용",
+       "d": "보안 독파모의 국방 AX 사업 활용",
+       "id": "5352c586a5d1"
+      },
+      {
+       "n": 7,
+       "h": "군 장기전·방산 단기전",
+       "d": "국방 AI 투트랙 전략",
+       "id": "dd68c070844f"
+      },
+      {
+       "n": 11,
+       "h": "메가존클라우드 총판 계약",
+       "d": "미 아티큘레이트와 AI 에이전트 도입 지원",
+       "id": "cedd132ca54d"
       }
      ]
     },
     {
      "g": 3,
-     "title": "인력·교육",
-     "sub": "사이버 공석·인력 양성 과제",
+     "title": "미군 준비태세·지원",
+     "sub": "준비태세·지속지원 개편 사례",
      "items": [
       {
-       "n": 7,
-       "h": "미 국방부 사이버 공석 2.4만",
-       "d": "데이터 활용 충원 추진, 공석은 준비태세 손실",
-       "id": "abad272ed56c"
+       "n": 12,
+       "h": "미 공군 준비태세 개편 지적",
+       "d": "GAO, 전개 준비 방식 이행 조치 필요",
+       "id": "11e733dea0b2"
       },
       {
-       "n": 8,
-       "h": "英 방산기업 단기과정 5천개",
-       "d": "자체 도제 없는 성장 방산기업 대상 계획",
-       "id": "0921956db8fc"
+       "n": 16,
+       "h": "Sierra Depot 정비팀",
+       "d": "Fly Away 정비팀의 다지역 정비 지원",
+       "id": "c4b2c9af47c0"
       },
       {
-       "n": 6,
-       "h": "미 AI 교육·인력준비 법안",
-       "d": "H.R.10515, 2026 AI 교육·인력준비법",
-       "id": "0c9e99e10b64"
+       "n": 14,
+       "h": "Agile Phoenix·DLA",
+       "d": "전투 준비태세 개선 기여",
+       "id": "889691c733d1"
+      },
+      {
+       "n": 15,
+       "h": "호주 분쟁환경 지속지원",
+       "d": "CSIS, 지속지원 역량 강화 방안 제시",
+       "id": "cf394f7a03ab"
+      },
+      {
+       "n": 13,
+       "h": "Amentum 해군 7억불 계약",
+       "d": "7억 달러 계약으로 해군 준비태세 지원",
+       "id": "26b381706938"
       }
      ]
     },
     {
      "g": 4,
-     "title": "군수·준비태세",
-     "sub": "DLA·Agile Phoenix 협력",
+     "title": "인력 공백과 교육",
+     "sub": "사이버·AI 인력 공백 해소",
      "items": [
       {
-       "n": 9,
-       "h": "DLA, 전투준비태세 개선",
-       "d": "Agile Phoenix와 협력해 준비태세 개선",
-       "id": "889691c733d1"
+       "n": 18,
+       "h": "국방부 사이버 공석 24,000",
+       "d": "데이터 활용 충원, 공석은 준비태세 손실",
+       "id": "abad272ed56c"
+      },
+      {
+       "n": 19,
+       "h": "영국 방산 단기과정 5천개",
+       "d": "도제 프로그램 없는 방산기업 대상",
+       "id": "0921956db8fc"
+      },
+      {
+       "n": 17,
+       "h": "H.R.10515 AI 인력 법안",
+       "d": "AI 교육·인력 준비 법안(2026)",
+       "id": "0c9e99e10b64"
       }
      ]
     },
     {
      "g": 5,
-     "title": "국산화",
-     "sub": "레이다 부품 국산화 협력",
+     "title": "공급망 보안·국산화",
+     "sub": "공급망 사이버·부품 자립",
      "items": [
       {
-       "n": 10,
+       "n": 21,
        "h": "레이다 부품 국산화 협력",
-       "d": "로카디·한국생산기술연구원 국산화 협력",
+       "d": "로카디·한국생산기술연구원 협력",
        "id": "7a3afb435764"
+      },
+      {
+       "n": 20,
+       "h": "영 국방부 공급망 사이버 보안",
+       "d": "업계 협력, DCC 참여 확대 권장",
+       "id": "298c2434d0fd"
       }
      ]
     },
     {
      "g": 6,
-     "title": "정책·규제",
-     "sub": "GAO, 유출유 대응규정 지적",
+     "title": "군 개편·입법",
+     "sub": "독일 개편·미 의회 법안",
      "items": [
       {
-       "n": 11,
-       "h": "GAO, 유출유 대응규정 낡음",
-       "d": "BSEE 유출유 대응계획 규정 노후 지적",
-       "id": "d2b0894ac721"
+       "n": 22,
+       "h": "독일 연방군 150개 부대 창설",
+       "d": "2029년 말까지 신규 부대·기관 창설",
+       "id": "0233382e27f5"
+      },
+      {
+       "n": 23,
+       "h": "플로리다 해안 준비태세법",
+       "d": "S.5654, 해안 군사 준비태세 보호",
+       "id": "cbb96cb10dda"
       }
      ]
     }
    ],
    "imps": [
     {
-     "t": "AI 인프라 연계",
-     "d": "국방 AIDC·AX 동향, 군수정보체계 연계 검토"
+     "t": "AI 정비 데이터",
+     "d": "고장예측 AI 확산, 정비데이터 품질 확보 필요"
     },
     {
-     "t": "PHM 예측 고도화",
-     "d": "항공기 PHM·함정 정비 AI 사례 벤치마킹"
+     "t": "군수체계 연계",
+     "d": "AI 인프라 제안 증가, 군수체계 연계·보안 설계"
     },
     {
-     "t": "정비인력 확보",
-     "d": "미·영 인력 공백 대응 참고, 정비인력 예측 반영"
+     "t": "정비인력 예측",
+     "d": "사이버 공석 사례, 정비인력 수급 예측 필요"
     },
     {
-     "t": "수리부속 국산화",
-     "d": "레이다 부품 국산화 협력, 수리부속 수급 연계"
+     "t": "수리부속 자립",
+     "d": "부품 국산화·공급망 보안, 수리부속 위험 관리"
     }
    ],
-   "h": "5ee944ce5d",
-   "at": "2026-12-09 15:08"
+   "h": "ba77a5cabe",
+   "at": "2026-12-10 08:49"
   },
   "reg": {
    "us": {
-    "n": 29,
-    "d": -54,
+    "n": 43,
+    "d": -40,
     "top": [
      "0c9e99e10b64",
      "d2b0894ac721",
      "abad272ed56c",
-     "889691c733d1"
+     "11e733dea0b2"
     ]
    },
    "eu": {
-    "n": 1,
-    "d": -1,
+    "n": 3,
+    "d": 1,
     "top": [
-     "0921956db8fc"
+     "0233382e27f5",
+     "0921956db8fc",
+     "298c2434d0fd"
     ]
    },
    "kr": {
-    "n": 24,
-    "d": -30,
+    "n": 30,
+    "d": -24,
     "top": [
      "57805b822657",
+     "a1369f6d4e27",
      "a5c0f773b60f",
-     "311f75fc6268",
-     "5352c586a5d1"
+     "311f75fc6268"
     ]
    },
    "etc": {
@@ -8349,28 +8391,28 @@
   "cmp": {
    "prev": "2026-W49",
    "prev_label": "2026년 49주차(11.30~12.6)",
-   "n": 54,
+   "n": 76,
    "pn": 146,
-   "d": -92,
-   "pct": -63,
+   "d": -70,
+   "pct": -48,
    "regions": [
     {
      "k": "us",
-     "now": 29,
+     "now": 43,
      "prev": 83,
-     "d": -54
+     "d": -40
     },
     {
      "k": "kr",
-     "now": 24,
+     "now": 30,
      "prev": 54,
-     "d": -30
+     "d": -24
     },
     {
      "k": "eu",
-     "now": 1,
+     "now": 3,
      "prev": 2,
-     "d": -1
+     "d": 1
     },
     {
      "k": "etc",
@@ -8382,41 +8424,41 @@
    "domains": [
     {
      "k": "wpn",
-     "now": 24,
+     "now": 36,
      "prev": 96,
-     "d": -72
-    },
-    {
-     "k": "fcst",
-     "now": 7,
-     "prev": 15,
-     "d": -8
+     "d": -60
     },
     {
      "k": "lis",
-     "now": 5,
+     "now": 11,
      "prev": 19,
-     "d": -14
+     "d": -8
+    },
+    {
+     "k": "fcst",
+     "now": 11,
+     "prev": 15,
+     "d": -4
     }
    ],
    "kinds": [
     {
      "k": "contract",
-     "now": 43,
+     "now": 54,
      "prev": 93,
-     "d": -50
-    },
-    {
-     "k": "news",
-     "now": 10,
-     "prev": 49,
      "d": -39
     },
     {
+     "k": "news",
+     "now": 20,
+     "prev": 49,
+     "d": -29
+    },
+    {
      "k": "policy",
-     "now": 1,
+     "now": 2,
      "prev": 4,
-     "d": -3
+     "d": -2
     }
    ],
    "new_kw": [
@@ -8427,39 +8469,39 @@
    "up_kw": [
     [
      "사이버보안",
-     2
+     3
     ]
    ],
    "down_kw": [
     [
      "가동률·준비태세",
-     33
+     29
     ],
     [
      "신뢰도·가용도",
      8
     ],
     [
-     "AI",
-     6
-    ],
-    [
-     "클라우드",
-     5
-    ],
-    [
      "MRO",
-     4
+     3
+    ],
+    [
+     "정비인력",
+     3
+    ],
+    [
+     "유무인 복합",
+     3
     ]
    ],
    "themes": [
     {
-     "streak": 4,
-     "prev": "해군 국방 AI"
-    },
-    {
      "streak": 1,
      "prev": null
+    },
+    {
+     "streak": 4,
+     "prev": "해군 국방 AI"
     },
     {
      "streak": 1,
@@ -8480,51 +8522,56 @@
    ]
   },
   "flow": {
-   "h": "1646988080",
-   "ov": "이번 주는 K-DEX 2026을 계기로 함정·항공기 정비 AI와 국방 AI 인프라 제안이 한국에서 잇따랐다. 지난주 군수 AI 도입 가속 기조에서 한 걸음 나아가 클라우드·AIDC 등 기반 인프라 논의가 부상했고, 미국·영국에서는 인력 확충 소식이 나왔다.",
+   "h": "939decde97",
+   "ov": "이번 주는 K-DEX 2026을 계기로 국내 기업들의 국방 AI·클라우드 및 PHM 사업 확대 소식이 집중됐다. 지난주의 군수 AI 도입 가속 기조가 인프라·예지정비 제품화로 구체화됐고, 공급망 사이버 보안 이슈도 이어졌다.",
    "flows": [
     {
-     "t": "정비·PHM AI 방산 확산",
-     "d": "함정 정비 AI 전시, 항공기 PHM 공동연구 등 민간 AI 기업의 방산 진출이 확대됨",
+     "t": "국방 AI 인프라 경쟁",
+     "d": "네이버클라우드가 국방 AIDC, 군 현장 연계 인프라, 보안 독파모 활용을 제안하며 국방 AX 시장을 겨냥했다.",
      "dir": "확대"
     },
     {
-     "t": "국방 AI 인프라 부상",
-     "d": "데이터센터와 군 현장을 잇는 국방 AI 클라우드·AIDC 제안이 집중됨",
+     "t": "예지정비 방산 진출",
+     "d": "원프레딕트가 KAI·서울대와 항공기 PHM 공동연구를 하고, 마키나락스는 함정 정비 AI를 전시했다.",
      "dir": "신규"
     },
     {
-     "t": "인력·공급망 기반 강화",
-     "d": "미 사이버 인력 공석 대응, 영국 방산 교육, 레이다 부품 국산화 협력",
+     "t": "군수 준비태세·공급망",
+     "d": "미 DLA·육군·해군의 정비 지원과 영국의 공급망 사이버 보안 협력이 이어졌다.",
      "dir": "지속"
     }
    ],
    "tech": [
     {
-     "id": "T-AI-6-2",
-     "why": "마키나락스의 함정 정비 AI 전시가 AI 기반 정비지원 기술과 연계됨"
+     "id": "T-AI-10-1",
+     "why": "국방 AIDC·군 현장 연계 AI 인프라 제안과 연계"
     },
     {
      "id": "T-AI-6-1",
-     "why": "원프레딕트·KAI·서울대 항공기 PHM 공동연구가 예지정비 기술과 연계됨"
+     "why": "원프레딕트의 항공기 고장 예측·PHM 공동연구와 연계"
     },
     {
-     "id": "T-AI-10-1",
-     "why": "네이버클라우드의 데이터센터-군 현장 연계 국방 AI 인프라 제안과 부합"
+     "id": "T-AI-6-2",
+     "why": "마키나락스의 함정 정비 AI 전시와 연계"
     }
    ],
    "tasks": [
     {
+     "id": "S-10",
+     "why": "센서 기반 고장 예측 AI 상용화 흐름은 HUMS 분석 과제의 참고 사례"
+    },
+    {
      "id": "K-72",
-     "why": "클라우드 기반 학습·추론 기술은 국방 AI 인프라 논의와 맞닿아 참고 가능"
+     "why": "클라우드 기반 학습·추론 환경 구축 논의와 맞닿음"
     }
    ],
    "regions": {
-    "us": "미 국방부가 사이버 직위 24,000개 공석을 데이터로 메우려 하고, 의회에는 AI 교육·인력 법안(H.R.10515)이 올라왔다. Agile Phoenix와 DLA는 전투준비태세 개선 협력을 발표했다.",
-    "eu": "영국 방산업계가 성장 중인 방산 기업을 위해 5천 개 과정을 마련할 계획이다.",
-    "kr": "K-DEX 2026에서 마키나락스의 정비·도면 AI와 네이버클라우드의 국방 AI 인프라 제안이 나왔다. 원프레딕트는 KAI·서울대와 항공기 PHM 연구를 추진하고, 로카디·생기원은 레이다 부품 국산화에 협력한다."
+    "us": "DLA·Agile Phoenix의 전력 준비태세 개선, 육군 Sierra Depot 정비팀 지원, 해군 7억 달러 정비 계약이 나왔다. GAO는 공군 준비태세 보고서를 냈고, 국방부는 사이버 인력 공백 해소에 데이터를 활용한다.",
+    "eu": "영국 국방부는 업계와 협력해 공급망 사이버 보안을 강화한다. 독일은 2029년까지 신규 군 부대 150개를 창설하고, 영국은 방산업계 교육과정을 확대한다.",
+    "kr": "K-DEX 2026에서 네이버클라우드가 국방 AIDC·보안 AI 등 국방 AX 인프라를 제안했다. 원프레딕트(KAI·서울대 PHM 연구)와 마키나락스(함정 정비 AI)도 방산 AI 사업을 확대한다.",
+    "etc": "CSIS가 호주의 분쟁 환경 대비 국방 지속지원 강화 방안을 다룬 분석을 발표했다."
    },
-   "at": "2026-12-09 15:08"
+   "at": "2026-12-10 08:50"
   }
  }
 }
