@@ -1,13 +1,44 @@
 {
- "at": "2026-12-11 11:01",
+ "at": "2026-12-11 20:09",
  "base": "https://apis.data.go.kr/1690000/PrcurePlanInfoService",
  "ops": {
   "getDmstcPrcurePlanList": {
    "ok": true,
    "code": "00",
    "n": 100,
-   "head": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><beffatStndrdOthbcAt>미공개</beffatStndrdOthbcAt><bidMth>총액제</bidMth><cntrctMth>제한경쟁</cntrctMth><dcsNo>00030</dcsNo><demandYear>2027</demandYear><excutTy>용역</excutTy><orderPrearngeMt>202701</orderPrearngeMt><ornt>",
+   "head": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><beffatStndrdOthbcAt>미공개</beffatStndrdOthbcAt><bidMth>총액제</bidMth><cntrctMth>수의계약</cntrctMth><dcsNo>55337</dcsNo><demandYear>2026</demandYear><excutTy>구매</excutTy><orderPrearngeMt>202701</orderPrearngeMt><ornt>",
    "sample": [
+    {
+     "beffatStndrdOthbcAt": "미공개",
+     "bidMth": "총액제",
+     "cntrctMth": "수의계약",
+     "dcsNo": "55337",
+     "demandYear": "2026",
+     "excutTy": "구매",
+     "orderPrearngeMt": "202701",
+     "ornt": "육군본부",
+     "orntCode": "LCG",
+     "progrsSttus": "조달판단중",
+     "progrsSttusCode": "19",
+     "reprsntPrdlstNm": "27년도 단순 물품구매",
+     "spcifyPrcureAt": "N"
+    },
+    {
+     "beffatStndrdOthbcAt": "미공개",
+     "bidMth": "총액제",
+     "budgetAmount": "2499993640",
+     "cntrctMth": "2단계경쟁(동시)",
+     "dcsNo": "55317",
+     "demandYear": "2026",
+     "excutTy": "구매",
+     "orderPrearngeMt": "202701",
+     "ornt": "국방부근무지원단",
+     "orntCode": "MCN",
+     "progrsSttus": "공고중",
+     "progrsSttusCode": "24",
+     "reprsntPrdlstNm": "'27년 복지시설 직원식당 식자재 구매",
+     "spcifyPrcureAt": "N"
+    },
     {
      "beffatStndrdOthbcAt": "미공개",
      "bidMth": "총액제",
@@ -21,37 +52,6 @@
      "progrsSttus": "조달판단중",
      "progrsSttusCode": "19",
      "reprsntPrdlstNm": "27-D-자운대 지역 통합 방제 용역",
-     "spcifyPrcureAt": "N"
-    },
-    {
-     "beffatStndrdOthbcAt": "미공개",
-     "bidMth": "총액제",
-     "cntrctMth": "협상에의한계약(전자)",
-     "dcsNo": "51096",
-     "demandYear": "2026",
-     "excutTy": "용역",
-     "orderPrearngeMt": "202701",
-     "ornt": "국군재정관리단",
-     "orntCode": "UMM",
-     "progrsSttus": "조달판단중",
-     "progrsSttusCode": "19",
-     "reprsntPrdlstNm": "27~28-F-창공2 SW 유지보수",
-     "spcifyPrcureAt": "N"
-    },
-    {
-     "beffatStndrdOthbcAt": "미공개",
-     "bidMth": "총액제",
-     "budgetAmount": "2047958580",
-     "cntrctMth": "일반경쟁",
-     "dcsNo": "55100",
-     "demandYear": "2026",
-     "excutTy": "리스",
-     "orderPrearngeMt": "202612",
-     "ornt": "국군제1386부대",
-     "orntCode": "DSS",
-     "progrsSttus": "공고중",
-     "progrsSttusCode": "24",
-     "reprsntPrdlstNm": "PC, 모니터, 브리핑시스템 비디오월 통합리스",
      "spcifyPrcureAt": "N"
     }
    ]

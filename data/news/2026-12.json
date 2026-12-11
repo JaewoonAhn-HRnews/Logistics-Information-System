@@ -2,6 +2,87 @@
  "month": "2026-12",
  "articles": [
   {
+   "id": "df2dbe0d3598",
+   "date": "2026-12-11",
+   "ts": "2026-12-11T20:08",
+   "title": "[조달계획] (26-용역-88) 테오도라이트,측량용 외주정비 1종",
+   "source": "국방전자조달(D2B) · 공군제19전투비행단",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 공군제19전투비행단 · 용역 · 수의계약 · 발주예정 2026.12 · 조달판단완료 · 판단번호 55277",
+   "score": 3.5,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "mro",
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [
+    "공군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 6.0,
+    "dh": 1,
+    "rel": 3.5
+   }
+  },
+  {
+   "id": "d76f93e2d478",
+   "date": "2026-12-11",
+   "ts": "2026-12-11T20:08",
+   "title": "[조달계획] 노후 및 고장 감지단자 정비",
+   "source": "국방전자조달(D2B) · 육군과학화전투훈련단",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 육군과학화전투훈련단 · 제조/구매 · 수의계약 · 발주예정 2026.12 · 계약완료 · 판단번호 52192",
+   "score": 6.0,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "ram",
+    "mro",
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [
+    "육군"
+   ],
+   "axes": [
+    "ram"
+   ],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 6.0,
+    "dh": 1,
+    "rel": 6.0
+   }
+  },
+  {
    "id": "b67b3600a512",
    "date": "2026-12-11",
    "ts": "2026-12-11T11:01",
@@ -328,6 +409,43 @@
     "r": 6.0,
     "dh": 1,
     "rel": 5.0
+   }
+  },
+  {
+   "id": "2f440149d693",
+   "date": "2026-12-11",
+   "ts": "2026-12-11T09:00",
+   "title": "Usns Carl Brashear (T-Ake 7) Regular Overhaul (Roh) No Dd",
+   "source": "SAM.gov · Dept Of The Navy",
+   "url": "https://sam.gov/workspace/contract/opp/c921b2b80beb47969106db78e8dba5a9/view",
+   "lang": "en",
+   "summary": "Solicitation · N6264927R0007 · DEPT OF THE NAVY > NAVSUP · 마감 2026-12-28",
+   "score": 3.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "mro"
+   ],
+   "kw": [
+    "MRO"
+   ],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5.5,
+    "dh": 1,
+    "rel": 3.0
    }
   },
   {
@@ -843,6 +961,46 @@
     "r": 5.5,
     "dh": 2,
     "rel": 4.0
+   }
+  },
+  {
+   "id": "bb3e7223b710",
+   "date": "2026-12-10",
+   "ts": "2026-12-10T14:20",
+   "title": "EU Military Mobility Deal Signals a New Era for European Defence Readiness",
+   "source": "kalkine.co.uk",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeUd2OUtKbzlSRzNLUFF5R1J2Tmx1OXM2UkVuQmVYLXktS2J4d25ERUpYQW85dWZsWUgtcDhkd2diZWU1RkItZHJuWmtrU19xeHhmZlJHOVdhS0tMbVR2MjBGalYyeHlNVkd1WFR0SXZTamtDUlVWbzg4YWZIUjkzaUg1ZUNuM0dILWVBVHcwU0Jyd1V1ajZqRWlMZU92bFhvMEhxY0MxUTNZbEQ4TVkxT2djTGxNdw?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 5.0,
+   "also": [],
+   "origin": "rss",
+   "src": "defis",
+   "hint": "eu",
+   "q": "",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "eu",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 6.5,
+    "dh": 1,
+    "rel": 5.0
    }
   },
   {
