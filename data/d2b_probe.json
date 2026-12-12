@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11 20:09",
+ "at": "2026-12-12 10:54",
  "base": "https://apis.data.go.kr/1690000/PrcurePlanInfoService",
  "ops": {
   "getDmstcPrcurePlanList": {
@@ -133,15 +133,15 @@
    "ok": true,
    "code": "00",
    "n": 100,
-   "head": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><bidMth>총액제</bidMth><budgetAmount>0</budgetAmount><cntrctMth>일반경쟁</cntrctMth><cntrwkNm>26-F-관사 신축(120세대) 전기감리용역(D052)</cntrwkNm><cntrwkNo>2026-20848</cntrwkNo><cntrwkSe>감리용역 </cntrwkSe><or",
+   "head": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><bidMth>총액제</bidMth><budgetAmount>0</budgetAmount><cntrctMth>일반경쟁</cntrctMth><cntrwkNm>26-N-지휘통신전대 본관 신축 시설공사(3270)</cntrwkNm><cntrwkNo>2026-22042</cntrwkNo><cntrwkSe>일반공사</cntrwkSe><o",
    "sample": [
     {
      "bidMth": "총액제",
      "budgetAmount": "0",
      "cntrctMth": "일반경쟁",
-     "cntrwkNm": "26-F-관사 신축(120세대) 전기감리용역(D052)",
-     "cntrwkNo": "2026-20848",
-     "cntrwkSe": "감리용역",
+     "cntrwkNm": "26-N-지휘통신전대 본관 신축 시설공사(3270)",
+     "cntrwkNo": "2026-22042",
+     "cntrwkSe": "일반공사",
      "orderPrearngeMt": "202612",
      "ornt": "국군재정관리단",
      "orntCode": "UMM",
