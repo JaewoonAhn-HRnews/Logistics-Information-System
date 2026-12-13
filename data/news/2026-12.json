@@ -2,6 +2,81 @@
  "month": "2026-12",
  "articles": [
   {
+   "id": "afc36bd5df5d",
+   "date": "2026-12-13",
+   "ts": "2026-12-13T18:18",
+   "title": "[조달계획] 교육용 소프트웨어 구매",
+   "source": "국방전자조달(D2B) · 해군사관학교",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 해군사관학교 · 구매 · 수의계약 · 발주예정 2026.12 · 조달판단완료 · 판단번호 55429",
+   "score": 1.0,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [
+    "해군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 6.0,
+    "dh": 0,
+    "rel": 1.0
+   }
+  },
+  {
+   "id": "1f603e6030cd",
+   "date": "2026-12-13",
+   "ts": "2026-12-13T18:18",
+   "title": "[조달계획] (26-용역-84) 트랙터.제초용(도자55-65D))1종외주정비",
+   "source": "국방전자조달(D2B) · 공군제19전투비행단",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 공군제19전투비행단 · 용역 · 수의계약 · 발주예정 2026.12 · 조달판단완료 · 판단번호 55424",
+   "score": 3.5,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "mro",
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [
+    "공군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 6.0,
+    "dh": 1,
+    "rel": 3.5
+   }
+  },
+  {
    "id": "d76ad8613175",
    "date": "2026-12-12",
    "ts": "2026-12-12T21:24",
@@ -198,6 +273,47 @@
     "r": 6.5,
     "dh": 1,
     "rel": 4.5
+   }
+  },
+  {
+   "id": "7b37f31556fb",
+   "date": "2026-12-12",
+   "ts": "2026-12-12T12:31",
+   "title": "MARSOC bridge award details Operational Readiness and Sustainment Services (ORSS) competitive follow-on",
+   "source": "OrangeSlices AI",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNX2F0cjNxZlhFLVpWWHdQYjN4S2NZYkFPSU82b1dBaDVkeHRiMXJRSmlYQmxESkZHc01iSjN6Wm5iWlZOaVV5U3prT1d6X1dSSGVqTkhwS3BReHE3U1dLOWdaT2Zxc2l5U0psS3EtTS01dFItZ0g1N2FaTU5JUV96U2FkOTRNTVJJYXFjYzBFZjc0djM3elJseWFNNndZZUlaQ3FTNFVsTlRCS3lnMjhvb1cyaGxmd3liMnRvMU9FSmJSX3hG?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 5.5,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": "us",
+   "q": "Marine Corps logistics AI",
+   "cats": [
+    "ram",
+    "log"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 2.5,
+    "dh": 2,
+    "rel": 5.5
    }
   },
   {
@@ -566,6 +682,49 @@
     "src": "C",
     "lv": "중간",
     "r": 1.5,
+    "dh": 1,
+    "rel": 4.5
+   }
+  },
+  {
+   "id": "83aaf8d733f7",
+   "date": "2026-12-11",
+   "ts": "2026-12-11T15:06",
+   "title": "보잉 부품 만들고 미 전투기 고치고…대한항공 테크센터의 변신",
+   "source": "MTN 머니투데이방송",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvd29GUzc3WkhHc1ZxdUt6YnFKdXRUUFFhTDFJNmNlTFJyZVUxRnlvNVB5bDlKekMtMG5PTlNHLXdGUWJDLWFzY3dyU2VqWWYwd3kzUE1Qb1VOMVJ6TjVJ?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 4.5,
+   "also": [],
+   "origin": "rss",
+   "src": "krit",
+   "hint": "kr",
+   "q": "",
+   "cats": [
+    "parts"
+   ],
+   "kw": [],
+   "ents": [
+    "대한항공"
+   ],
+   "axes": [
+    "parts"
+   ],
+   "region": "kr",
+   "domains": [
+    "wpn",
+    "fcst"
+   ],
+   "kind": "news",
+   "plat": [
+    "air"
+   ],
+   "desc_tried": true,
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 6.0,
     "dh": 1,
     "rel": 4.5
    }
