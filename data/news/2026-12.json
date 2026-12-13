@@ -2,6 +2,85 @@
  "month": "2026-12",
  "articles": [
   {
+   "id": "d76ad8613175",
+   "date": "2026-12-12",
+   "ts": "2026-12-12T21:24",
+   "title": "Air Force Plans to Keep C-5M Super Galaxy Fleet Flying Until 2050 Despite 37% Readiness Rate",
+   "source": "Wisevoter",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ01RMG5hZFRDQ0xlUUN6d29tS1lVSGxzZk9pcDhQclJaQ3FXaFdMMzhEelJNSFVEdE5JZVJoSTJnUlVzaGFpdzdzZ2FLd0l1bWpGRWtuTC1ULTJLMVVvX3hfOXl6LUZwMUY5ZE90ZnhCUW8tY3Vtb2J2RV9fMjRMQ0RMSWpFdw?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 4.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": "etc",
+   "q": "Indian Air Force spares logistics",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "etc",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 1.5,
+    "dh": 2,
+    "rel": 4.0
+   }
+  },
+  {
+   "id": "66b68fda4e4f",
+   "date": "2026-12-12",
+   "ts": "2026-12-12T21:00",
+   "title": "Army sniper rifle due out of service in twenty thirty",
+   "source": "UK Defence Journal",
+   "url": "https://ukdefencejournal.org.uk/army-sniper-rifle-due-out-of-service-in-twenty-thirty/",
+   "lang": "en",
+   "summary": "The L115A4 long-range rifle used by British snipers is planned to leave service in 2030, although the date could be extended if it remains effective, according to an answer given in Parliament. Luke Pollard, the Minister for Defence Readiness and Industry, said in reply to Conservative MP Ben Obese-Jecty: “The L115A4 rifle is currently in […] The post Army sniper rifle due out of service in twenty thirty first appeared on UK Defence Journal .",
+   "score": 5.0,
+   "also": [],
+   "origin": "rss",
+   "src": "ukdj",
+   "hint": "eu",
+   "q": "",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "eu",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "conf": {
+    "src": "B",
+    "lv": "중간",
+    "r": 5.5,
+    "dh": 1,
+    "rel": 5.0
+   }
+  },
+  {
    "id": "fd5c9148211b",
    "date": "2026-12-12",
    "ts": "2026-12-12T20:29",
@@ -38,6 +117,46 @@
     "r": 8.0,
     "dh": 1,
     "rel": 3.5
+   }
+  },
+  {
+   "id": "f7001a842e5b",
+   "date": "2026-12-12",
+   "ts": "2026-12-12T18:55",
+   "title": "Marine Corps Adds $150 Million to CACI Contract to Prepare for Retiring GCSS-MC Logistics System",
+   "source": "Wisevoter",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUm12U0NERWszbEMwX2F6RDNQTUFfRkxMYzhvSEFzZ0UtUGRvOWlGSDJzNEhrQ2JHMWdJSjZfUThPdDlPOUxLNmpBS3otMUdHbUxlYTh0OHR3QkktQjZVeGZsQk9PaVV5YVN1em41MFVoR0hURnZQZ043ZHVodDZBU29wSXRRQ0poRE1vbWtjaTZIVm8?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 4.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": "us",
+   "q": "Marine Corps logistics AI",
+   "cats": [
+    "sys",
+    "log",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [
+    "미 해병대"
+   ],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "lis"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 8.5,
+    "dh": 1,
+    "rel": 4.0
    }
   },
   {
@@ -212,6 +331,47 @@
    }
   },
   {
+   "id": "17fea2d05170",
+   "date": "2026-12-12",
+   "ts": "2026-12-12T02:11",
+   "title": "451st Expeditionary Sustainment Command Sharpens Mission Readiness Ahead of CSTX 27-01 Operation Vigilant Eagle",
+   "source": "Army.mil",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYjZ2bTQ1R3dwMlRmeVJwdUo2MlRDLTJack1BUE5vTXZZM1E0YndjcHBuM3VIUmNsLVNoWTJLSHhQbC1hczhqYUdSYVhpbXU2MjlVa0VVeHFRdEtOeUJMSHR4M0JFSWsxaC0xa0dUMkp6NlUzZlFoRkJkTWgycl9hcjh6YzFPZGJzNHR6TVJuN2U4NHdWOHR5a2hHaFlaaDBTalVPSndjeDE1dmJRRjV1NHJOS2Fid0FNVWNxX3g3Q1ZYeGJpMWJmR29fTUVHaVJVWV9pejZhdnJRUjdjNGRrS9IB5gFBVV95cUxPOHJ5WmZMSnFNUV9XZ19odjBET2xrOWU2QmxLVzhLQkRObzkzdmVQdGxYQkUtckdZeXpPWjE2MTRMWUo3TDNobUF3WkxFSG0tU0MwTFVab2J0Mzk1T1VHb2M4eXFEM09PQWxNY0dLeFJ0RFc0YTg5dDlCbmZXWXFhck9sMGdVT3hLRnBWU3RjUVFQTXFEUUs5a3d0RmJFaWVtb3pOUlR0ZDlUTGtIWjNiWmhtWHhreVJyX1Vrblp3TjBfeWV4ZDFTQlZoZ2hwRHpMeVZIdkkwcHM1NHFhaGF0S3pBU3JtUQ?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 5.5,
+   "also": [],
+   "origin": "rss",
+   "src": "armymil",
+   "hint": "us",
+   "q": "",
+   "cats": [
+    "ram",
+    "log"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 2.5,
+    "dh": 2,
+    "rel": 5.5
+   }
+  },
+  {
    "id": "df2dbe0d3598",
    "date": "2026-12-11",
    "ts": "2026-12-11T20:08",
@@ -368,6 +528,46 @@
     "r": 4.0,
     "dh": 1,
     "rel": 3.5
+   }
+  },
+  {
+   "id": "984bd650cbe7",
+   "date": "2026-12-11",
+   "ts": "2026-12-11T17:00",
+   "title": "[국방 AI 대전환①] 전장 흔드는 '소버린 AI'…네이버클라우드, 방산 진출 본격화",
+   "source": "뉴스투데이",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1GLWF3TzFGUDg4TmRQT2R6V2FFRXJIRWszc3VhM256bk1QRGZXU1JWR3pDMmIwbk9pOXBVOVAwaENoWjhWWGJiMlQzSE80Z0Vqb0dVTHRENlQ3NE9FTHc?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 4.5,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": null,
+   "q": "국방 정비 인공지능",
+   "cats": [
+    "sys",
+    "ai"
+   ],
+   "kw": [
+    "AI",
+    "클라우드"
+   ],
+   "ents": [],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "lis"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 1.5,
+    "dh": 1,
+    "rel": 4.5
    }
   },
   {
