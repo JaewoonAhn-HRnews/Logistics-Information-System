@@ -1,5 +1,5 @@
 {
- "at": "2026-12-13 18:18",
+ "at": "2026-12-14 09:10",
  "base": "https://apis.data.go.kr/1690000/PrcurePlanInfoService",
  "ops": {
   "getDmstcPrcurePlanList": {
@@ -133,27 +133,15 @@
    "ok": true,
    "code": "00",
    "n": 100,
-   "head": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><bidMth>총액제</bidMth><budgetAmount>0</budgetAmount><cntrctMth>일반경쟁</cntrctMth><cntrwkNm>26-N-지휘통신전대 본관 신축 시설공사(3270)</cntrwkNm><cntrwkNo>2026-22042</cntrwkNo><cntrwkSe>일반공사</cntrwkSe><o",
+   "head": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><bidMth>총액제</bidMth><budgetAmount>0</budgetAmount><cntrctMth>일반경쟁</cntrctMth><cntrwkNm>26-A-00부대 기계공사(1796)</cntrwkNm><cntrwkNo>2026-22089</cntrwkNo><cntrwkSe>일반공사</cntrwkSe><orderPrearngeMt>202612</o",
    "sample": [
     {
      "bidMth": "총액제",
      "budgetAmount": "0",
      "cntrctMth": "일반경쟁",
-     "cntrwkNm": "26-N-지휘통신전대 본관 신축 시설공사(3270)",
-     "cntrwkNo": "2026-22042",
+     "cntrwkNm": "26-A-00부대 기계공사(1796)",
+     "cntrwkNo": "2026-22089",
      "cntrwkSe": "일반공사",
-     "orderPrearngeMt": "202612",
-     "ornt": "국군재정관리단",
-     "orntCode": "UMM",
-     "progrsSttus": "집행계획"
-    },
-    {
-     "bidMth": "총액제",
-     "budgetAmount": "1343175000",
-     "cntrctMth": "일반경쟁",
-     "cntrwkNm": "26-A-00부대 건설사업관리용역(A314)",
-     "cntrwkNo": "2026-21416",
-     "cntrwkSe": "기타용역",
      "orderPrearngeMt": "202612",
      "ornt": "국군재정관리단",
      "orntCode": "UMM",
@@ -166,6 +154,18 @@
      "cntrwkNm": "26-M-시설보강사업 전략환경영향평가용역(C065)",
      "cntrwkNo": "2026-21258",
      "cntrwkSe": "기타용역",
+     "orderPrearngeMt": "202612",
+     "ornt": "국군재정관리단",
+     "orntCode": "UMM",
+     "progrsSttus": "집행계획"
+    },
+    {
+     "bidMth": "총액제",
+     "budgetAmount": "0",
+     "cntrctMth": "일반경쟁",
+     "cntrwkNm": "26-F-관사 신축(120세대) 전기감리용역(D052)",
+     "cntrwkNo": "2026-20848",
+     "cntrwkSe": "감리용역",
      "orderPrearngeMt": "202612",
      "ornt": "국군재정관리단",
      "orntCode": "UMM",

@@ -2,6 +2,121 @@
  "month": "2026-12",
  "articles": [
   {
+   "id": "0e864a141ed0",
+   "date": "2026-12-14",
+   "ts": "2026-12-14T09:10",
+   "title": "[조달계획] '27년  '28년 육군보훈민원시스템 유지보수 용역",
+   "source": "국방전자조달(D2B) · 육군인사사령부",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 육군인사사령부 · 용역 · 수의계약 · 발주예정 2026.12 · 조달판단완료 · 판단번호 55269",
+   "score": 1.0,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [
+    "육군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 6.0,
+    "dh": 0,
+    "rel": 1.0
+   }
+  },
+  {
+   "id": "75056b851aaa",
+   "date": "2026-12-14",
+   "ts": "2026-12-14T09:10",
+   "title": "[조달계획] 26-풍동실험실 압력 게이지용 시험기 외주정비 용역",
+   "source": "국방전자조달(D2B) · 공군사관학교",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 공군사관학교 · 용역 · 수의계약 · 발주예정 2026.12 · 계약완료 · 판단번호 54705",
+   "score": 2.5,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "mro",
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [
+    "공군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 6.0,
+    "dh": 1,
+    "rel": 2.5
+   }
+  },
+  {
+   "id": "cd8176466c7a",
+   "date": "2026-12-13",
+   "ts": "2026-12-13T22:18",
+   "title": "Operation Toy Drop: Spreading cheer while building readiness",
+   "source": "Army.mil",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZkd0X0pCRGdHTzdFekNoSDhiQmlEcl9MOXF2enVyZkZndVpMRXlVVnBJLWx4ajUzNDR0TmdwVUNtZWVILU8zZHRZRlJ4Wjlhd2Q5Nkg5VERTRDBjODVUcnNXdG1OZEVtbTZDMUc3cnR5YWdtNkx6QnFNd2dLX3hDZDlnRmhZLUdJb0JJdFdDVjVIR3BDV2JOT0o5c9IBoAFBVV95cUxPSlliOHZqYVZXV1I5bjRXVXhTMzJ2OHJDYUhwcklzX3FYenBHTGZXM0FVTDhDMm1kalZCM3dKNWowX1Q3eFVkVnEzZ3gtVDBwVnhlaG5fUWJlYnhkOWExbHhrbE1MSXptVGpiTDVmWWxxNk55a1dWMjBQYUZKV04ydmxBMkFGU1JHaDFzWERYMUJKWWVod1RUa1JZbEp4SUxj?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 3.0,
+   "also": [],
+   "origin": "rss",
+   "src": "armymil",
+   "hint": "us",
+   "q": "",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 2.5,
+    "dh": 1,
+    "rel": 3.0
+   }
+  },
+  {
    "id": "afc36bd5df5d",
    "date": "2026-12-13",
    "ts": "2026-12-13T18:18",
@@ -72,6 +187,42 @@
     "src": "A",
     "lv": "낮음",
     "r": 6.0,
+    "dh": 1,
+    "rel": 3.5
+   }
+  },
+  {
+   "id": "30ae6346d4d8",
+   "date": "2026-12-13",
+   "ts": "2026-12-13T16:55",
+   "title": "Sustainment Lessons Learned from a Corps Warfighter Exercise",
+   "source": "Army Safety (.mil)",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT283VEg5S0h4VjN1RF9uZWdockdvOGlMMXZDWUp5SWpxVTRkT0lDaEtXZ0pJWnhaUU1OS1JtYUNfU1ZTaEtLWjR6N29JZEJSamo0bGpBSFV1QXdDNnFidjhJVkctN08yY1JscFM5UVg5ODgxSjFsdERfY2ZPRWUwZWxqczNUTlNkY3k4ZHFYdWJuZ0JjeWVjVDh3bjEyZFhJN1RxM2p0Ujd4NTVKTkswYXE3UmZadTFuR0NTUUdVRXdPcUVRMTkzRS1QaFNyMVBzb05SMnhDSGRaUQ?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 3.5,
+   "also": [],
+   "origin": "rss",
+   "src": "armymil",
+   "hint": "us",
+   "q": "",
+   "cats": [
+    "log"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 2.5,
     "dh": 1,
     "rel": 3.5
    }
@@ -725,6 +876,46 @@
     "src": "A",
     "lv": "중간",
     "r": 6.0,
+    "dh": 1,
+    "rel": 4.5
+   }
+  },
+  {
+   "id": "1bac317149e7",
+   "date": "2026-12-11",
+   "ts": "2026-12-11T14:44",
+   "title": "세종대 김재호 교수팀, 피지컬 AI 학습·검증 위한 ‘자율트윈’ 기술 구현 -디지털 가상 캠퍼스 ‘MetaSejong’ 기반 피지컬 AI 학습 플랫폼 구축 가상과 현실을 연결하는 AI 기술…공장·물류·국방 분야로",
+   "source": "세종대학교 뉴스룸",
+   "url": "https://news.google.com/rss/articles/CBMiwwhBVV95cUxNYVUxZk5uUW00YU8tM19kRjNuanRkRWFZR1hKNHlzM0J4TTFZS2VGMmdDVzdJNksySkZfa0ZlYmJ4Q3RaTElSVmFUUzBUS3R0V1RHbFMwdnhVbnhidWJmWFVfREdTWlZ3ZHJ3T3g0NlRyLTc1NTlLblJZbnZ5SjVhWFdTT2FTV1BUQ0xsVmYzWnM0THR3QTRjV1VYQUJkM21xSjRkZDhtSnk5VEEzWWZ3V0hCWUhXdVJ0bGRrdWZkb0V4SUZLdEJKY1FhZWNSQ00wTFVkVGR2MDU5S0N5aHM2RVEzcTVVNjFncnBWVjdtTHZ6QzBERjN5X21VWlhrNTRHMlJkUjlpTEc2UE9nWXZIdUJSTUhiTWVYbFBrenVTSm5fbDVCa2pOR1d1Y0lzWk1Qb2hSR2dScWFWMC1GZzN2ZHhybjh5MmVOYkEyQWctREljamxDdTFyVGwxWEtsenh5bDFOd2xqMHB5Y2dUcVpfSmdVQ244MUJoSEMwMlZ1Y21uRUxQdlczeWVTcGVpRjBJMWk0S0x1N3RfM0R2aTFGTVBvU3pNeXJUQUlfWGVmeG5wVHc2ZWxUZlZNa1lLZHc0TTMwcjZNeVJmVmNHcjJ6bjRzRm4zRFpVcUVGOGMyMjZ0MklLMUc2WEtqUnFQRUtUTUQ3QnIxLVlVZ2FqY1VMWWZuZjE2WnJJanpKQWY5MGZYaGF5cHBGUHpralpmbjFGc3hVaGVFQ1YyaHZDZTlxVjhoM2FJcFNKSHpGeFNhMFRmbnhqNmc3a0ppUk5XM0p6OEJvUzFtNkQtdXY3aHRXVlhIdDAzMEgwVTlKTmFSSzZnQVd1WHowOW1KLTF1bzZqV1lILXgtdTc4N1FsZ2NlVGVZdUU4amJGOWVaUHk2aUN6Z0xNVDVyUzU0OVVoanVhTENWSUd3M0F0V0lTUjRHeng1OENXNEF3U0VGWXlCQWU3cmVOb1NnbFhyWmlCS0FSYy1YdFJqTU1wY3ZQZ2pxd0xfUEIwWDc0TjFSVldKQzdyV0Rkb29hU0lTU3htcFRCZU5GejZUTFQxZmhjeWV2M3VpUURTdWhiTXpac2FNNzMzRGE5VTdaVkJhdkdqMHNUWmJNZ2ZkbGhaYmNHWXV4XzNoZVVsQUhkcFozaXZKajNrX0NpNEs1dEVPRXZ1aGNQNDlLUEZIeEpaX2o1V2E2ZnByQTlaZktHQjdvUjd5M3JvNjN2VEFCQllEdnhGRlhYdGJVV2xtWGhWMkw2aU4xZUZPQjk2RE9aa09JYm1pTlZ3OE5SRl9iTkYwcWE3dGt4SVYwcWp6RF9oenQzLUp0NHpuRk5sZ3lIQmZ6RFpHb2FvR0Y5U3NFWDZtQno2NzlVWnRaQVlHaFhaVUNJNk1JUEs0c3FHdzZ0UUlOYnJRdzdDby1CSjRmaDhnUXRpYVFld2lpOWNaTXRUbjZNSGhBZElobw?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 4.5,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": null,
+   "q": "국방 물류 스마트",
+   "cats": [
+    "sys",
+    "ai",
+    "log"
+   ],
+   "kw": [
+    "AI"
+   ],
+   "ents": [],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "lis"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 1.5,
     "dh": 1,
     "rel": 4.5
    }
