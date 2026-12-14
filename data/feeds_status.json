@@ -6,9 +6,9 @@
    "n": 10,
    "mode": "rss",
    "kept": 0,
-   "at": "2026-12-14 09:10",
+   "at": "2026-12-14 18:42",
    "total_kept": 10,
-   "last_ok": "2026-12-14 09:10"
+   "last_ok": "2026-12-14 18:42"
   },
   "breakingdefense": {
    "id": "breakingdefense",
@@ -16,9 +16,9 @@
    "n": 15,
    "mode": "rss",
    "kept": 1,
-   "at": "2026-12-14 09:10",
-   "total_kept": 37,
-   "last_ok": "2026-12-14 09:10"
+   "at": "2026-12-14 18:42",
+   "total_kept": 38,
+   "last_ok": "2026-12-14 18:42"
   },
   "defensescoop": {
    "id": "defensescoop",
@@ -26,9 +26,9 @@
    "n": 10,
    "mode": "rss",
    "kept": 0,
-   "at": "2026-12-14 09:10",
+   "at": "2026-12-14 18:42",
    "total_kept": 48,
-   "last_ok": "2026-12-14 09:10"
+   "last_ok": "2026-12-14 18:42"
   },
   "defenseone": {
    "id": "defenseone",
@@ -36,9 +36,9 @@
    "n": 23,
    "mode": "rss",
    "kept": 0,
-   "at": "2026-12-14 09:10",
+   "at": "2026-12-14 18:42",
    "total_kept": 14,
-   "last_ok": "2026-12-14 09:10"
+   "last_ok": "2026-12-14 18:42"
   },
   "fnn": {
    "id": "fnn",
@@ -46,50 +46,50 @@
    "n": 15,
    "mode": "rss",
    "kept": 0,
-   "at": "2026-12-14 09:10",
+   "at": "2026-12-14 18:42",
    "total_kept": 42,
-   "last_ok": "2026-12-14 09:10"
+   "last_ok": "2026-12-14 18:42"
   },
   "dla": {
    "id": "dla",
    "ok": true,
-   "n": 14,
+   "n": 4,
    "mode": "gnews",
    "kept": 0,
-   "at": "2026-12-14 09:10",
+   "at": "2026-12-14 18:42",
    "total_kept": 255,
-   "last_ok": "2026-12-14 09:10"
+   "last_ok": "2026-12-14 18:42"
   },
   "armymil": {
    "id": "armymil",
    "ok": true,
-   "n": 88,
+   "n": 84,
    "mode": "gnews",
-   "kept": 3,
-   "at": "2026-12-14 09:10",
-   "total_kept": 749,
-   "last_ok": "2026-12-14 09:10"
+   "kept": 2,
+   "at": "2026-12-14 18:42",
+   "total_kept": 751,
+   "last_ok": "2026-12-14 18:42"
   },
   "natdef": {
    "id": "natdef",
    "ok": true,
-   "n": 5,
+   "n": 4,
    "mode": "gnews",
    "kept": 0,
-   "at": "2026-12-14 09:10",
+   "at": "2026-12-14 18:42",
    "total_kept": 34,
-   "last_ok": "2026-12-14 09:10"
+   "last_ok": "2026-12-14 18:42"
   },
   "govconwire": {
    "id": "govconwire",
    "ok": true,
-   "n": 14,
+   "n": 8,
    "mode": "gnews",
    "rss_err": "HTTPError: HTTP Error 403: Forbidden",
    "kept": 0,
-   "at": "2026-12-14 09:10",
+   "at": "2026-12-14 18:42",
    "total_kept": 62,
-   "last_ok": "2026-12-14 09:10"
+   "last_ok": "2026-12-14 18:42"
   },
   "gao": {
    "id": "gao",
@@ -97,9 +97,9 @@
    "n": 25,
    "mode": "rss",
    "kept": 0,
-   "at": "2026-12-14 09:10",
+   "at": "2026-12-14 18:42",
    "total_kept": 71,
-   "last_ok": "2026-12-14 09:10"
+   "last_ok": "2026-12-14 18:42"
   },
   "ukdes": {
    "id": "ukdes",
@@ -107,9 +107,9 @@
    "n": 20,
    "mode": "rss",
    "kept": 0,
-   "at": "2026-12-14 09:10",
+   "at": "2026-12-14 18:42",
    "total_kept": 0,
-   "last_ok": "2026-12-14 09:10"
+   "last_ok": "2026-12-14 18:42"
   },
   "ukmod": {
    "id": "ukmod",
@@ -117,19 +117,19 @@
    "n": 20,
    "mode": "rss",
    "kept": 0,
-   "at": "2026-12-14 09:10",
+   "at": "2026-12-14 18:42",
    "total_kept": 15,
-   "last_ok": "2026-12-14 09:10"
+   "last_ok": "2026-12-14 18:42"
   },
   "ukdj": {
    "id": "ukdj",
    "ok": true,
    "n": 10,
    "mode": "rss",
-   "kept": 1,
-   "at": "2026-12-14 09:10",
-   "total_kept": 23,
-   "last_ok": "2026-12-14 09:10"
+   "kept": 2,
+   "at": "2026-12-14 18:42",
+   "total_kept": 25,
+   "last_ok": "2026-12-14 18:42"
   },
   "eda": {
    "id": "eda",
@@ -137,29 +137,29 @@
    "n": 13,
    "mode": "gnews",
    "kept": 0,
-   "at": "2026-12-14 09:10",
+   "at": "2026-12-14 18:42",
    "total_kept": 33,
-   "last_ok": "2026-12-14 09:10"
+   "last_ok": "2026-12-14 18:42"
   },
   "defis": {
    "id": "defis",
    "ok": true,
-   "n": 16,
+   "n": 15,
    "mode": "gnews",
    "kept": 0,
-   "at": "2026-12-14 09:10",
+   "at": "2026-12-14 18:42",
    "total_kept": 41,
-   "last_ok": "2026-12-14 09:10"
+   "last_ok": "2026-12-14 18:42"
   },
   "nspa": {
    "id": "nspa",
    "ok": true,
-   "n": 4,
+   "n": 2,
    "mode": "gnews",
    "kept": 0,
-   "at": "2026-12-14 09:10",
+   "at": "2026-12-14 18:42",
    "total_kept": 0,
-   "last_ok": "2026-12-14 09:10"
+   "last_ok": "2026-12-14 18:42"
   },
   "defindeu": {
    "id": "defindeu",
@@ -167,31 +167,31 @@
    "n": 10,
    "mode": "rss",
    "kept": 0,
-   "at": "2026-12-14 09:10",
+   "at": "2026-12-14 18:42",
    "total_kept": 9,
-   "last_ok": "2026-12-14 09:10"
+   "last_ok": "2026-12-14 18:42"
   },
   "mnd": {
    "id": "mnd",
    "ok": true,
    "n": 100,
    "mode": "gnews",
-   "rss_err": "URLError: <urlopen error timed out>",
+   "rss_err": "HTTPError: HTTP Error 404: Not Found",
    "kept": 0,
-   "at": "2026-12-14 09:10",
+   "at": "2026-12-14 18:42",
    "total_kept": 51,
-   "last_ok": "2026-12-14 09:10"
+   "last_ok": "2026-12-14 18:42"
   },
   "dapa": {
    "id": "dapa",
    "ok": true,
    "n": 100,
    "mode": "gnews",
-   "rss_err": "HTTPError: HTTP Error 404: Not Found",
+   "rss_err": "RemoteDisconnected: Remote end closed connection without response",
    "kept": 0,
-   "at": "2026-12-14 09:10",
+   "at": "2026-12-14 18:42",
    "total_kept": 8,
-   "last_ok": "2026-12-14 09:10"
+   "last_ok": "2026-12-14 18:42"
   },
   "kookbang": {
    "id": "kookbang",
@@ -199,9 +199,9 @@
    "n": 0,
    "mode": "gnews",
    "kept": 0,
-   "at": "2026-12-14 09:10",
+   "at": "2026-12-14 18:42",
    "total_kept": 16,
-   "last_ok": "2026-12-14 09:10"
+   "last_ok": "2026-12-14 18:42"
   },
   "d2b": {
    "id": "d2b",
@@ -209,39 +209,39 @@
    "n": 0,
    "mode": "gnews",
    "kept": 0,
-   "at": "2026-12-14 09:10",
+   "at": "2026-12-14 18:42",
    "total_kept": 24,
-   "last_ok": "2026-12-14 09:10"
+   "last_ok": "2026-12-14 18:42"
   },
   "krit": {
    "id": "krit",
    "ok": true,
-   "n": 7,
+   "n": 9,
    "mode": "gnews",
-   "kept": 1,
-   "at": "2026-12-14 09:10",
+   "kept": 0,
+   "at": "2026-12-14 18:42",
    "total_kept": 164,
-   "last_ok": "2026-12-14 09:10"
+   "last_ok": "2026-12-14 18:42"
   },
   "kida": {
    "id": "kida",
    "ok": true,
-   "n": 8,
+   "n": 4,
    "mode": "gnews",
    "kept": 0,
-   "at": "2026-12-14 09:10",
+   "at": "2026-12-14 18:42",
    "total_kept": 378,
-   "last_ok": "2026-12-14 09:10"
+   "last_ok": "2026-12-14 18:42"
   },
   "etnewsdef": {
    "id": "etnewsdef",
    "ok": true,
-   "n": 86,
+   "n": 61,
    "mode": "gnews",
-   "kept": 1,
-   "at": "2026-12-14 09:10",
+   "kept": 0,
+   "at": "2026-12-14 18:42",
    "total_kept": 167,
-   "last_ok": "2026-12-14 09:10"
+   "last_ok": "2026-12-14 18:42"
   },
   "thedefensepost": {
    "id": "thedefensepost",
@@ -249,9 +249,9 @@
    "n": 10,
    "mode": "rss",
    "kept": 0,
-   "at": "2026-12-14 09:10",
+   "at": "2026-12-14 18:42",
    "total_kept": 19,
-   "last_ok": "2026-12-14 09:10"
+   "last_ok": "2026-12-14 18:42"
   },
   "defenceweb": {
    "id": "defenceweb",
@@ -259,9 +259,9 @@
    "n": 50,
    "mode": "rss",
    "kept": 0,
-   "at": "2026-12-14 09:10",
+   "at": "2026-12-14 18:42",
    "total_kept": 24,
-   "last_ok": "2026-12-14 09:10"
+   "last_ok": "2026-12-14 18:42"
   },
   "amr": {
    "id": "amr",
@@ -269,9 +269,9 @@
    "n": 10,
    "mode": "rss",
    "kept": 0,
-   "at": "2026-12-14 09:10",
+   "at": "2026-12-14 18:42",
    "total_kept": 20,
-   "last_ok": "2026-12-14 09:10"
+   "last_ok": "2026-12-14 18:42"
   },
   "audefence": {
    "id": "audefence",
@@ -279,9 +279,9 @@
    "n": 3,
    "mode": "gnews",
    "kept": 0,
-   "at": "2026-12-14 09:10",
+   "at": "2026-12-14 18:42",
    "total_kept": 34,
-   "last_ok": "2026-12-14 09:10"
+   "last_ok": "2026-12-14 18:42"
   },
   "armytech": {
    "id": "armytech",
@@ -289,21 +289,21 @@
    "n": 10,
    "mode": "rss",
    "kept": 0,
-   "at": "2026-12-14 09:10",
+   "at": "2026-12-14 18:42",
    "total_kept": 0,
-   "last_ok": "2026-12-14 09:10"
+   "last_ok": "2026-12-14 18:42"
   },
   "gnews-queries": {
    "id": "gnews-queries",
    "ok": true,
    "mode": "gnews",
-   "n": 439,
+   "n": 385,
    "queries": 67,
    "queries_ok": 67,
-   "kept": 9,
-   "at": "2026-12-14 09:10",
-   "total_kept": 3254,
-   "last_ok": "2026-12-14 09:10"
+   "kept": 4,
+   "at": "2026-12-14 18:42",
+   "total_kept": 3258,
+   "last_ok": "2026-12-14 18:42"
   },
   "samgov": {
    "id": "samgov",
@@ -311,19 +311,19 @@
    "ok": true,
    "n": 13,
    "kept": 13,
-   "at": "2026-12-14 09:10",
-   "total_kept": 1239,
-   "last_ok": "2026-12-14 09:10"
+   "at": "2026-12-14 18:42",
+   "total_kept": 1252,
+   "last_ok": "2026-12-14 18:42"
   },
   "d2b-api": {
    "id": "d2b-api",
    "mode": "api",
    "ok": true,
    "n": 300,
-   "kept": 11,
-   "at": "2026-12-14 09:10",
-   "total_kept": 1772,
-   "last_ok": "2026-12-14 09:10"
+   "kept": 10,
+   "at": "2026-12-14 18:42",
+   "total_kept": 1782,
+   "last_ok": "2026-12-14 18:42"
   },
   "meritalk": {
    "id": "meritalk",
@@ -331,9 +331,9 @@
    "n": 135,
    "mode": "rss",
    "kept": 0,
-   "at": "2026-12-14 09:10",
+   "at": "2026-12-14 18:42",
    "total_kept": 0,
-   "last_ok": "2026-12-14 09:10"
+   "last_ok": "2026-12-14 18:42"
   },
   "nextgov": {
    "id": "nextgov",
@@ -341,9 +341,9 @@
    "n": 25,
    "mode": "rss",
    "kept": 0,
-   "at": "2026-12-14 09:10",
+   "at": "2026-12-14 18:42",
    "total_kept": 0,
-   "last_ok": "2026-12-14 09:10"
+   "last_ok": "2026-12-14 18:42"
   },
   "crs": {
    "id": "crs",
@@ -351,9 +351,9 @@
    "n": 100,
    "mode": "gnews",
    "kept": 0,
-   "at": "2026-12-14 09:10",
+   "at": "2026-12-14 18:42",
    "total_kept": 31,
-   "last_ok": "2026-12-14 09:10"
+   "last_ok": "2026-12-14 18:42"
   },
   "acqgov": {
    "id": "acqgov",
@@ -361,9 +361,9 @@
    "n": 0,
    "mode": "gnews",
    "kept": 0,
-   "at": "2026-12-14 09:10",
+   "at": "2026-12-14 18:42",
    "total_kept": 0,
-   "last_ok": "2026-12-14 09:10"
+   "last_ok": "2026-12-14 18:42"
   },
   "nextgendefense": {
    "id": "nextgendefense",
@@ -371,39 +371,40 @@
    "n": 10,
    "mode": "rss",
    "kept": 0,
-   "at": "2026-12-14 09:10",
+   "at": "2026-12-14 18:42",
    "total_kept": 9,
-   "last_ok": "2026-12-14 09:10"
+   "last_ok": "2026-12-14 18:42"
   },
   "csis": {
    "id": "csis",
    "ok": true,
-   "n": 22,
+   "n": 15,
    "mode": "gnews",
    "kept": 0,
-   "at": "2026-12-14 09:10",
+   "at": "2026-12-14 18:42",
    "total_kept": 6,
-   "last_ok": "2026-12-14 09:10"
+   "last_ok": "2026-12-14 18:42"
   },
   "scsp": {
    "id": "scsp",
    "ok": true,
-   "n": 20,
-   "mode": "rss",
+   "n": 0,
+   "mode": "gnews",
+   "rss_err": "HTTPError: HTTP Error 403: Forbidden",
    "kept": 0,
-   "at": "2026-12-14 09:10",
+   "at": "2026-12-14 18:42",
    "total_kept": 2,
-   "last_ok": "2026-12-14 09:10"
+   "last_ok": "2026-12-14 18:42"
   },
   "nikkei": {
    "id": "nikkei",
    "ok": true,
-   "n": 17,
+   "n": 23,
    "mode": "gnews",
    "kept": 0,
-   "at": "2026-12-14 09:10",
+   "at": "2026-12-14 18:42",
    "total_kept": 0,
-   "last_ok": "2026-12-14 09:10"
+   "last_ok": "2026-12-14 18:42"
   },
   "airforcesmag": {
    "id": "airforcesmag",
@@ -411,9 +412,9 @@
    "n": 9,
    "mode": "rss",
    "kept": 0,
-   "at": "2026-12-14 09:10",
+   "at": "2026-12-14 18:42",
    "total_kept": 20,
-   "last_ok": "2026-12-14 09:10"
+   "last_ok": "2026-12-14 18:42"
   },
   "nlarchive": {
    "id": "nlarchive",
@@ -421,16 +422,16 @@
    "mode": "github",
    "n": 3,
    "kept": 0,
-   "at": "2026-12-14 09:10",
+   "at": "2026-12-14 18:42",
    "total_kept": 3,
-   "last_ok": "2026-12-14 09:10"
+   "last_ok": "2026-12-14 18:42"
   }
  },
- "updated": "2026-12-14 09:10",
+ "updated": "2026-12-14 18:42",
  "last_run": {
-  "raw": 1497,
-  "relevant": 40,
-  "new": 5,
+  "raw": 1370,
+  "relevant": 32,
+  "new": 6,
   "days": 3
  }
 }
