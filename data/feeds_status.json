@@ -6,19 +6,19 @@
    "n": 10,
    "mode": "rss",
    "kept": 0,
-   "at": "2026-12-14 18:42",
+   "at": "2026-12-15 15:07",
    "total_kept": 10,
-   "last_ok": "2026-12-14 18:42"
+   "last_ok": "2026-12-15 15:07"
   },
   "breakingdefense": {
    "id": "breakingdefense",
    "ok": true,
    "n": 15,
    "mode": "rss",
-   "kept": 1,
-   "at": "2026-12-14 18:42",
-   "total_kept": 38,
-   "last_ok": "2026-12-14 18:42"
+   "kept": 3,
+   "at": "2026-12-15 15:07",
+   "total_kept": 41,
+   "last_ok": "2026-12-15 15:07"
   },
   "defensescoop": {
    "id": "defensescoop",
@@ -26,9 +26,9 @@
    "n": 10,
    "mode": "rss",
    "kept": 0,
-   "at": "2026-12-14 18:42",
+   "at": "2026-12-15 15:07",
    "total_kept": 48,
-   "last_ok": "2026-12-14 18:42"
+   "last_ok": "2026-12-15 15:07"
   },
   "defenseone": {
    "id": "defenseone",
@@ -36,9 +36,9 @@
    "n": 23,
    "mode": "rss",
    "kept": 0,
-   "at": "2026-12-14 18:42",
+   "at": "2026-12-15 15:07",
    "total_kept": 14,
-   "last_ok": "2026-12-14 18:42"
+   "last_ok": "2026-12-15 15:07"
   },
   "fnn": {
    "id": "fnn",
@@ -46,48 +46,52 @@
    "n": 15,
    "mode": "rss",
    "kept": 0,
-   "at": "2026-12-14 18:42",
+   "at": "2026-12-15 15:07",
    "total_kept": 42,
-   "last_ok": "2026-12-14 18:42"
+   "last_ok": "2026-12-15 15:07"
   },
   "dla": {
    "id": "dla",
-   "ok": true,
-   "n": 4,
-   "mode": "gnews",
+   "ok": false,
+   "n": 0,
+   "mode": null,
+   "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "kept": 0,
-   "at": "2026-12-14 18:42",
+   "at": "2026-12-15 15:07",
    "total_kept": 255,
    "last_ok": "2026-12-14 18:42"
   },
   "armymil": {
    "id": "armymil",
-   "ok": true,
-   "n": 84,
-   "mode": "gnews",
-   "kept": 2,
-   "at": "2026-12-14 18:42",
+   "ok": false,
+   "n": 0,
+   "mode": null,
+   "err": "HTTPError: HTTP Error 503: Service Unavailable",
+   "kept": 0,
+   "at": "2026-12-15 15:07",
    "total_kept": 751,
    "last_ok": "2026-12-14 18:42"
   },
   "natdef": {
    "id": "natdef",
-   "ok": true,
-   "n": 4,
-   "mode": "gnews",
+   "ok": false,
+   "n": 0,
+   "mode": null,
+   "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "kept": 0,
-   "at": "2026-12-14 18:42",
+   "at": "2026-12-15 15:07",
    "total_kept": 34,
    "last_ok": "2026-12-14 18:42"
   },
   "govconwire": {
    "id": "govconwire",
-   "ok": true,
-   "n": 8,
-   "mode": "gnews",
+   "ok": false,
+   "n": 0,
+   "mode": null,
    "rss_err": "HTTPError: HTTP Error 403: Forbidden",
+   "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "kept": 0,
-   "at": "2026-12-14 18:42",
+   "at": "2026-12-15 15:07",
    "total_kept": 62,
    "last_ok": "2026-12-14 18:42"
   },
@@ -97,9 +101,9 @@
    "n": 25,
    "mode": "rss",
    "kept": 0,
-   "at": "2026-12-14 18:42",
+   "at": "2026-12-15 15:07",
    "total_kept": 71,
-   "last_ok": "2026-12-14 18:42"
+   "last_ok": "2026-12-15 15:07"
   },
   "ukdes": {
    "id": "ukdes",
@@ -107,9 +111,9 @@
    "n": 20,
    "mode": "rss",
    "kept": 0,
-   "at": "2026-12-14 18:42",
+   "at": "2026-12-15 15:07",
    "total_kept": 0,
-   "last_ok": "2026-12-14 18:42"
+   "last_ok": "2026-12-15 15:07"
   },
   "ukmod": {
    "id": "ukmod",
@@ -117,47 +121,50 @@
    "n": 20,
    "mode": "rss",
    "kept": 0,
-   "at": "2026-12-14 18:42",
+   "at": "2026-12-15 15:07",
    "total_kept": 15,
-   "last_ok": "2026-12-14 18:42"
+   "last_ok": "2026-12-15 15:07"
   },
   "ukdj": {
    "id": "ukdj",
    "ok": true,
    "n": 10,
    "mode": "rss",
-   "kept": 2,
-   "at": "2026-12-14 18:42",
-   "total_kept": 25,
-   "last_ok": "2026-12-14 18:42"
+   "kept": 1,
+   "at": "2026-12-15 15:07",
+   "total_kept": 26,
+   "last_ok": "2026-12-15 15:07"
   },
   "eda": {
    "id": "eda",
-   "ok": true,
-   "n": 13,
-   "mode": "gnews",
+   "ok": false,
+   "n": 0,
+   "mode": null,
+   "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "kept": 0,
-   "at": "2026-12-14 18:42",
+   "at": "2026-12-15 15:07",
    "total_kept": 33,
    "last_ok": "2026-12-14 18:42"
   },
   "defis": {
    "id": "defis",
-   "ok": true,
-   "n": 15,
-   "mode": "gnews",
+   "ok": false,
+   "n": 0,
+   "mode": null,
+   "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "kept": 0,
-   "at": "2026-12-14 18:42",
+   "at": "2026-12-15 15:07",
    "total_kept": 41,
    "last_ok": "2026-12-14 18:42"
   },
   "nspa": {
    "id": "nspa",
-   "ok": true,
-   "n": 2,
-   "mode": "gnews",
+   "ok": false,
+   "n": 0,
+   "mode": null,
+   "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "kept": 0,
-   "at": "2026-12-14 18:42",
+   "at": "2026-12-15 15:07",
    "total_kept": 0,
    "last_ok": "2026-12-14 18:42"
   },
@@ -167,79 +174,86 @@
    "n": 10,
    "mode": "rss",
    "kept": 0,
-   "at": "2026-12-14 18:42",
+   "at": "2026-12-15 15:07",
    "total_kept": 9,
-   "last_ok": "2026-12-14 18:42"
+   "last_ok": "2026-12-15 15:07"
   },
   "mnd": {
    "id": "mnd",
-   "ok": true,
-   "n": 100,
-   "mode": "gnews",
+   "ok": false,
+   "n": 0,
+   "mode": null,
    "rss_err": "HTTPError: HTTP Error 404: Not Found",
+   "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "kept": 0,
-   "at": "2026-12-14 18:42",
+   "at": "2026-12-15 15:07",
    "total_kept": 51,
    "last_ok": "2026-12-14 18:42"
   },
   "dapa": {
    "id": "dapa",
-   "ok": true,
-   "n": 100,
-   "mode": "gnews",
-   "rss_err": "RemoteDisconnected: Remote end closed connection without response",
+   "ok": false,
+   "n": 0,
+   "mode": null,
+   "rss_err": "HTTPError: HTTP Error 404: Not Found",
+   "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "kept": 0,
-   "at": "2026-12-14 18:42",
+   "at": "2026-12-15 15:07",
    "total_kept": 8,
    "last_ok": "2026-12-14 18:42"
   },
   "kookbang": {
    "id": "kookbang",
-   "ok": true,
+   "ok": false,
    "n": 0,
-   "mode": "gnews",
+   "mode": null,
+   "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "kept": 0,
-   "at": "2026-12-14 18:42",
+   "at": "2026-12-15 15:07",
    "total_kept": 16,
    "last_ok": "2026-12-14 18:42"
   },
   "d2b": {
    "id": "d2b",
-   "ok": true,
+   "ok": false,
    "n": 0,
-   "mode": "gnews",
+   "mode": null,
+   "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "kept": 0,
-   "at": "2026-12-14 18:42",
+   "at": "2026-12-15 15:07",
    "total_kept": 24,
    "last_ok": "2026-12-14 18:42"
   },
   "krit": {
    "id": "krit",
-   "ok": true,
-   "n": 9,
-   "mode": "gnews",
+   "ok": false,
+   "n": 0,
+   "mode": null,
+   "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "kept": 0,
-   "at": "2026-12-14 18:42",
+   "at": "2026-12-15 15:07",
    "total_kept": 164,
    "last_ok": "2026-12-14 18:42"
   },
   "kida": {
    "id": "kida",
-   "ok": true,
-   "n": 4,
-   "mode": "gnews",
+   "ok": false,
+   "n": 0,
+   "mode": null,
+   "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "kept": 0,
-   "at": "2026-12-14 18:42",
+   "at": "2026-12-15 15:07",
    "total_kept": 378,
    "last_ok": "2026-12-14 18:42"
   },
   "etnewsdef": {
    "id": "etnewsdef",
-   "ok": true,
-   "n": 61,
-   "mode": "gnews",
+   "ok": false,
+   "n": 0,
+   "mode": null,
+   "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "kept": 0,
-   "at": "2026-12-14 18:42",
+   "at": "2026-12-15 15:07",
    "total_kept": 167,
    "last_ok": "2026-12-14 18:42"
   },
@@ -248,10 +262,10 @@
    "ok": true,
    "n": 10,
    "mode": "rss",
-   "kept": 0,
-   "at": "2026-12-14 18:42",
-   "total_kept": 19,
-   "last_ok": "2026-12-14 18:42"
+   "kept": 1,
+   "at": "2026-12-15 15:07",
+   "total_kept": 20,
+   "last_ok": "2026-12-15 15:07"
   },
   "defenceweb": {
    "id": "defenceweb",
@@ -259,9 +273,9 @@
    "n": 50,
    "mode": "rss",
    "kept": 0,
-   "at": "2026-12-14 18:42",
+   "at": "2026-12-15 15:07",
    "total_kept": 24,
-   "last_ok": "2026-12-14 18:42"
+   "last_ok": "2026-12-15 15:07"
   },
   "amr": {
    "id": "amr",
@@ -269,17 +283,18 @@
    "n": 10,
    "mode": "rss",
    "kept": 0,
-   "at": "2026-12-14 18:42",
+   "at": "2026-12-15 15:07",
    "total_kept": 20,
-   "last_ok": "2026-12-14 18:42"
+   "last_ok": "2026-12-15 15:07"
   },
   "audefence": {
    "id": "audefence",
-   "ok": true,
-   "n": 3,
-   "mode": "gnews",
+   "ok": false,
+   "n": 0,
+   "mode": null,
+   "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "kept": 0,
-   "at": "2026-12-14 18:42",
+   "at": "2026-12-15 15:07",
    "total_kept": 34,
    "last_ok": "2026-12-14 18:42"
   },
@@ -289,19 +304,19 @@
    "n": 10,
    "mode": "rss",
    "kept": 0,
-   "at": "2026-12-14 18:42",
+   "at": "2026-12-15 15:07",
    "total_kept": 0,
-   "last_ok": "2026-12-14 18:42"
+   "last_ok": "2026-12-15 15:07"
   },
   "gnews-queries": {
    "id": "gnews-queries",
-   "ok": true,
+   "ok": false,
    "mode": "gnews",
-   "n": 385,
+   "n": 0,
    "queries": 67,
-   "queries_ok": 67,
-   "kept": 4,
-   "at": "2026-12-14 18:42",
+   "queries_ok": 0,
+   "kept": 0,
+   "at": "2026-12-15 15:07",
    "total_kept": 3258,
    "last_ok": "2026-12-14 18:42"
   },
@@ -309,21 +324,21 @@
    "id": "samgov",
    "mode": "api",
    "ok": true,
-   "n": 13,
-   "kept": 13,
-   "at": "2026-12-14 18:42",
-   "total_kept": 1252,
-   "last_ok": "2026-12-14 18:42"
+   "n": 8,
+   "kept": 8,
+   "at": "2026-12-15 15:07",
+   "total_kept": 1260,
+   "last_ok": "2026-12-15 15:07"
   },
   "d2b-api": {
    "id": "d2b-api",
    "mode": "api",
    "ok": true,
    "n": 300,
-   "kept": 10,
-   "at": "2026-12-14 18:42",
-   "total_kept": 1782,
-   "last_ok": "2026-12-14 18:42"
+   "kept": 7,
+   "at": "2026-12-15 15:07",
+   "total_kept": 1789,
+   "last_ok": "2026-12-15 15:07"
   },
   "meritalk": {
    "id": "meritalk",
@@ -331,37 +346,39 @@
    "n": 135,
    "mode": "rss",
    "kept": 0,
-   "at": "2026-12-14 18:42",
+   "at": "2026-12-15 15:07",
    "total_kept": 0,
-   "last_ok": "2026-12-14 18:42"
+   "last_ok": "2026-12-15 15:07"
   },
   "nextgov": {
    "id": "nextgov",
    "ok": true,
-   "n": 25,
+   "n": 24,
    "mode": "rss",
    "kept": 0,
-   "at": "2026-12-14 18:42",
+   "at": "2026-12-15 15:07",
    "total_kept": 0,
-   "last_ok": "2026-12-14 18:42"
+   "last_ok": "2026-12-15 15:07"
   },
   "crs": {
    "id": "crs",
-   "ok": true,
-   "n": 100,
-   "mode": "gnews",
+   "ok": false,
+   "n": 0,
+   "mode": null,
+   "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "kept": 0,
-   "at": "2026-12-14 18:42",
+   "at": "2026-12-15 15:07",
    "total_kept": 31,
    "last_ok": "2026-12-14 18:42"
   },
   "acqgov": {
    "id": "acqgov",
-   "ok": true,
+   "ok": false,
    "n": 0,
-   "mode": "gnews",
+   "mode": null,
+   "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "kept": 0,
-   "at": "2026-12-14 18:42",
+   "at": "2026-12-15 15:07",
    "total_kept": 0,
    "last_ok": "2026-12-14 18:42"
   },
@@ -371,38 +388,39 @@
    "n": 10,
    "mode": "rss",
    "kept": 0,
-   "at": "2026-12-14 18:42",
+   "at": "2026-12-15 15:07",
    "total_kept": 9,
-   "last_ok": "2026-12-14 18:42"
+   "last_ok": "2026-12-15 15:07"
   },
   "csis": {
    "id": "csis",
-   "ok": true,
-   "n": 15,
-   "mode": "gnews",
+   "ok": false,
+   "n": 0,
+   "mode": null,
+   "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "kept": 0,
-   "at": "2026-12-14 18:42",
+   "at": "2026-12-15 15:07",
    "total_kept": 6,
    "last_ok": "2026-12-14 18:42"
   },
   "scsp": {
    "id": "scsp",
    "ok": true,
-   "n": 0,
-   "mode": "gnews",
-   "rss_err": "HTTPError: HTTP Error 403: Forbidden",
+   "n": 20,
+   "mode": "rss",
    "kept": 0,
-   "at": "2026-12-14 18:42",
+   "at": "2026-12-15 15:07",
    "total_kept": 2,
-   "last_ok": "2026-12-14 18:42"
+   "last_ok": "2026-12-15 15:07"
   },
   "nikkei": {
    "id": "nikkei",
-   "ok": true,
-   "n": 23,
-   "mode": "gnews",
+   "ok": false,
+   "n": 0,
+   "mode": null,
+   "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "kept": 0,
-   "at": "2026-12-14 18:42",
+   "at": "2026-12-15 15:07",
    "total_kept": 0,
    "last_ok": "2026-12-14 18:42"
   },
@@ -412,9 +430,9 @@
    "n": 9,
    "mode": "rss",
    "kept": 0,
-   "at": "2026-12-14 18:42",
+   "at": "2026-12-15 15:07",
    "total_kept": 20,
-   "last_ok": "2026-12-14 18:42"
+   "last_ok": "2026-12-15 15:07"
   },
   "nlarchive": {
    "id": "nlarchive",
@@ -422,16 +440,16 @@
    "mode": "github",
    "n": 3,
    "kept": 0,
-   "at": "2026-12-14 18:42",
+   "at": "2026-12-15 15:07",
    "total_kept": 3,
-   "last_ok": "2026-12-14 18:42"
+   "last_ok": "2026-12-15 15:07"
   }
  },
- "updated": "2026-12-14 18:42",
+ "updated": "2026-12-15 15:07",
  "last_run": {
-  "raw": 1370,
-  "relevant": 32,
-  "new": 6,
+  "raw": 452,
+  "relevant": 20,
+  "new": 11,
   "days": 3
  }
 }
