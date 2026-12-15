@@ -2,6 +2,262 @@
  "month": "2026-12",
  "articles": [
   {
+   "id": "e92240fffc17",
+   "date": "2026-12-15",
+   "ts": "2026-12-15T23:27",
+   "title": "HJ중공업, 해군 신형 고속정 34척 '싹쓸이'…322조원 해외 함정·MRO 시장 눈독",
+   "source": "이코노미트리뷴",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81c3NCQ1lGbVhVWlhuVnFSQ05OR0s5WFVlNXNsMzZWMHkzZHpJam1XMzAzRDJ5RlJ5VUxsSVVRVElQWk9UTGdrSjZZNkQ4ZVhOUVVqV1I4ZGgtY3RmRXE0bjJJQlI4eUF4YmNoOUQyYkJ4c1A5b0ZF?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 5.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": "kr",
+   "q": "함정 MRO 한국",
+   "cats": [
+    "mro",
+    "ind"
+   ],
+   "kw": [
+    "MRO"
+   ],
+   "ents": [
+    "해군",
+    "HJ중공업"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [
+    "naval"
+   ],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 8.0,
+    "dh": 3,
+    "rel": 5.0
+   }
+  },
+  {
+   "id": "569f969e3370",
+   "date": "2026-12-15",
+   "ts": "2026-12-15T19:37",
+   "title": "HD현대중공업, 방산 사이버보안 인증 ‘CMMC 레벨2’ 획득...미국 함정 공급망 추진",
+   "source": "코리아리포트",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5la2s5Vjd1a1YxYUk1MDhYckJNa1hybzZEU2FSTHNEMmZSMzI1eXVZa2hPUldQZkk3Vm9ZR0ZTMWJZTlhhamV0OXFGNDVrUnNMNXpWUHFZNVVtdm5Da0lITERwZUpuQ01IMkZKYnhacmc?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 4.5,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": "kr",
+   "q": "함정 MRO 한국",
+   "cats": [
+    "log",
+    "policy"
+   ],
+   "kw": [
+    "공급망",
+    "사이버보안"
+   ],
+   "ents": [
+    "HD현대중공업"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "lis",
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [
+    "naval"
+   ],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 4.0,
+    "dh": 1,
+    "rel": 4.5
+   }
+  },
+  {
+   "id": "8255d76fe478",
+   "date": "2026-12-15",
+   "ts": "2026-12-15T18:24",
+   "title": "삼성중공업, 美 해군 MRO 자격 취득…'마스가' 보폭 확대",
+   "source": "주간한국",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CemYwT2xFWFgtNlBvNEVhME1wLV9Ea0U3MktmbXBEYVR1X3hJQXV2NjF5Z0RpMG9aZG5KRnhIUjh2eDZKdFljNzVBRXdOYUR5YW1kYlppRC1kcDRlekRqQmdaYUNSLTNsR0NNcjVoU1rSAXRBVV95cUxOVi1yd0c5dXZDeGRkcV91RzgxUGtQdGJDcmxYZWFpemFDTl9GbVFVc0J5VnJ2bW9JT3NrWnpONkFlNExnNXF3WVl3am9kVXhscml6X1NoVXBkUklZUU5uYmFqbVpUc2otNVFaY3ZtNE5CLVFMRw?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 4.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": "kr",
+   "q": "함정 MRO 한국",
+   "cats": [
+    "mro"
+   ],
+   "kw": [
+    "MRO"
+   ],
+   "ents": [
+    "해군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 6.0,
+    "dh": 2,
+    "rel": 4.0
+   }
+  },
+  {
+   "id": "e1a8cd37fd9c",
+   "date": "2026-12-15",
+   "ts": "2026-12-15T16:52",
+   "title": "한 총리 \"'모두의 AI' 서비스 품질과 신뢰도 제고에 힘써달라\"",
+   "source": "대한민국 정책브리핑",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwU1laRC1Zb0drMWItWm5kR2IyVnZkN25yWGJ6aHNWLUNMZkpJUUYycVNpWDZ5cnBBUGk1dTNDRE9tTmNJMnMzVU1ZMnhuMlI1dS1OZXVOZ2lrRGRNcTZseV9KZHdzSV83Tk1zbA?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 3.5,
+   "also": [],
+   "origin": "rss",
+   "src": "mnd",
+   "hint": "kr",
+   "q": "",
+   "cats": [
+    "ai",
+    "ram"
+   ],
+   "kw": [
+    "AI",
+    "신뢰도·가용도"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 4.0,
+    "dh": 1,
+    "rel": 3.5
+   }
+  },
+  {
+   "id": "9668b2dd94fe",
+   "date": "2026-12-15",
+   "ts": "2026-12-15T16:00",
+   "title": "삼성重, 美 해군 MSRA 체결…전투함 MRO 시장 진입",
+   "source": "이코노미톡뉴스",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9kSHpfZkFPcDJDMG1Melc4enU0QmRBN2ozMXZpMWJPQ3c3Wnl2eF9JZHhXRG9QeUQ0TTdrNmUyc2llNmpVVVhIZzk2NmFJV0hpR0cwUmwtMzE3QmFDYWpQR2cxaTZQaHJqcWk5d2Zn?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 5.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": null,
+   "q": "국방 MRO",
+   "cats": [
+    "mro",
+    "ind"
+   ],
+   "kw": [
+    "MRO"
+   ],
+   "ents": [
+    "해군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [
+    "naval"
+   ],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 3.5,
+    "dh": 2,
+    "rel": 5.0
+   }
+  },
+  {
+   "id": "0df94bda7d4b",
+   "date": "2026-12-15",
+   "ts": "2026-12-15T15:39",
+   "title": "삼성重, 美 해군 함정 정비 길 열었다… HD현대 한화와 3파전",
+   "source": "뉴시안",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0wc25zRF9sYkZvWnZ4Nl83VDllWlFjSWd3VmtUVkNXZnh0bjhtd2swOVg5OFl6cHdxa1dPd0I4ZjJSc2RQcXM5a3BKNnR2aEZSUjBYMDh1NU5uVUJIRXVoS0M5NjlJVTBoRHFuSQ?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 4.5,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": "kr",
+   "q": "함정 MRO 한국",
+   "cats": [
+    "mro"
+   ],
+   "kw": [],
+   "ents": [
+    "해군",
+    "한화",
+    "HD현대중공업"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [
+    "naval"
+   ],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 10.0,
+    "dh": 2,
+    "rel": 4.5
+   }
+  },
+  {
    "id": "c900929da4cd",
    "date": "2026-12-15",
    "ts": "2026-12-15T15:07",
@@ -39,6 +295,497 @@
    }
   },
   {
+   "id": "eddf59a82505",
+   "date": "2026-12-15",
+   "ts": "2026-12-15T14:09",
+   "title": "링크솔루션, 한화오션과 함정 MRO 기술협력 MOU… 방산 영토 확장",
+   "source": "파이낸스스코프",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wMUdSLW9Nd0pkRGtBMXhSUUYyZUpLMl81Vzc3MXBDVlhQU2xqTEROQWthTGF0bzRFbXFqZkFuUFJBOE1xUG1ic3RSeC0zeUxYejNXVHpHRkU3QWhWWHFxaUhCNnIxdnlzMlE?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 4.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": "kr",
+   "q": "함정 MRO 한국",
+   "cats": [
+    "mro",
+    "ind"
+   ],
+   "kw": [
+    "MRO"
+   ],
+   "ents": [
+    "한화",
+    "한화오션"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [
+    "naval"
+   ],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 8.0,
+    "dh": 3,
+    "rel": 4.0
+   }
+  },
+  {
+   "id": "a5ab2d3be66a",
+   "date": "2026-12-15",
+   "ts": "2026-12-15T11:33",
+   "title": "삼성重까지 美 해군 MRO 합류…K조선 3사 수주 경쟁 본격화",
+   "source": "한경매거진",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aT3ZzZERlbHpSMDZ0SEl2c3RFSk9XVVctQW9ZVFFLS3Zzc2xFRGFoTnJqeldqREpZcXc4eE1ZdkFUYjJUclZjWjZWY19mSVFWOHh0eVBkQ0JPWGk5N2MwaGo1ZW95dE92TWJSdg?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 4.0,
+   "also": [
+    {
+     "source": "IT조선",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oSW0xNnUwY2dseWtCWDJiT0ExX09MQmF6TjBuYnVzQnl2d05NRndxT3NmeHltXzNXYU5leDZweUoteTB6dV82RDZhR19iVWROVWJmeXlVRVA4ZE9EazREeHZzODVNaFhrRnM2NUpfOULSAXRBVV95cUxOb3hMYUJjbG9zYURjX1c5V2o1N3FZVTJJYXk3aTVXUno1N3VGZnBuV2lpVE9jSDJzSDFZZlRPMHBpYmcwTzJHTTd1VXlqcnhGakNyQTAtaC1sSG5zZ0FFWEtVWmw0dFBHdFROLWxiejJGYUNZLQ?oc=5",
+     "title": "삼성重, 미 해군 MRO 자격 획득… 조선3사 경쟁 본격화"
+    }
+   ],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": "kr",
+   "q": "함정 MRO 한국",
+   "cats": [
+    "mro",
+    "ind"
+   ],
+   "kw": [
+    "MRO"
+   ],
+   "ents": [
+    "해군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 6.0,
+    "dh": 2,
+    "rel": 4.0
+   }
+  },
+  {
+   "id": "6c19250faaec",
+   "date": "2026-12-15",
+   "ts": "2026-12-15T10:14",
+   "title": "삼성중공업, 미 해군 함정 MRO 사업 진출",
+   "source": "굿모닝경제",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XNTFoUGNTNlJ3X0ZVRk1fTnhOcGpCN3Z6VmE2eFBtdDBlN3lLTkRnVVY5S1pkdU9RM1FSOHc3Q1VPZXFfV3NZV3o5NHN0RDlRTGdKZ1haTWliR3RnV3E4V3dRNnl0Y21mM3d3Mg?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 5.0,
+   "also": [
+    {
+     "source": "CNB뉴스",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VNkFxemlXR1NQcmVXZm91azJqdnl2MGtHUlhKV1h3V3dQdDF6bkNSVzhXNHFZdFBoU1ZvMTJxVlctX20xajl1UURFLTIzaHB4VzhtY3RkcDJSRlJaWEdwMk81RjdXc0ZVb0ZR?oc=5",
+     "title": "삼성중공업, 美 해군 함정정비협약으로 MRO 속도"
+    },
+    {
+     "source": "Korea IT Times",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1STHBvUVAwY3E3MTF5RmlnR0dPdXptR2NGYTdqQklMRjdTeFVMY3lTMUFuUkFWTUFRZmpsLUZ6UHB1b0VkWGRIaGFTUHRDNFoxMVV0SHVJYzhqLTdWX1BRZy1SbkdFeUhZS2dKdmVuTQ?oc=5",
+     "title": "삼성중공업, 美 해군 함정 정비 자격 확보…북미 MRO 시장 공략 본격화"
+    },
+    {
+     "source": "중앙이코노미뉴스",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE92clFtUW9kT3dkUGZMRjZtZWxXMUdYZ0tHRUhTZFljTWFrbmNheWJWSlNZODlURXpJOWRuaFU5VDhwQ01IYWdGcjVYaU5ZZFY5SUVlX254bUN6N25hWExVM25jamlFQ2owcmhlWTEyMlgxdw?oc=5",
+     "title": "삼성중공업도 美 해군 함정정비 자격 확보...치열해지는 K조선 MRO 경쟁"
+    },
+    {
+     "source": "인사이트코리아",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95dnVhRU5jenVuVG5xc2JETE5FNnBIcE10a1ZPZjM3QjJnaVprQjEyYzdhQm9aUTZLRzNEc0k1UlJtQWd0VHJFZXdHYlpBQlBLOFlXZEhNS2lrbjRBY05uNHRuYVpiWHBETS12SjFxVmpxYjDSAXdBVV95cUxNbnhDcGNob0w0MjlVRUlLZUhQX1RxeEdURTE2bms0cVpaQWVjUEhYaTRXci1JOHluT1VzQzd5QXpSUWlPMmRVaUwxYjhES2dGaGE5NXlPYmdWVUd0T0p0dUFjeVNGc3dvSG5BR3VNVS04Z01pWTRXQQ?oc=5",
+     "title": "삼성중공업, 美 해군 함정 정비 자격 확보…마스가 사업 확대"
+    },
+    {
+     "source": "생생비즈플러스",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04dGRIX0hMYVJwSGotZmJWQndNZmZIREhiYWNHNWRvc2FocmdZUmd6SksxcVp6Y2czTk9faDZSeGkwZnBsTlpJLXZveWdMOUFsZC15NzlKUGJTRHo4MEVvemhEQWM1Uk9EZTR3ag?oc=5",
+     "title": "삼성중공업, 美 해군 MRO 시장 교두보 확보...함정정비협약 체결"
+    },
+    {
+     "source": "부산일보",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5QUEpxby15VkxaRld2RXgwVUFvaHlHS0FacU8xZDluMWVtOWNYZHEzNUhUNFF1R3pJZnNZZmpDVS1sVXBkS3AtZFJ6V25SeUdobmxYS3hlZFloMGNYNklaN3Ruc2NoMHNNSG5zbGtjejdMcmVSX0NzS1dsdw?oc=5",
+     "title": "삼성重, 미 해군 함정 MRO 진출 가시화…마스가 시너지 기대"
+    },
+    {
+     "source": "매일경제",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OalAtaXpabHpoREZHZDRtQ1dyeC1HUTRRNDhUMDVkaXRzQXJ2X2RSOWUza1l2STlBeU1wSHRrdUlTNEZ5N2dLdkJycjQ0SWVCVmFFVUZR?oc=5",
+     "title": "삼성중공업, 미 해군 전투함 MRO 길 열렸다…함정정비 자격 확보"
+    },
+    {
+     "source": "나눔경제뉴스",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtQU1kSDAtSnpIcERWcVdvekdrRzhrRVZHS2dIdEJ0ZUVtSkhpeHRPckdYX1Jsd25HbUFZSlJLX1ZIaE9fM0JaZGtoUEk5bTNXRzF6aGxySFI4MGI3dE5TUVI0UEdIX3JOOVJHVQ?oc=5",
+     "title": "삼성중공업, 美 해군 함정정비협약 체결…군함 MRO 시장 진출 확대"
+    },
+    {
+     "source": "이뉴스투데이",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IUHRHSnFVVXNkelhrRnBMQng2Zm5STE1rZGpnUmtXeGxCT29KTVZwOXpJU3NKMkk5QWdldWoxc05mTWp5V3lIcFYwaWJJQUNhMkZ2LXAwZGhqMGtxTzUyal9zT1J1RFdtSGJSU0hISGrSAXRBVV95cUxQNnc5UkNyd0pIQzlFamNkcjQxdkg0VTk4SThDWXJuRE1HdTd0dDg0U0VSbjNuUHhieF9TVFhOQWR1aHdieGFJbnluS2dSdXh4ekpJQWgzT2lwelpCZ1duaHhIM0syZ2p6NUFpaFJLT3NRRDhSRw?oc=5",
+     "title": "미 해군 함정 ‘MRO’ 입찰 자격 확보···삼성重, 미 방산 시장 공략"
+    },
+    {
+     "source": "한국해운신문",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFByQmhiY01mdTBLYzRjRHJYRnNlTHdIY2pXekltb3J5Qkh5b05EZFN1Q0todHNETDU2NDRVdXFieFVLZTBUX1gtaURPRHJNY0U5T20ycnA2bnZkNEFaZWtlcy16dk1heS1LMlgwYkxFN28yMnM?oc=5",
+     "title": "삼성重, 美해군 함정 MRO 사업 진출"
+    },
+    {
+     "source": "한겨레",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1BYW5uYmFvbUdRbVd0T0VSTThHeGNPdk1DMzdPVEpxUmZ1cm9TazBGTmsyYnphVXg2eVRYdXNuU3lQTEFGSnN5UEFkYWluaU9XdXFSQkQzTC02N3FCdnZ6QjZvNkl5bF9jenc?oc=5",
+     "title": "삼성중공업도 미 해군 함정 정비 자격 확보…조선 3사 MRO 수주전"
+    }
+   ],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": "kr",
+   "q": "함정 MRO 한국",
+   "cats": [
+    "mro"
+   ],
+   "kw": [
+    "MRO"
+   ],
+   "ents": [
+    "해군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [
+    "naval"
+   ],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 2.0,
+    "dh": 3,
+    "rel": 5.0
+   }
+  },
+  {
+   "id": "6ea939a0cb46",
+   "date": "2026-12-15",
+   "ts": "2026-12-15T09:58",
+   "title": "삼성중공업, '美 전투함 MRO 자격증' 함정정비협약 체결",
+   "source": "머니투데이",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lVjhXUjNwejAzOGZkMV9wbTRzYU5PcXFaSlVtaGh6NjRBLVlLQzNVZnJROGpYR2ZLRDY5QkJfZi1hSWdTYUJvWkU0aTVmYk9pRUxMa1FzZWN0TVR3M1k3R3Z3VlhldENZX0Q3cdIBckFVX3lxTE1Id3hTYXUxalRnRWRCNkN4RGItQS1FcE9aOHdKU0tqejlpNkZoNURKd3h5bHpTczg3NGR1TllUZEs0MXVPcXhCMFlBS04xNjlxbHQ2YW9NUmdtaDZqWmJNLTZ1ZGlQM19NakdxRmMzT1NmQQ?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 5.0,
+   "also": [
+    {
+     "source": "핀포인트뉴스",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA5SVFDUUJPU09SUTRFN3F4eUNiRl9VM0NMWFcybUpqTFFDSG5DNE45Z1o4YWNSY2lUQnc2QjNScGtsR2x3eXZXYk9WUlRxTl9VbFZBZGZWay1TOHpVVUxZaGF4bGVWRzlqVm84SmJVdHRlYU3SAXdBVV95cUxNT1RVNm54Q1FPRGcxbThMWkR4TzFKN3ZRLU9NUjBvZGoxa0xMTGVZY1VHdEFVdmdSbHl0Z2JmY0FNRVhVMzdKNWdnb3I2bFc4WWZHa3ZTRlNTbjNHNk43SVBLdnFpZ0pPWFlsYXBDc3dzR29pakdhYw?oc=5",
+     "title": "삼성중공업, 美 해군 함정정비협약 체결…현지 함정 MRO 입찰 자격 확보"
+    },
+    {
+     "source": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5hTFhJeS1Rc2NlZDUzNElHNFlEZXdtU1RSWU8xVGExS29FTlJRNUhNWTJaRnhyYVVkRER3bUdvSXRCYXFrUXNVSWlNMkFNSk1GTE51VDNwanBkMHVBTEJYbWRFN1FMZTJ5QkgxdUpHenI4WTdGcEVwedIBeEFVX3lxTE5hTFhJeS1Rc2NlZDUzNElHNFlEZXdtU1RSWU8xVGExS29FTlJRNUhNWTJaRnhyYVVkRER3bUdvSXRCYXFrUXNVSWlNMkFNSk1GTE51VDNwanBkMHVBTEJYbWRFN1FMZTJ5QkgxdUpHenI4WTdGcEVweQ?oc=5",
+     "title": "삼성중공업, 美 해군 함정정비협약 체결…전투함 MRO 입찰 자격 확보"
+    },
+    {
+     "source": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2UG1ockdSejVWNzZkeDRPV0RQMVdmbmd0T3Bac0FGNFJhVVlvclFRR3pEVlNXc1U4TzlpLXdWekxmRnc3dHZiZHZ2UTgtS3R2ZlB2eFB4amkwbVExc2FVcjZpUTg?oc=5",
+     "title": "삼성重, 美 해군과 함정정비협약 체결…\"전투함 MRO 시장 진출\""
+    },
+    {
+     "source": "위키리크스한국",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ySFFPSWVBSUxfSmpRNElYVnNlNGc2ZDRUclp0S19YZXlqRDJvZ00teWlfdU96akVxSU5mSGpnS1I1TDI3a3FQV1B5SEttTVRUR3lNTDJyNlB1ZkhNMzhpemMwbTVIUF80RGI4X0h5LXA?oc=5",
+     "title": "삼성중공업 美해군 함정정비협약 체결…군수지원함 넘어 전투함 MRO까지 입찰 확대"
+    },
+    {
+     "source": "코리아리포트",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8ySHo2bE9yVTRJdnlrWFhrR1lpcjJWcnY3TlN5ajRxT3MtV3lmTE1kLVlhbEEtOVZNY0V0V3pFbHVDbUU1V1hmUmJSeEx3bFdpTEZHMGFuR3pOUFRTb2pkS3FZQUhfNVBKLVJwRnFZSUY?oc=5",
+     "title": "삼성중공업, 美 해군과 함정정비협약 체결...MRO 입찰 전투함까지 확대"
+    }
+   ],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": "kr",
+   "q": "함정 MRO 한국",
+   "cats": [
+    "mro",
+    "ind"
+   ],
+   "kw": [
+    "MRO"
+   ],
+   "ents": [],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [
+    "naval"
+   ],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 4.0,
+    "dh": 4,
+    "rel": 4.0
+   }
+  },
+  {
+   "id": "5ed195566130",
+   "date": "2026-12-15",
+   "ts": "2026-12-15T09:41",
+   "title": "삼성重, 美 해군과 함정정비협약 체결…MRO 본격 시동",
+   "source": "전자신문",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5KU3p6aXpKR0FGaS1wRXFVTV9kN0QwaHdXdVNJdG9rMWhsMDhtRDI1REtsYTN3VDNVWkhYUEVWOG9kUHRpamVZY1RwTmJ4Zw?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 5.0,
+   "also": [
+    {
+     "source": "서울경제",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uUWJLbkZfbmNfcDZPQ0pPSmZpX05VM25mTDB3NlltRm5pQm8yZDhRZWtzVWJaRmRHNTc5cUI1czhZY2h1dFExaFlMUXphRGNaQUHSAVNBVV95cUxNY1cxYzZ1TnVPNkJ0VC1OcG1rOEdpeHBRR1FKZVU4LUthT3dHczhNems0WU5pekhvb1ZYLXRoNVBJX3p6ZjA4UXNFRExDSnM2SF9JQQ?oc=5",
+     "title": "삼성重, 美 해군과 함정정비협약 체결…MRO 사업 확대"
+    },
+    {
+     "source": "데일리안",
+     "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOTDNhMHRPbHJtQmpSbkVCYmY0SEVnQ0FxQWVQekFPM0ZrTUR2Tm03OVZwWGtrVHNRMEdqeUZXZHAzUG1MaUJJQmFZdE4xc3ItckFzc3ZIZzc1cDdTWlQtU1NFV29RREp3RHVrZndxS25WZHNWeUlUdUg2UF9OVnJGcUhrRVRvX094NDZrZnpfRUNTZG1XMmVxTUIwTXEzUUF0dVRTZ2JNWXp2Q3Z1azNBeHZvSWxTNF9veGJfSWpTT1JpWFQ5cUZuRmZHNEdhdWF6OHhtdi1kUmlsTzVIUVVJSFFyMTJlWnItckV3c29Wa01CbmpHTEFibFA4TnMwMHNtWjdqWEc2ZzFUUENUQmM1MTlsWEFxc1lpLVJ3RGtsbGlTSlVBYmtTWUVaRVdOUQ?oc=5",
+     "title": "삼성중공업, 美 해군과 함정정비협약…전투함 MRO 길 열어"
+    },
+    {
+     "source": "아이뉴스24",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE80cFRPNDZ4b1BqXzdRRXA5dUZUYU80Tng0dXBOQVprYzRJRkxQUjRxNlhBRm9xeXh4d3RtS2lHallPaWVscE1sSmt3UQ?oc=5",
+     "title": "삼성중공업, 美 해군과 함정정비협약…전투함 MRO 입찰 가능"
+    },
+    {
+     "source": "뉴스락",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92SFVYamZ3QVlVbnVyUmk5S3hJc2hjNklGcGRQV0NJanNKRmgtZFBBVGhnZm1CdVJ6amtTM0RzUFBIYi1ZSTJQd1lwN1RQZ05jdlhYOWw0TlhzUDVuay1YZ3p3RU9iRWNEd0c3cA?oc=5",
+     "title": "삼성중공업, 美 해군과 함정정비협약...\"MRO사업 확대\""
+    },
+    {
+     "source": "아시아투데이",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1SZGlvbVRLaEU1cllObDdDQ2J1Ni1nSElRUE1XbE5QQ2ZKVW5zLTBtYmROcWhabmtDNThjOXh1NjlMS0d6a2g0NlYwR0pSWWMxZXpKdzBYRXNmQ1pBaDBGYWhWaW1jMWsyb09QdlNB?oc=5",
+     "title": "삼성중공업도 美 해군 함정정비협약 체결…조선3사 MRO 확대 속도"
+    },
+    {
+     "source": "연합뉴스 한민족센터",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9qM1F0ejNyRWJlUVFLY1c1YXVLT2wzbTJHaDVCbnFiQTk4MXptUmZjankwUU9NcS1udUZLMTZPNVBRVXZWWVpxVkRTSXBUcy16S0JxaWpPaWZkVGxpekNyUV96V284M3hScUtoV250NW5DcXdD?oc=5",
+     "title": "삼성중공업, 美해군과 함정정비협약 체결…MRO 시장 진출 교두보"
+    }
+   ],
+   "origin": "rss",
+   "src": "etnewsdef",
+   "hint": "kr",
+   "q": "",
+   "cats": [
+    "mro",
+    "ind"
+   ],
+   "kw": [
+    "MRO"
+   ],
+   "ents": [
+    "해군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [
+    "naval"
+   ],
+   "desc_tried": true,
+   "conf": {
+    "src": "B",
+    "lv": "중간",
+    "r": 6.0,
+    "dh": 4,
+    "rel": 4.0
+   }
+  },
+  {
+   "id": "b0cc09c57f9c",
+   "date": "2026-12-15",
+   "ts": "2026-12-15T09:00",
+   "title": "Uss Billings (Lcs 15) Fy28 Docking Selected Restricted Availability (Dsra)",
+   "source": "SAM.gov · Dept Of The Navy",
+   "url": "https://sam.gov/workspace/contract/opp/0cfc86e8fe1543ce86445f55628a8383/view",
+   "lang": "en",
+   "summary": "Sources Sought · N6117727R5011 · DEPT OF THE NAVY > NAVSEA · 마감 2027-01-07",
+   "score": 4.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "신뢰도·가용도"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 0,
+    "rel": 4.0
+   }
+  },
+  {
+   "id": "e007edf44f27",
+   "date": "2026-12-15",
+   "ts": "2026-12-15T08:57",
+   "title": "Regional veterinary team tests food security, Arctic readiness at Fort Wainwright",
+   "source": "Army.mil",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORUVtSnFWYzl6TDF1eXJRU1J6dU5KRXFWNE1hREZFZ0ttbTRJbnRLT3hfUTZmM3RIbHNCeXNNdUtMWW9SMzZYZnE1elFsdW5YR28zVUg5WlpVZWs3V0ZSQkRuQVNZbG1CTm9fYmVsdGFocnE1Y0p4UjA2SXZZeTRBcDB0dzFSenFSQ3ZFWVplNERrT2w0SGE2dXlpNGUyYkNtT2lWcmFNakhZUGpnRndSWlFmaHNPbG_SAbwBQVVfeXFMT2tBeFJlckwzTGp1MEJybWpPV2NpaF9jdUkxZDdxb3hLdHllRXU5M0lLdTBQbWNuUVduSE40RVZUcjVvb0FTRVdId0hac29xUkxoblNJU2hnTHJ1SC1oenNqYjc1U3d5U09fUmtORzF3eEs3dGdJaEVfR01WcWxYVjgtMnNkYW0tNHFFQ29jaFZQeENsVldSaHpCS2ZBWlZ2S2hKWDAtdGdaZ1NMRW1QLTBISk5oc1VqYnBZRGU?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 3.0,
+   "also": [],
+   "origin": "rss",
+   "src": "armymil",
+   "hint": "us",
+   "q": "",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 2.5,
+    "dh": 1,
+    "rel": 3.0
+   }
+  },
+  {
+   "id": "c6d44991770a",
+   "date": "2026-12-15",
+   "ts": "2026-12-15T07:12",
+   "title": "Marine Corps CBM+ Demo Shows Predictive Maintenance Gains for Ground Fleet",
+   "source": "ExecutiveGov",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZGptWlgyN0JkekE5eE5aSjRhT2s0di1YUmlKWTFtWngteV9GekR5dW9SLXhXUEhsMl9BeEVXNmNQeGN1YnpBZE5XbkE2WENlRFN4NnFkX3Bwb0NWY0p4ZFBHd1ctY0NLVzYzVjllV3J4dHUyeUtMa0ZXaU1CejR2S2ZOTFJuV0xiUEE?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 6.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": null,
+   "q": "defense predictive maintenance",
+   "cats": [
+    "ram",
+    "mro"
+   ],
+   "kw": [
+    "예측정비",
+    "상태기반정비"
+   ],
+   "ents": [
+    "미 해병대"
+   ],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 2,
+    "dh": 4,
+    "rel": 6.0
+   }
+  },
+  {
+   "id": "24f619f1393b",
+   "date": "2026-12-15",
+   "ts": "2026-12-15T04:21",
+   "title": "Accountable and ready: How vendor-managed inventory supports the mission",
+   "source": "Defense Logistics Agency (DLA) (.mil)",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZEVOZmZhV2hPOTlsa0lZS2ZFRjBHeVpZSkxhNWw0REluSUIzS1dZXzNLMmFNTXpRVV85MjdpT0NkYWtTam5TSVV4Tm53eC1pZlc4a0hHTG1nS1ZMblFicDE5NnFrSnEzanJpX2IzOGFLejhDZmg1SGxpX0VQN1lfbVRYRngwU3Z6Q1p4Y0daRXNVZWpKMzhZa2Ffc3M3SjExXzdJTG5SYjAtNk10bXJDRHNGbW9Db2NGbkF0MWxWTDg5UnIzRmhUUS1qaThCcUwzLXhiWjYyVzM?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 3.0,
+   "also": [],
+   "origin": "rss",
+   "src": "dla",
+   "hint": "us",
+   "q": "",
+   "cats": [
+    "parts"
+   ],
+   "kw": [
+    "재고관리"
+   ],
+   "ents": [],
+   "axes": [
+    "parts"
+   ],
+   "region": "us",
+   "domains": [
+    "fcst"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 2.5,
+    "dh": 1,
+    "rel": 3.0
+   }
+  },
+  {
    "id": "b75fad9e2422",
    "date": "2026-12-15",
    "ts": "2026-12-15T02:16",
@@ -73,6 +820,46 @@
     "r": 6.5,
     "dh": 1,
     "rel": 4.5
+   }
+  },
+  {
+   "id": "3bfc148c2adf",
+   "date": "2026-12-15",
+   "ts": "2026-12-15T01:29",
+   "title": "Fort Leonard Wood blood donor club saves lives, strengthens readiness",
+   "source": "Army.mil",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMWNjdm9UZ2l4U0tuYWR6bFk1STV6OTRmU1RNNk16S1JxLUJPQ0ZrUWdMaUw3aUpTemVqNXc5WVFIVnJJbkk4WC1sakxYTzNPVFhrNmhITHVYNWxOWmFpM1BPX2xiWG9ndm1yeTBLRDRwNU1UUG44YkZmWXZxaGR2VDVkS1h6T1l2aWJla0hEVHhCMU01ZThBbFlUWlNaejMyVTc3c0hLa9IBrAFBVV95cUxOTGg1NnRVVkxWSmd1UnkwN000cWNRLUpnc3BHZGgzZldsTExzMkFYSGpXNXVpSTkxckk1OFdoOF8yYWs3eU9UNnlEZmlaUUVlT25LN1lSR1JKY2Qxb3A0TU9MZVBwQ0xtbHU5WXlkcmxIUmdnTkwxZVNkWXAwSjhZVDJrQWFld295dHFnMGZRZUlIUElmY3FERnNwUmdBQU43WkVkeHVVZlEzbzI1?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 3.0,
+   "also": [],
+   "origin": "rss",
+   "src": "armymil",
+   "hint": "us",
+   "q": "",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 2.5,
+    "dh": 1,
+    "rel": 3.0
    }
   },
   {
@@ -391,6 +1178,49 @@
     "r": 1.5,
     "dh": 1,
     "rel": 4.0
+   }
+  },
+  {
+   "id": "f9e38446a82e",
+   "date": "2026-12-14",
+   "ts": "2026-12-14T14:04",
+   "title": "Lockheed Martin Receives $3.96 Billion In Navy Contract Modifications For F-35 Sustainment And Aegis Systems",
+   "source": "Pulse 2.0",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOT3hZcU4wRkVldGN3UTB6US1iTUtPdXZpRWwwV2NHQzNiRm9wOFRhVUVpS3VZVXo0SlJqdWE5S0VJbjBoejlCTXhIRnh1SlY2d2s1NE95czQ4cE0xNjVPY3RNUFZMUDBHWm4xSDhaYTZ5YTdBMEJTVjV3MFptLWx1VHQ4OUlNSDNTVnc4cHFMWi1WOGxNUHhKVFJwOHZFN2VrMENRdHd1cGt0eTJEamhrRkV5elNUMzVGY2ZoLUIxQW1BbkxraVE?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 4.5,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": "us",
+   "q": "weapon system sustainment contract awarded",
+   "cats": [
+    "log",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [
+    "Lockheed Martin",
+    "F-35"
+   ],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [
+    "air",
+    "naval"
+   ],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 6.5,
+    "dh": 3,
+    "rel": 4.5
    }
   },
   {
