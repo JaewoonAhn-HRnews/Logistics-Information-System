@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16 12:58",
+ "at": "2026-12-16 18:38",
  "base": "https://apis.data.go.kr/1690000/PrcurePlanInfoService",
  "ops": {
   "getDmstcPrcurePlanList": {
@@ -149,23 +149,23 @@
     },
     {
      "bidMth": "총액제",
+     "budgetAmount": "0",
+     "cntrctMth": "일반경쟁",
+     "cntrwkNm": "26-A-00부대 건설폐기물처리용역(A450)",
+     "cntrwkNo": "2026-22534",
+     "cntrwkSe": "폐기물 용역",
+     "orderPrearngeMt": "202612",
+     "ornt": "국군재정관리단",
+     "orntCode": "UMM",
+     "progrsSttus": "집행계획"
+    },
+    {
+     "bidMth": "총액제",
      "budgetAmount": "125516940",
      "cntrctMth": "일반경쟁",
      "cntrwkNm": "122여단 예비군훈련대 개편 관급자재(아스콘 추가)",
      "cntrwkNo": "2026-22256",
      "cntrwkSe": "물품제조 설치",
-     "orderPrearngeMt": "202612",
-     "ornt": "제50보병사단",
-     "orntCode": "LKF",
-     "progrsSttus": "집행계획"
-    },
-    {
-     "bidMth": "총액제",
-     "budgetAmount": "0",
-     "cntrctMth": "일반경쟁",
-     "cntrwkNm": "안강훈련장 물탱크 교체공사(물탱크 등)",
-     "cntrwkNo": "2026-21669",
-     "cntrwkSe": "소규모보수",
      "orderPrearngeMt": "202612",
      "ornt": "제50보병사단",
      "orntCode": "LKF",

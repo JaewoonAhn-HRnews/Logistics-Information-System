@@ -2,6 +2,240 @@
  "month": "2026-12",
  "articles": [
   {
+   "id": "d638afb5b922",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T18:38",
+   "title": "[조달계획] 부품-15 강제전선관 등 9종 구매",
+   "source": "국방전자조달(D2B) · 공군군수사령부",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 공군군수사령부 · 구매 · 수의계약 · 발주예정 2026.12 · 조달판단중 · 판단번호 56294",
+   "score": 4.5,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "parts",
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [
+    "공군"
+   ],
+   "axes": [
+    "parts"
+   ],
+   "region": "kr",
+   "domains": [
+    "fcst"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 8.0,
+    "dh": 1,
+    "rel": 4.5
+   }
+  },
+  {
+   "id": "03cd179866d6",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T18:38",
+   "title": "[조달계획] (26-166) 90톤 크레인 외주정비",
+   "source": "국방전자조달(D2B) · 공군제10전투비행단",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 공군제10전투비행단 · 용역 · 수의계약 · 발주예정 2026.12 · 조달판단완료 · 판단번호 56244",
+   "score": 3.5,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "mro",
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [
+    "공군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 6.0,
+    "dh": 1,
+    "rel": 3.5
+   }
+  },
+  {
+   "id": "1fe4f78eca62",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T18:38",
+   "title": "[조달계획] 낙하산 정비용 재봉기 구매 계약",
+   "source": "국방전자조달(D2B) · 국제평화지원단",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 국제평화지원단 · 구매 · 수의계약 · 발주예정 2026.12 · 조달판단완료 · 판단번호 56251",
+   "score": 1.5,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "mro",
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 1,
+    "rel": 1.5
+   }
+  },
+  {
+   "id": "ad44f2fddd23",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T18:38",
+   "title": "[조달계획] 00대대 궤도정비고 철거 후 신축 냉난방기 설치",
+   "source": "국방전자조달(D2B) · 제1군수지원여단",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 제1군수지원여단 · 구매 · 제한경쟁 · 발주예정 2026.12 · 공고중 · 판단번호 56291",
+   "score": 2.5,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "mro",
+    "policy"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 1,
+    "rel": 2.5
+   }
+  },
+  {
+   "id": "aa4234ad521c",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T18:38",
+   "title": "[조달계획] 26-3분기 전산운영용품 구매(추가)",
+   "source": "국방전자조달(D2B) · 육군항공사령부",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 육군항공사령부 · 구매 · 수의계약 · 발주예정 2026.12 · 조달판단중 · 판단번호 56273",
+   "score": 2.5,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "sys",
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [
+    "육군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "lis"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 6.0,
+    "dh": 1,
+    "rel": 2.5
+   }
+  },
+  {
+   "id": "6e96e9a6ec19",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T17:55",
+   "title": "플렛디스 시스템즈, 바인플랜트와 한·미 해군 함정 MRO 사업 협력 체결",
+   "source": "뉴스타운",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ockt1eUpBdjYtMTFjUG1ET0dLZGN2N0tvU1RTUHoyd3BIRkh3clE0MFB5S0tNa3JsWUlzOFZoTDZvTjFvbDNlTlk5QldUTE9vLVJOU1plcXBWNTd2SnlzRERDMXRLNVJydU5GMlZn?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 5.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": "kr",
+   "q": "함정 MRO 한국",
+   "cats": [
+    "mro"
+   ],
+   "kw": [
+    "MRO"
+   ],
+   "ents": [
+    "해군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [
+    "naval"
+   ],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 2.0,
+    "dh": 3,
+    "rel": 5.0
+   }
+  },
+  {
    "id": "13063d260e3e",
    "date": "2026-12-16",
    "ts": "2026-12-16T12:58",
@@ -157,6 +391,84 @@
     "r": 5,
     "dh": 1,
     "rel": 2.5
+   }
+  },
+  {
+   "id": "0dccc6c3f862",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T11:13",
+   "title": "Family Readiness",
+   "source": "U.S. Army Corps of Engineers (.mil)",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9OYk9FVFAtRE1EU3IzSmlnT0lfWGxZN3BtbDZBWWFHaU45cUIxUWNMaGotUWZZcHEtR3ptSXJkbmJJdG5TUFZodkZ1eDNqR3U0cEUxT29RdTJQczlhZE4zNjJPa1Jvdw?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 3.0,
+   "also": [],
+   "origin": "rss",
+   "src": "armymil",
+   "hint": "us",
+   "q": "",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 2.5,
+    "dh": 1,
+    "rel": 3.0
+   }
+  },
+  {
+   "id": "dbbb19850772",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T09:00",
+   "title": "Usns Cesar Chavez (T-Ake 14) Voyage Repair Availability (Vra)",
+   "source": "SAM.gov · Dept Of The Navy",
+   "url": "https://sam.gov/workspace/contract/opp/f24202431b70420eba249e21ccf6a13c/view",
+   "lang": "en",
+   "summary": "Solicitation · CCZ_VRA_2027 · DEPT OF THE NAVY > NAVSUP · 마감 2027-12-22",
+   "score": 5.5,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "ram",
+    "mro"
+   ],
+   "kw": [
+    "신뢰도·가용도"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5.5,
+    "dh": 0,
+    "rel": 5.5
    }
   },
   {
@@ -732,6 +1044,11 @@
      "source": "한국해운신문",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFByQmhiY01mdTBLYzRjRHJYRnNlTHdIY2pXekltb3J5Qkh5b05EZFN1Q0todHNETDU2NDRVdXFieFVLZTBUX1gtaURPRHJNY0U5T20ycnA2bnZkNEFaZWtlcy16dk1heS1LMlgwYkxFN28yMnM?oc=5",
      "title": "삼성重, 美해군 함정 MRO 사업 진출"
+    },
+    {
+     "source": "이뉴스투데이",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IUHRHSnFVVXNkelhrRnBMQng2Zm5STE1rZGpnUmtXeGxCT29KTVZwOXpJU3NKMkk5QWdldWoxc05mTWp5V3lIcFYwaWJJQUNhMkZ2LXAwZGhqMGtxTzUyal9zT1J1RFdtSGJSU0hISGrSAXRBVV95cUxQNnc5UkNyd0pIQzlFamNkcjQxdkg0VTk4SThDWXJuRE1HdTd0dDg0U0VSbjNuUHhieF9TVFhOQWR1aHdieGFJbnluS2dSdXh4ekpJQWgzT2lwelpCZ1duaHhIM0syZ2p6NUFpaFJLT3NRRDhSRw?oc=5",
+     "title": "미 해군 함정 ‘MRO’ 입찰 자격 확보···삼성重, 미 방산 시장 공략"
     }
    ],
    "origin": "rss",
@@ -905,6 +1222,16 @@
      "source": "한겨레",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1BYW5uYmFvbUdRbVd0T0VSTThHeGNPdk1DMzdPVEpxUmZ1cm9TazBGTmsyYnphVXg2eVRYdXNuU3lQTEFGSnN5UEFkYWluaU9XdXFSQkQzTC02N3FCdnZ6QjZvNkl5bF9jenc?oc=5",
      "title": "삼성중공업도 미 해군 함정 정비 자격 확보…조선 3사 MRO 수주전"
+    },
+    {
+     "source": "사이언스모니터",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9DcVU5TkE4OHktMkxXV2N6RW5ROUplSXBLZ0JEOUh1TXNBZ2E2cGdnUEtfLWM4X1FKTnVERWZyMVVIbTJaMDd0bHZNYklOVEdvR2lINEV0TDlBRnJKTzljR0xuamJtS0xUTU8zQW50M21oUGItb1pXV2dR?oc=5",
+     "title": "삼성중공업, 美 해군과 함정 정비 협약(MSRA) 체결…전투함 MRO 입찰 자격"
+    },
+    {
+     "source": "파이낸셜뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTclVueUh3S1ZYOXp0d0lWQ3BuR1FKU01ranpvYXpDSHJzYVRuczItV2ZYNVpsaWRlbkJORDBiNWtNMkQ5aE5idm1uQ1dsMC1Rd280MFFrc2ZTZw?oc=5",
+     "title": "삼성중공업, 美 해군 함정정비협약 체결…전투함 MRO 입찰 자격 확보"
     }
    ],
    "origin": "rss",
