@@ -2,6 +2,168 @@
  "month": "2026-12",
  "articles": [
   {
+   "id": "cae1d641741a",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T04:09",
+   "title": "[조달계획] 주전산기 국방VDI 가상화, 통립통제체계 통합리스",
+   "source": "국방전자조달(D2B) · 국군제1386부대",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 국군제1386부대 · 리스 · 일반경쟁 · 발주예정 2026.12 · 공고중 · 판단번호 56355",
+   "score": 3.5,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "sys",
+    "policy"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "lis"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 6.0,
+    "dh": 1,
+    "rel": 3.5
+   }
+  },
+  {
+   "id": "50fdeecf9147",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T00:31",
+   "title": "Gallatin AI, Shift5, and Chariot Defense Awarded US Army Contract to Advance Predictive Sustainment at the Tactical Edge",
+   "source": "The Manila Times",
+   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPS3RaVjItcFBYX0xNMlI2Rmd5RVN2dXl0UDV0c2xLemI3WDRVVUtCRW1oVHdpNy13M21MVlVoaFY1amR2UWVzNGw3a3RXbk1jYTV0d1VxTVFROF83eXFCeTRENnZnSUo5bW96aDhxWFpKczdIOG9raE5IY3RxS0xMTjg5R1RvNGtBdTlmSW1EcTN2bEtJa0E0N0pYejB4UzZCMXV4c3ZWVVh1Ry1McEJPUUc5NVRxX0hlTFF5eUc3cEUzZkx1X3dSSGQ2Y1Q3ME5rNUVLR0hRVFJGaU1fLXVlSmhMNjZuVUdnQVlNZUNvZE1VclA3YVJWR05lcGo4dTdrWjNtdHFIZ3dicGVtZVRaMXdYXzFDcVV3b1E0MtIBogJBVV95cUxNMGRtT29XaXBmdFJIbUhnNkNmN29QaWZMdUJFT0FIbmlEaFl1dFhsMk05alF6UFA1aXlvMXhoMmpTR08tMjBWSkgyYmx0dlBmYWtoaHNDQVQwT1BDMUtfdmJGM2F2cTZkdnptcnVnaVVYLWY5d3FVQUYwOHMwYUZVdmw0TWw5bXQ0M1hfUm9nYmRoNTNTZXpDQUpTNlRwYlFyRjZmbG53YW9SRC16ZGFfQk0wSmxhenZ0OV9nSlFUZllOdUstbWdnQ0lKbE5FQUlUd0Jrb2IzSzZYN3dBcGV0NDlTZVlhYUdYSHFfcnBQV1NETmRsclpvTnJJY1hYaWR2dU1PVk9WT0NPdzc2UmU3WEhIR2ZCQjluUmJrOGdMYUNpUQ?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 5.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": null,
+   "q": "military logistics AI",
+   "cats": [
+    "ai",
+    "log",
+    "ind"
+   ],
+   "kw": [
+    "AI"
+   ],
+   "ents": [
+    "미 육군",
+    "Gallatin AI"
+   ],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 5,
+    "dh": 1,
+    "rel": 5.0
+   }
+  },
+  {
+   "id": "5e6211c43519",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T22:15",
+   "title": "Weapon System Sustainment: Mission Capable Rates Decreased and Operating and Support Costs Increased for Most Aircraft",
+   "source": "GAO 보고서",
+   "url": "https://www.gao.gov/products/gao-27-109568",
+   "lang": "en",
+   "summary": "What GAO Found GAO found that the average mission capable rate for nearly two-thirds of 53 selected aircraft decreased between fiscal years 2016 and 2025, but trends varied in the military services. The mission capable rate is the percentage of total time the aircraft can fly and perform at least one mission. The average mission capable rate increased for the Navy and Marine Corps aircraft and decreased for the Air Force and Army aircraft. The la",
+   "score": 4.5,
+   "also": [],
+   "origin": "rss",
+   "src": "gao",
+   "hint": "us",
+   "q": "",
+   "cats": [
+    "log",
+    "policy"
+   ],
+   "kw": [],
+   "ents": [
+    "미 해병대"
+   ],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [
+    "air"
+   ],
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 9.5,
+    "dh": 3,
+    "rel": 4.5
+   }
+  },
+  {
+   "id": "48101071497e",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T20:35",
+   "title": "Pentagon Weighs $50 Billion AI Computing Budget Boost as Cloud Giants' Defense Orders Set to Follow",
+   "source": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yQUVUSFB0a1FuXzNNSy1Dc3BFQmlEbGhvRFRZSlBCRk4yakdVQnhSVGViMklfRHFYTnVmZzh0LUx3WjhuT2ktY2pQZmFQOGpPQnVwWk9FRkkwallwWVpCbVBrRWQ5em8ySEMzeUNCdFRyU0toVUE?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 4.5,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": null,
+   "q": "military supply chain artificial intelligence",
+   "cats": [
+    "sys",
+    "ai",
+    "policy"
+   ],
+   "kw": [
+    "AI",
+    "클라우드"
+   ],
+   "ents": [
+    "미 국방부"
+   ],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "lis"
+   ],
+   "kind": "policy",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 2,
+    "dh": 1,
+    "rel": 4.5
+   }
+  },
+  {
    "id": "d638afb5b922",
    "date": "2026-12-16",
    "ts": "2026-12-16T18:38",
@@ -469,6 +631,263 @@
     "r": 5.5,
     "dh": 0,
     "rel": 5.5
+   }
+  },
+  {
+   "id": "679290dc7fb0",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T09:00",
+   "title": "Sustaining Pnt & Integrating With Development To Enhance Readiness (Spider)",
+   "source": "SAM.gov · Dept Of The Air Force",
+   "url": "https://sam.gov/workspace/contract/opp/f59d1b48b96e4eb190ee8ec255a1de9d/view",
+   "lang": "en",
+   "summary": "Sources Sought · FA8823A071993 · DEPT OF THE AIR FORCE > SPACE SYSTEMS COMMAND · 마감 2027-01-04",
+   "score": 4.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 5,
+    "dh": 1,
+    "rel": 4.0
+   }
+  },
+  {
+   "id": "04eb487c9f76",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T09:00",
+   "title": "Sprra227Rsp07 Patriot System Integration And Checkout (Sico) Spares For Ground Support Equipment (Gse) - Sole Source To Raytheon Company",
+   "source": "SAM.gov · Defense Logistics Agency",
+   "url": "https://sam.gov/workspace/contract/opp/cd049cfc396540d7873e2d22501efc57/view",
+   "lang": "en",
+   "summary": "Solicitation · SPRRA227RSP07 · DEFENSE LOGISTICS AGENCY > DLA AVIATION · 마감 2027-03-06",
+   "score": 3.5,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "log"
+   ],
+   "kw": [],
+   "ents": [
+    "DLA"
+   ],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "fcst"
+   ],
+   "kind": "contract",
+   "plat": [
+    "missile"
+   ],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 8.5,
+    "dh": 1,
+    "rel": 3.5
+   }
+  },
+  {
+   "id": "f5bd504946a4",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T09:00",
+   "title": "Mk 110 Mod 0 Gun Mount (Gm) - Fy27 Spares",
+   "source": "SAM.gov · Dept Of The Navy",
+   "url": "https://sam.gov/workspace/contract/opp/c2d4b40f5b6247d0a1d4597b7c7c2830/view",
+   "lang": "en",
+   "summary": "Presolicitation · N0001927F1203 · DEPT OF THE NAVY > NAVAIR · 마감 2027-01-04",
+   "score": 1.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [],
+   "kw": [],
+   "ents": [
+    "영국 국방부"
+   ],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "fcst"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 1,
+    "rel": 1.0
+   }
+  },
+  {
+   "id": "53d1b8f2ec72",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T09:00",
+   "title": "Mk 110 57Mm Gm Fy26 Spares",
+   "source": "SAM.gov · Dept Of The Navy",
+   "url": "https://sam.gov/workspace/contract/opp/b39a1f7467244802a16083ee9189bda6/view",
+   "lang": "en",
+   "summary": "Award Notice · N00019-27-F-1170 · DEPT OF THE NAVY > NAVAIR",
+   "score": 1.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "fcst"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5.5,
+    "dh": 1,
+    "rel": 1.0
+   }
+  },
+  {
+   "id": "043e4178e2f9",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T09:00",
+   "title": "Amended Final Rfp - Landing Gear Collaborative Supply Chain Integration Ii",
+   "source": "SAM.gov · Defense Logistics Agency",
+   "url": "https://sam.gov/workspace/contract/opp/8e4230c198f641c99232e1815ac93b75/view",
+   "lang": "en",
+   "summary": "Solicitation · SPRHA1-26-R-1003 · DEFENSE LOGISTICS AGENCY > DLA AVIATION · 마감 2027-03-01",
+   "score": 4.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "log"
+   ],
+   "kw": [
+    "공급망"
+   ],
+   "ents": [
+    "DLA"
+   ],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "lis"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 6.5,
+    "dh": 1,
+    "rel": 4.0
+   }
+  },
+  {
+   "id": "5bb057c20fa9",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T09:00",
+   "title": "Efo Redacted- Daas Soma. Lmars, Dmars, Ddata Sustainment Support",
+   "source": "SAM.gov · Defense Logistics Agency",
+   "url": "https://sam.gov/workspace/contract/opp/623af567bac34dc6bd4f79540959e217/view",
+   "lang": "en",
+   "summary": "Justification · SP470924F0031 · DEFENSE LOGISTICS AGENCY > DCSO",
+   "score": 3.5,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "log"
+   ],
+   "kw": [],
+   "ents": [
+    "DLA"
+   ],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 1,
+    "rel": 3.5
+   }
+  },
+  {
+   "id": "be01c3820730",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T09:00",
+   "title": "Gibbs Cam Programming Maintenance Services",
+   "source": "SAM.gov · Dept Of The Navy",
+   "url": "https://sam.gov/workspace/contract/opp/14008007fda943d9b907587fdc28fdf6/view",
+   "lang": "en",
+   "summary": "Award Notice · N4215827PS014 · DEPT OF THE NAVY > NAVSEA",
+   "score": 2.5,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "mro"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 1,
+    "rel": 2.5
    }
   },
   {
@@ -1232,6 +1651,16 @@
      "source": "파이낸셜뉴스",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTclVueUh3S1ZYOXp0d0lWQ3BuR1FKU01ranpvYXpDSHJzYVRuczItV2ZYNVpsaWRlbkJORDBiNWtNMkQ5aE5idm1uQ1dsMC1Rd280MFFrc2ZTZw?oc=5",
      "title": "삼성중공업, 美 해군 함정정비협약 체결…전투함 MRO 입찰 자격 확보"
+    },
+    {
+     "source": "GIB 거제인터넷방송",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yeXBPY0N4SUJWczZ5MFlzempVb3NWVlNNV0RHNXBsWUxNZy1nc0dkeE9CZ191eGwxMHN0TG4tWmV3bmFSRGtUSDFYY2tOQ1BxQWJOM3JfNGFQV2VHX0tnYnNKV2hmYzA?oc=5",
+     "title": "삼성중공업, 미 해군 함정정비협약 체결…전투함 MRO 진출 길 열어"
+    },
+    {
+     "source": "마일드경제",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA1T1pmZ0toTWZpbWNnaFh4Q2MtSnVFcE42enVaZnRnMzJMTVhrNS1pcWEzMXRBcDN2VTJhOWhkblROdkp2LW9acG5ZdWtibnpPQ0tUX2NuelcxQW9FRV9fdEx2Zm1GUW41RGFz?oc=5",
+     "title": "삼성重, 美 해군과 함정정비협약 체결 \"MRO 사업 입찰 자격 확대\""
     }
    ],
    "origin": "rss",
@@ -1753,6 +2182,46 @@
     "r": 2.5,
     "dh": 1,
     "rel": 3.0
+   }
+  },
+  {
+   "id": "f5205071ce62",
+   "date": "2026-12-14",
+   "ts": "2026-12-14T23:40",
+   "title": "Are We There Yet? US Military Readiness and Crisis Rapid Reinforcement",
+   "source": "Texas National Security Review",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUUlrSW90MnJ0d3dyeE8xaXFNQWdqTFM2eUVmLVM0dDNqc0g3V18yN05zbTFqOEV0TmFtcDJ2WEhFVmhqLTVid2E4bmdsSG1ISmZSWmo1R25SNTI2WGVaMGYteU42aURCSDFwWjlWTHdQRnk1aDZOQ3B3MHRZTGszQ1daQWF5a29jaWxaWmkyclFKRVcxaklUVnZCTQ?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 4.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": null,
+   "q": "aircraft readiness maintenance data military",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "etc",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "낮음",
+    "r": 0,
+    "dh": 1,
+    "rel": 4.0
    }
   },
   {
