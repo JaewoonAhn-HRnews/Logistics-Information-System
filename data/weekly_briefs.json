@@ -2715,16 +2715,16 @@
      "d": 8
     },
     {
-     "k": "lis",
-     "now": 12,
-     "prev": 8,
-     "d": 4
-    },
-    {
      "k": "fcst",
      "now": 12,
      "prev": 15,
      "d": -3
+    },
+    {
+     "k": "lis",
+     "now": 12,
+     "prev": 8,
+     "d": 4
     }
    ],
    "kinds": [
@@ -8756,131 +8756,29 @@
   }
  },
  "2026-W51": {
-  "core": "함정 MRO 경쟁 본격화, 항공 가용률은 하락",
+  "core": "항공기 가용률 하락 속 예측정비·MRO 협력 확산",
   "themes": [
    {
     "no": 1,
-    "cat": "산업·시장",
-    "head": "미 해군 함정 MRO 경쟁",
+    "cat": "가용률·성과",
+    "head": "미 항공기 가용률 10년 하락",
     "points": [
-     "삼성重 미 해군 MSRA 체결",
-     "HD현대·한화와 3파전 구도",
-     "협력 MOU·고속정 수주 잇따름"
-    ],
-    "icon": "ship",
-    "refs": [
-     1,
-     2,
-     5,
-     8,
-     11,
-     12,
-     18,
-     23,
-     24
-    ],
-    "ids": [
-     "1810df8ccc23",
-     "469e47e54084",
-     "9668b2dd94fe",
-     "a5ab2d3be66a",
-     "6e96e9a6ec19",
-     "e92240fffc17",
-     "0df94bda7d4b",
-     "8255d76fe478",
-     "eddf59a82505"
-    ],
-    "arch": {
-     "l": [
-      {
-       "d": "2026-03-18",
-       "t": "미 해군, 로봇·AI로 함정 정비 혁신 추진 — Gecko Robotics 7,100만 달러 계약",
-       "s": "Defense One",
-       "u": "https://www.defenseone.com/defense-systems/2026/03/us-navy-aims-use-robots-ai-reduce-ship-maintenance/412159/",
-       "nl": 45,
-       "id": null,
-       "k": [
-        "MRO 수출",
-        "미 해군"
-       ]
-      },
-      {
-       "d": "2026-11-21",
-       "t": "미 해군 함정 MRO 4번째 수주",
-       "s": "국민뉴스",
-       "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fdi1EQWxvUEVBMVpjN2NLZ2N6WW13S0dfdTE4MFM3UzlrOElzanVrOTBTVGhhdEJQNHBvenF1LWxlandaVHdZM01VY2FWdFR3TEtwRjBoS1FJbmtFeU5sVlpOWVE4Zw?oc=5",
-       "nl": null,
-       "id": "d92975980649",
-       "k": [
-        "MRO 수출",
-        "미 해군"
-       ]
-      },
-      {
-       "d": "2026-11-21",
-       "t": "HJ중공업 미 해군 첫 MRO 완주",
-       "s": "쿠키뉴스",
-       "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5CMWVXNFBpaHBXSUx0NjJMWm9IVVhzaDRraDI1clRhRTJ2Q1hhT0NrdWh2dlVnUGNzcUsxakhWX0tUY0g2ZGdhUEhQRnZINWVrb0J0dTJrSnVLM0pqcjNHQU9oSQ?oc=5",
-       "nl": null,
-       "id": "b9776ac3186c",
-       "k": [
-        "HJ중공업"
-       ]
-      },
-      {
-       "d": "2026-11-27",
-       "t": "HJ중공업 미 해군 함정 MRO 수행",
-       "s": "거제인터넷신문",
-       "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5CbWdyT2ZhRkppSi1wbkdlY2FCa1F5WDlMTDhyam11cXZHYXNnb1U5dUUzeUtJV2REWlVJMmF2TUtyTTB3ejlZcFNKM3p6ak1DMDRIMVctOEcyOTBnTG1MdDlB0gFmQVVfeXFMTUp6cjE0RkoycUY5bWw3UlZieG5OZlRqODhLU3ZqYkdUVDVycWJBaEtzVVZCMUE5cG1SeGtybUt1cm1wMkx0ck01MWR2eXlYZzhMN2hYMG1VNGdoUGN3ZGNVaHllZDln?oc=5",
-       "nl": null,
-       "id": "c6cac6b94344",
-       "k": [
-        "MRO 수출",
-        "미 해군"
-       ]
-      },
-      {
-       "d": "2026-11-28",
-       "t": "한화오션, 말레이시아 MRO 모색",
-       "s": "해사신문",
-       "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96eHByUnNTRVNpRGR6YllhWG9Nd19xWVphZjB1Sk9kLVo4cmQ2c2dUanFGX1lCSXh4cTFvcWhhSlNVRkpVa0xVb0oybVFnMUZhY3JGYlFRV0Vyam14ZzNpdUF4dmJ1Z3c0NDhJ?oc=5",
-       "nl": null,
-       "id": "903d14d1d4c3",
-       "k": [
-        "한화오션",
-        "MRO 수출"
-       ]
-      }
-     ],
-     "n": 24,
-     "since": "2026-03-18",
-     "terms": [
-      "MRO 수출",
-      "미 해군",
-      "HJ중공업"
-     ]
-    },
-    "tr": "개별 MRO 수주·수행에서 3사 경쟁 구도로 확대",
-    "im": "해외 MRO 수행 경험을 정비 이력·부품 소요 데이터와 연계할 필요",
-    "ah": "e08aa4ed52"
-   },
-   {
-    "no": 2,
-    "cat": "준비태세",
-    "head": "항공기 가용률 10년 하락",
-    "points": [
-     "GAO: 53종 중 약 2/3 임무가능률 하락",
-     "공군·육군 하락, 해군·해병대 상승",
-     "운영·지원 비용 대부분 증가"
+     "53종 중 약 2/3 임무가능률 하락",
+     "공군·육군 하락, 해군·해병 상승",
+     "수리부속 지연·비용 증가 동반"
     ],
     "icon": "chart",
     "refs": [
      4,
-     9,
-     15
+     6,
+     11,
+     12,
+     18
     ],
     "ids": [
      "58a9abd37ea4",
+     "5108286e9792",
+     "7aa8414116b4",
      "fb37c911f32a",
      "5e6211c43519"
     ],
@@ -8945,30 +8843,143 @@
      "n": 35,
      "since": "2022-12-08",
      "terms": [
-      "GAO"
+      "GAO",
+      "수리부속"
      ]
     },
-    "tr": "GAO 감시가 IT·AI에서 획득·가용률 실태로 확장",
-    "im": "종별 가용률 추세를 군수통합정보체계에서 상시 산출·원인 분석 필요",
-    "ah": "85145e774c"
+    "tr": "GAO의 획득개혁 지연 경고에서 가용률 하락 확인으로",
+    "im": "가용률·수리부속 지연 지표를 군수통합정보체계로 상시 추적해야 함",
+    "ah": "09540c5128"
+   },
+   {
+    "no": 2,
+    "cat": "산업·시장",
+    "head": "K조선 美 함정 MRO 경쟁",
+    "points": [
+     "삼성重 미 해군 MSRA 체결",
+     "HD현대·한화와 3파전 구도",
+     "HD현대중공업 CMMC 레벨2 획득"
+    ],
+    "icon": "ship",
+    "refs": [
+     1,
+     2,
+     5,
+     10,
+     14,
+     15,
+     20,
+     21,
+     27,
+     28
+    ],
+    "ids": [
+     "1810df8ccc23",
+     "469e47e54084",
+     "9668b2dd94fe",
+     "a5ab2d3be66a",
+     "6e96e9a6ec19",
+     "e92240fffc17",
+     "569f969e3370",
+     "0df94bda7d4b",
+     "8255d76fe478",
+     "eddf59a82505"
+    ],
+    "arch": {
+     "l": [
+      {
+       "d": "2025-08-04",
+       "t": "CMMC, 10월 1일부터 국방부 계약에 적용 시작 가능",
+       "s": "MeriTalk",
+       "u": "https://www.meritalk.com/articles/cmmc-could-begin-showing-up-in-dod-contracts-oct-1/",
+       "nl": 13,
+       "id": null,
+       "k": [
+        "사이버보안 인증",
+        "CMMC"
+       ]
+      },
+      {
+       "d": "2026-11-21",
+       "t": "미 해군 함정 MRO 4번째 수주",
+       "s": "국민뉴스",
+       "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fdi1EQWxvUEVBMVpjN2NLZ2N6WW13S0dfdTE4MFM3UzlrOElzanVrOTBTVGhhdEJQNHBvenF1LWxlandaVHdZM01VY2FWdFR3TEtwRjBoS1FJbmtFeU5sVlpOWVE4Zw?oc=5",
+       "nl": null,
+       "id": "d92975980649",
+       "k": [
+        "MRO 수출",
+        "미 해군"
+       ]
+      },
+      {
+       "d": "2026-11-21",
+       "t": "HJ중공업 미 해군 첫 MRO 완주",
+       "s": "쿠키뉴스",
+       "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5CMWVXNFBpaHBXSUx0NjJMWm9IVVhzaDRraDI1clRhRTJ2Q1hhT0NrdWh2dlVnUGNzcUsxakhWX0tUY0g2ZGdhUEhQRnZINWVrb0J0dTJrSnVLM0pqcjNHQU9oSQ?oc=5",
+       "nl": null,
+       "id": "b9776ac3186c",
+       "k": [
+        "HJ중공업"
+       ]
+      },
+      {
+       "d": "2026-11-27",
+       "t": "HJ중공업 미 해군 함정 MRO 수행",
+       "s": "거제인터넷신문",
+       "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5CbWdyT2ZhRkppSi1wbkdlY2FCa1F5WDlMTDhyam11cXZHYXNnb1U5dUUzeUtJV2REWlVJMmF2TUtyTTB3ejlZcFNKM3p6ak1DMDRIMVctOEcyOTBnTG1MdDlB0gFmQVVfeXFMTUp6cjE0RkoycUY5bWw3UlZieG5OZlRqODhLU3ZqYkdUVDVycWJBaEtzVVZCMUE5cG1SeGtybUt1cm1wMkx0ck01MWR2eXlYZzhMN2hYMG1VNGdoUGN3ZGNVaHllZDln?oc=5",
+       "nl": null,
+       "id": "c6cac6b94344",
+       "k": [
+        "MRO 수출",
+        "미 해군"
+       ]
+      },
+      {
+       "d": "2026-11-28",
+       "t": "한화오션, 말레이시아 MRO 모색",
+       "s": "해사신문",
+       "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96eHByUnNTRVNpRGR6YllhWG9Nd19xWVphZjB1Sk9kLVo4cmQ2c2dUanFGX1lCSXh4cTFvcWhhSlNVRkpVa0xVb0oybVFnMUZhY3JGYlFRV0Vyam14ZzNpdUF4dmJ1Z3c0NDhJ?oc=5",
+       "nl": null,
+       "id": "903d14d1d4c3",
+       "k": [
+        "한화오션",
+        "MRO 수출"
+       ]
+      }
+     ],
+     "n": 24,
+     "since": "2025-07-23",
+     "terms": [
+      "MRO 수출",
+      "미 해군",
+      "HJ중공업"
+     ]
+    },
+    "tr": "개별 MRO 수주에서 MSRA·CMMC 갖춘 3파전으로",
+    "im": "함정 MRO 정비인력·수리부속 수요를 인증 요건과 함께 예측해야 함",
+    "ah": "629b629b29"
    },
    {
     "no": 3,
-    "cat": "정비기술",
+    "cat": "정비·예측",
     "head": "예측정비 실증·계약 확대",
     "points": [
      "해병대 CBM+ 지상장비 성과 확인",
      "육군 전술 엣지 예측정비 계약",
-     "Gallatin AI 등 3개사 수주"
+     "Tobyhanna 현대화·혁신 성과"
     ],
     "icon": "gear",
     "refs": [
-     6,
-     10
+     3,
+     7,
+     13,
+     35
     ],
     "ids": [
+     "930cc72e0869",
      "c6d44991770a",
-     "50fdeecf9147"
+     "50fdeecf9147",
+     "703db8595c41"
     ],
     "arch": {
      "l": [
@@ -9002,195 +9013,28 @@
       "Gallatin AI"
      ]
     },
-    "tr": "스타트업 투자·초기 과제에서 군 계약 확대로 진전",
-    "im": "CBM+ 시범 데이터를 수리부속·정비인력 예측에 연계해 검증 필요",
+    "tr": "스타트업 투자·초기 과제에서 군 실증·계약 확대로",
+    "im": "무기체계 신뢰도 데이터를 수리부속·정비인력 수요 예측에 연계해야 함",
     "ah": "eb52d74f2e"
    },
    {
     "no": 4,
-    "cat": "정보보안",
-    "head": "군수 IT·사이버 보안 강화",
+    "cat": "정보체계·보안",
+    "head": "군수 IT 보안·재고 관리",
     "points": [
-     "공군 클라우드 침해 후 점검 강화",
-     "도상훈련 수준 넘는 점검 필요",
-     "HD현대중공업 CMMC 레벨2 획득"
+     "클라우드 침해 후 군수IT 점검 강화",
+     "DLA 공급업체 관리재고(VMI) 소개",
+     "계약업체 관리 기반시설 대비태세"
     ],
     "icon": "shield",
     "refs": [
-     14,
-     17
+     17,
+     25,
+     37
     ],
     "ids": [
      "e14f77670042",
-     "569f969e3370"
-    ],
-    "arch": {
-     "l": [
-      {
-       "d": "2025-08-04",
-       "t": "CMMC, 10월 1일부터 국방부 계약에 적용 시작 가능",
-       "s": "MeriTalk",
-       "u": "https://www.meritalk.com/articles/cmmc-could-begin-showing-up-in-dod-contracts-oct-1/",
-       "nl": 13,
-       "id": null,
-       "k": [
-        "사이버보안 인증",
-        "CMMC"
-       ]
-      },
-      {
-       "d": "2025-09-11",
-       "t": "펜타곤, 사이버보안 성숙도 모델 인증(CMMC) 최종 규칙 확정",
-       "s": "MeriTalk",
-       "u": "https://www.meritalk.com/articles/pentagon-announces-final-rule-on-cmmc/",
-       "nl": 18,
-       "id": null,
-       "k": [
-        "사이버보안 인증",
-        "CMMC"
-       ]
-      },
-      {
-       "d": "2025-11-05",
-       "t": "미 국방부, 11월 10일부터 CMMC 2.0 공식 시행 - 핵심 사항 정리",
-       "s": "MeriTalk",
-       "u": "https://www.meritalk.com/articles/dod-begins-rollout-of-cmmc-on-nov-10-heres-what-you-need-to-know/",
-       "nl": 26,
-       "id": null,
-       "k": [
-        "사이버보안 인증",
-        "CMMC"
-       ]
-      },
-      {
-       "d": "2025-11-10",
-       "t": "8년간의 경고 끝에 CMMC 집행 시작",
-       "s": "Washington Technology",
-       "u": "https://www.washingtontechnology.com/contracts/2025/11/cmmc-enforcement-begins-after-eight-years-warnings/409415/",
-       "nl": 27,
-       "id": null,
-       "k": [
-        "사이버보안 인증",
-        "CMMC"
-       ]
-      },
-      {
-       "d": "2026-07-18",
-       "t": "CMMC Phase 2 잠정 중단 — 감사체계 복원은 시간문제",
-       "s": "Breaking Defense",
-       "u": "https://breakingdefense.com/2026/07/cmmc-may-be-paused-but-cybersecurity-audits-likely-to-return-industry-experts/",
-       "nl": 62,
-       "id": null,
-       "k": [
-        "사이버보안 인증",
-        "CMMC"
-       ]
-      }
-     ],
-     "n": 21,
-     "since": "2025-07-23",
-     "terms": [
-      "CMMC",
-      "HD현대중공업",
-      "사이버보안 인증"
-     ]
-    },
-    "tr": "CMMC 시행·유예에서 침해 후 실효성 점검으로 이동",
-    "im": "군수정보체계와 협력업체의 접근권한·침해 대응을 실점검할 필요",
-    "ah": "d845492fac"
-   },
-   {
-    "no": 5,
-    "cat": "AI·투자",
-    "head": "국방 AI·컴퓨팅 투자",
-    "points": [
-     "미 국방부 AI 컴퓨팅 500억 달러 증액 검토",
-     "클라우드 대기업 국방 수주 전망",
-     "펀진 지휘결심~군수지원 AI 공개"
-    ],
-    "icon": "robot",
-    "refs": [
-     16,
-     27,
-     28
-    ],
-    "ids": [
-     "48101071497e",
-     "67441dc39390",
-     "20b05522f130"
-    ],
-    "arch": {
-     "l": [
-      {
-       "d": "2026-11-03",
-       "t": "카카오모빌리티·육군 AI 협력",
-       "s": "공감신문",
-       "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fNC1kWUU4M2FaSlFRRFU4ZENXRGQxaU0tck1hWmtPYXB4a0FaNUpjZU1HSTZZNDZFOVpNNHhTdTNnanhmT3FhaS1sZWx6VHBjUFBDcFhCTjlGNEZOOVQyRXZQN00yT1hq?oc=5",
-       "nl": null,
-       "id": "1237cf4f5239",
-       "k": [
-        "국방 AI",
-        "AI 플랫폼"
-       ]
-      },
-      {
-       "d": "2026-11-08",
-       "t": "KT 국방 AI 플랫폼 구축",
-       "s": "전자신문",
-       "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4taHU2SkhFQUdvS3c2TTNKYkhHZGg1SmM1OGduY2p0Z2tRLXNWVHNmVWE2SlJjQ29SZEtJamNEa1JUcjQwY3BrRUpONTc1UQ?oc=5",
-       "nl": null,
-       "id": "7f8161057105",
-       "k": [
-        "국방 AI",
-        "AI 플랫폼"
-       ]
-      },
-      {
-       "d": "2026-11-16",
-       "t": "유럽 각국, 미국 의존 줄이려 팔란티어 대체 국방 AI 모색",
-       "s": "Defense News",
-       "u": "https://www.defensenews.com/news/2026/11/16/europe-hunts-for-palantir-alternatives-as-militaries-seek-to-limit-us-dependence/",
-       "nl": 81,
-       "id": null,
-       "k": [
-        "국방 AI",
-        "AI 플랫폼"
-       ]
-      }
-     ],
-     "n": 3,
-     "since": "2026-11-03",
-     "terms": [
-      "국방 AI",
-      "AI 플랫폼"
-     ]
-    },
-    "tr": "국내 협력·플랫폼 구축에서 대규모 컴퓨팅 투자로 확대",
-    "im": "군수 데이터 AI 활용 시 컴퓨팅·클라우드 종속 여부도 함께 점검",
-    "ah": "672762e2ce"
-   },
-   {
-    "no": 6,
-    "cat": "군수지원",
-    "head": "창정비·보급 지원 혁신",
-    "points": [
-     "Tobyhanna·TACOM 현대화 성과",
-     "DLA 공급업체 관리 재고(VMI)",
-     "록히드 F-35·이지스 39.6억 달러"
-    ],
-    "icon": "truck",
-    "refs": [
-     3,
-     21,
-     22,
-     31,
-     33
-    ],
-    "ids": [
-     "930cc72e0869",
-     "f9e38446a82e",
-     "8cf399d58a63",
-     "703db8595c41",
+     "db981fd6d651",
      "24f619f1393b"
     ],
     "arch": {
@@ -9204,6 +9048,220 @@
        "id": null,
        "k": [
         "DLA"
+       ]
+      },
+      {
+       "d": "2026-09-14",
+       "t": "미 국방병참지원국(DLA), 'AI 디지털 직원' 185~190개 봇 운영 — 우크라이나·이란전 교훈 반영",
+       "s": "Government Executive",
+       "u": "https://www.govexec.com/technology/2026/09/digital-employees-are-coming-defense-logistics-agency/415963/",
+       "nl": 71,
+       "id": null,
+       "k": [
+        "DLA"
+       ]
+      },
+      {
+       "d": "2026-10-21",
+       "t": "미 국방부, AI 기반 군수망 혁신을 위한 전군 데이터 통합 추진",
+       "s": "MeriTalk",
+       "u": "https://www.meritalk.com/articles/dod-officials-detail-push-to-make-data-ready-for-mission-ai/",
+       "nl": 76,
+       "id": null,
+       "k": [
+        "DLA"
+       ]
+      },
+      {
+       "d": "2026-12-09",
+       "t": "GenAI.mil에 Gemini 도입 1년 — 활성 사용자 170만 명, 누적 질의 3억 건",
+       "s": "Google Cloud Blog",
+       "u": "https://cloud.google.com/blog/topics/public-sector/one-year-of-gemini-on-genaimil",
+       "nl": 83,
+       "id": null,
+       "k": [
+        "DLA"
+       ]
+      },
+      {
+       "d": "2026-12-09",
+       "t": "Agile Phoenix·DLA 전투준비태세 개선",
+       "s": "Defense Logistics Agency (DLA) (.mil)",
+       "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcHRXeFZiVHVrZkZTRXdzOGNJcjFwX0VrX3ZGNllYTVZidUdiUC1BX3ptRFF6UHdxekMxQThXVEttX3RfR2pJUXRlNC1NSXM5ZGpDakxoSnNUMHhmWmZndDNhVjhDSFBXV3h4Q3lEQVU0Q2lYT1QwMG5WajFGd2FWOENKU0RSZDVtck5abFVabWZUREFHcTJlMnVaaERSRWM1QWR1TWlXMkgwazVPX2FkQVBYTjY3aF8tdTdfeHVR?oc=5",
+       "nl": null,
+       "id": "889691c733d1",
+       "k": [
+        "DLA"
+       ]
+      }
+     ],
+     "n": 43,
+     "since": "2026-04-14",
+     "terms": [
+      "DLA"
+     ]
+    },
+    "tr": "AI 도입 확대에서 군수IT 보안·재고 점검으로 이동",
+    "im": "군수정보체계 보안점검과 재고관리를 연계해 수리부속 가시성을 확보해야 함",
+    "ah": "a80270c9a2"
+   },
+   {
+    "no": 5,
+    "cat": "AI·투자",
+    "head": "국방 AI 인프라·예산 확대",
+    "points": [
+     "AI 컴퓨팅 예산 500억달러 증액 검토",
+     "네이버클라우드 육해공 AI 인프라 제시",
+     "펀진 지휘결심~군수지원 AI 플랫폼"
+    ],
+    "icon": "data",
+    "refs": [
+     8,
+     19,
+     31,
+     32,
+     33
+    ],
+    "ids": [
+     "3ab73a4154d9",
+     "48101071497e",
+     "67441dc39390",
+     "20b05522f130",
+     "e1a8cd37fd9c"
+    ],
+    "arch": {
+     "l": [
+      {
+       "d": "2026-10-27",
+       "t": "AI 신뢰도 분석 기술협력",
+       "s": "세계비즈",
+       "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1BZlBGSUdleFhYc0QtVW9uaFhqVENtTU5QRURvSGRGUWVoaWR4V3A0emRZRFRYaElGUloyUi1COHR3emdPZld2ZTBJdTllU0ZmdmwwUVk2elEzOGlQ?oc=5",
+       "nl": null,
+       "id": "0e27f0375f3b",
+       "k": [
+        "AI 신뢰",
+        "RAM-C"
+       ]
+      },
+      {
+       "d": "2026-12-09",
+       "t": "네이버클라우드 군 AI 시장 정조준",
+       "s": "파이낸셜뉴스",
+       "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1IcEwwQ3QwVTZRb3NYTjVwOGV4Znc5LWI1TFFkN0hRTnV1dDhYVTJwTnI0VTkxcm9ITjZLZFluMldiNDNmcjlfWFEwYWtJUTRWd1d2UU40SFpOdw?oc=5",
+       "nl": null,
+       "id": "10c925011227",
+       "k": [
+        "네이버클라우드",
+        "국방 AI"
+       ]
+      },
+      {
+       "d": "2026-12-09",
+       "t": "국방 AI 인프라 투자 확대",
+       "s": "전자신문",
+       "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9PdzN2TXJ1dzF5aVZnT1FNWWU1T3REWEtVRlNKMkNqR3J4SWtUWEVzWTNyY0QyakM0cWtGd2hfRlRjd1FXVHgyN3VBZURPUQ?oc=5",
+       "nl": null,
+       "id": "9e659ad7771d",
+       "k": [
+        "네이버클라우드",
+        "국방 AI"
+       ]
+      },
+      {
+       "d": "2026-12-10",
+       "t": "네이버클라우드 국방 AI 가속",
+       "s": "시큐리티팩트",
+       "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE55N2tDYjdhYVBkbDR4RU5fZDBtN1NWeng2ZE02VEQxU085U1o0dGNOUEhZUVdZQU43djNvOUdtS0xWaHBZMHJHcDRoRGNOQVVRZDJVNi15d1hheGVsS0c3Ng?oc=5",
+       "nl": null,
+       "id": "2679cc0d5068",
+       "k": [
+        "네이버클라우드",
+        "국방 AI"
+       ]
+      },
+      {
+       "d": "2026-12-11",
+       "t": "네이버클라우드 방산 진출 본격화",
+       "s": "뉴스투데이",
+       "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1GLWF3TzFGUDg4TmRQT2R6V2FFRXJIRWszc3VhM256bk1QRGZXU1JWR3pDMmIwbk9pOXBVOVAwaENoWjhWWGJiMlQzSE80Z0Vqb0dVTHRENlQ3NE9FTHc?oc=5",
+       "nl": null,
+       "id": "984bd650cbe7",
+       "k": [
+        "네이버클라우드",
+        "국방 AI"
+       ]
+      }
+     ],
+     "n": 24,
+     "since": "2026-09-21",
+     "terms": [
+      "국방 AI",
+      "네이버클라우드",
+      "AI 플랫폼"
+     ]
+    },
+    "tr": "시장 진출 선언에서 인프라 예산·구체 플랫폼 제시로",
+    "im": "AI 예측모델 신뢰도를 검증한 뒤 군수통합정보체계에 단계적으로 적용해야 함",
+    "ah": "221aa2fb91"
+   },
+   {
+    "no": 6,
+    "cat": "전력·방산",
+    "head": "신무기·지속지원 계약",
+    "points": [
+     "F-35·이지스 지속지원 39.6억달러",
+     "고에너지 레이저 드론 시험, 4개사 계약",
+     "영국 드론엔진 연 10만 대 공장"
+    ],
+    "icon": "target",
+    "refs": [
+     9,
+     16,
+     23,
+     24
+    ],
+    "ids": [
+     "b392e3e5d8b0",
+     "baa3498caa52",
+     "0dbbb1359e37",
+     "f9e38446a82e"
+    ],
+    "arch": {
+     "l": [
+      {
+       "d": "2026-10-22",
+       "t": "F-35 10년 프레임워크 합의",
+       "s": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/10/pentagon-lockheed-agree-to-decade-long-f-35-framework-deal-for-hundreds-of-jets/",
+       "nl": null,
+       "id": "5cd0e58459c7",
+       "k": [
+        "Lockheed Martin",
+        "F-35"
+       ]
+      },
+      {
+       "d": "2026-10-22",
+       "t": "F-35 10년 생산계획 합의",
+       "s": "Pluang",
+       "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRnJfNEZyRFZPbGNBSmdUcVo3b3dXcGlYd21nbU9sdXhVZE0yZGoxejBfcGt6aDRJQV9meENkdmg3cE9YbzM5bHdfZ3dUV2ZKdUJoRFFYNW1xUHVRc0diU3Q0U3hkWjFmQ3VZT05wUkVlekpxZDFPOUZjQ00zMHNBSFVaQTBRb3Q0YjNiR0lVdDQwVk9XTTZYVA?oc=5",
+       "nl": null,
+       "id": "5f69f0f7e325",
+       "k": [
+        "Lockheed Martin",
+        "F-35"
+       ]
+      },
+      {
+       "d": "2026-10-22",
+       "t": "F-35 850대 10년 프레임워크",
+       "s": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/lockheed-martin-says-10-year-framework-covers-850-u-s-f-35-fighters-upgrades-and-sustainment/",
+       "nl": null,
+       "id": "5c76afc2b0c1",
+       "k": [
+        "Lockheed Martin",
+        "F-35"
        ]
       },
       {
@@ -9231,275 +9289,295 @@
         "F-35",
         "미 해군"
        ]
-      },
-      {
-       "d": "2026-12-09",
-       "t": "GenAI.mil에 Gemini 도입 1년 — 활성 사용자 170만 명, 누적 질의 3억 건",
-       "s": "Google Cloud Blog",
-       "u": "https://cloud.google.com/blog/topics/public-sector/one-year-of-gemini-on-genaimil",
-       "nl": 83,
-       "id": null,
-       "k": [
-        "DLA"
-       ]
-      },
-      {
-       "d": "2026-12-09",
-       "t": "Agile Phoenix·DLA 전투준비태세 개선",
-       "s": "Defense Logistics Agency (DLA) (.mil)",
-       "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcHRXeFZiVHVrZkZTRXdzOGNJcjFwX0VrX3ZGNllYTVZidUdiUC1BX3ptRFF6UHdxekMxQThXVEttX3RfR2pJUXRlNC1NSXM5ZGpDakxoSnNUMHhmWmZndDNhVjhDSFBXV3h4Q3lEQVU0Q2lYT1QwMG5WajFGd2FWOENKU0RSZDVtck5abFVabWZUREFHcTJlMnVaaERSRWM1QWR1TWlXMkgwazVPX2FkQVBYTjY3aF8tdTdfeHVR?oc=5",
-       "nl": null,
-       "id": "889691c733d1",
-       "k": [
-        "DLA"
-       ]
       }
      ],
      "n": 56,
      "since": "2020-09-02",
      "terms": [
-      "F-35",
-      "Lockheed Martin",
-      "미 해군"
+      "고에너지 레이저",
+      "Department of War",
+      "F-35"
      ]
     },
-    "tr": "지속지원 계약 수주에서 보급·창정비 성과 점검으로 이동",
-    "im": "VMI 등 보급 성과 지표를 수리부속 수요예측에 반영하는 방안 검토",
-    "ah": "7af9e7aa78"
+    "tr": "F-35 프레임워크 합의에서 지속지원 계약 확대로",
+    "im": "장기 지속지원 계약을 기반으로 수리부속·정비인력 소요를 예측해야 함",
+    "ah": "663092c95f"
    }
   ],
   "recs": [
    {
-    "t": "가용률 요인 분석",
-    "d": "항공 가용률 하락 요인을 군수정보로 분석"
+    "t": "신뢰도 지표 정비",
+    "d": "임무가능률·운영유지비 연계 분석 체계화"
    },
    {
-    "t": "예측정비 적용",
-    "d": "CBM+ 사례 기반 신뢰도·수리부속 예측 적용"
+    "t": "수리부속 지연 예측",
+    "d": "부속 지연 요인을 조기경보 지표로 관리"
    },
    {
-    "t": "군수IT 보안 점검",
-    "d": "군수정보체계 침해 대비 실전형 점검 마련"
+    "t": "예측정비 시범 확대",
+    "d": "CBM+ 사례 참고, 정비인력 수요 연계"
    }
   ],
-  "h": "45604f7100",
-  "at": "2026-12-17 10:57",
-  "n": 35,
+  "h": "382c17f9c3",
+  "at": "2026-12-18 00:25",
+  "n": 39,
   "v2": {
-   "tag": "MRO·AI 확대 × 가용률·보안 경고",
+   "tag": "가용률 하락 × 예측·보안 대응",
    "groups": [
     {
      "g": 1,
-     "title": "함정 MRO 경쟁",
-     "sub": "삼성重 진입·3파전 본격화",
+     "title": "항공기 가용률 하락",
+     "sub": "GAO: 10년간 가용률 저하",
      "items": [
       {
+       "n": 5,
+       "h": "GAO, 53종 중 2/3 하락",
+       "d": "해군·해병 상승, 공군·육군 하락",
+       "id": "5e6211c43519"
+      },
+      {
        "n": 3,
-       "h": "삼성重, 美해군 MSRA 체결",
-       "d": "전투함 MRO 시장 진입",
-       "id": "9668b2dd94fe"
+       "h": "77% 기종 목표 미달",
+       "d": "비행시간 감소 속 비용 38억달러 증가",
+       "id": "7aa8414116b4"
       },
       {
        "n": 1,
-       "h": "삼성重 함정정비협약 체결",
-       "d": "MRO 입찰 참여 길 열림",
-       "id": "1810df8ccc23"
-      },
-      {
-       "n": 7,
-       "h": "HD현대·한화와 3파전",
-       "d": "삼성重 합류로 3파전 구도 형성",
-       "id": "0df94bda7d4b"
-      },
-      {
-       "n": 4,
-       "h": "K조선 3사 수주전 본격화",
-       "d": "삼성重 합류로 경쟁 가속",
-       "id": "a5ab2d3be66a"
-      },
-      {
-       "n": 8,
-       "h": "삼성重, MRO 자격 취득",
-       "d": "마스가 사업 보폭 확대",
-       "id": "8255d76fe478"
+       "h": "10년간 가용률 하락",
+       "d": "공군 낙폭 최대, 정비·보급 문제 지속",
+       "id": "58a9abd37ea4"
       },
       {
        "n": 2,
-       "h": "마스가 시너지 기대",
-       "d": "미 해군 MRO 진출 가시화",
-       "id": "469e47e54084"
+       "h": "수리부속 지연 확대",
+       "d": "임무가능률 하락과 부속 지연 동반 지적",
+       "id": "5108286e9792"
       },
       {
-       "n": 5,
-       "h": "플렛디스·바인플랜트 협력",
-       "d": "한·미 해군 함정 MRO 협력 체결",
-       "id": "6e96e9a6ec19"
-      },
-      {
-       "n": 9,
-       "h": "링크솔루션·한화오션 MOU",
-       "d": "함정 MRO 기술협력 추진",
-       "id": "eddf59a82505"
-      },
-      {
-       "n": 6,
-       "h": "HJ중공업 고속정 34척 수주",
-       "d": "해외 함정·MRO 시장 진출 모색",
-       "id": "e92240fffc17"
+       "n": 4,
+       "h": "국방 항공 대부분 하락",
+       "d": "감사 결과 다수 프로그램 가용성 저하",
+       "id": "fb37c911f32a"
       }
      ]
     },
     {
      "g": 2,
-     "title": "항공기 가용률 하락",
-     "sub": "GAO, 10년 하락 추세 확인",
+     "title": "K조선 美 함정 MRO",
+     "sub": "삼성重 합류, 3사 경쟁",
      "items": [
       {
-       "n": 12,
-       "h": "임무가능률 약 3분의 2 하락",
-       "d": "해군·해병 상승, 공군·육군 하락",
-       "id": "5e6211c43519"
+       "n": 8,
+       "h": "삼성重, 美 MSRA 체결",
+       "d": "전투함 MRO 시장 진입",
+       "id": "9668b2dd94fe"
       },
       {
-       "n": 10,
-       "h": "공군 가용률 하락 폭 최대",
-       "d": "개선 군도 정비·보급 문제 지속",
-       "id": "58a9abd37ea4"
+       "n": 6,
+       "h": "삼성重 함정정비협약",
+       "d": "MRO 입찰 참여 길 열림",
+       "id": "1810df8ccc23"
+      },
+      {
+       "n": 9,
+       "h": "K조선 3사 경쟁 본격화",
+       "d": "삼성重 합류에 수주 경쟁 본격화",
+       "id": "a5ab2d3be66a"
+      },
+      {
+       "n": 13,
+       "h": "삼성重·HD현대·한화 3파전",
+       "d": "美 해군 함정 정비 시장 3파전 구도",
+       "id": "0df94bda7d4b"
+      },
+      {
+       "n": 14,
+       "h": "삼성重 美 MRO 자격 취득",
+       "d": "'마스가' 사업 보폭 확대",
+       "id": "8255d76fe478"
+      },
+      {
+       "n": 7,
+       "h": "삼성重 MRO 진출 가시화",
+       "d": "마스가와의 시너지 기대",
+       "id": "469e47e54084"
+      },
+      {
+       "n": 12,
+       "h": "HD현대重 CMMC 레벨2",
+       "d": "사이버보안 인증, 美 함정 공급망 추진",
+       "id": "569f969e3370"
       },
       {
        "n": 11,
-       "h": "항공 프로그램 대부분 하락",
-       "d": "감사 결과 가용성 저하 확인",
-       "id": "fb37c911f32a"
+       "h": "HJ중공업 고속정 34척",
+       "d": "322조 해외 함정·MRO 시장 눈독",
+       "id": "e92240fffc17"
+      },
+      {
+       "n": 10,
+       "h": "플렛디스·바인플랜트 협력",
+       "d": "한·미 해군 함정 MRO 사업 협력 체결",
+       "id": "6e96e9a6ec19"
+      },
+      {
+       "n": 15,
+       "h": "링크솔루션·한화오션 MOU",
+       "d": "함정 MRO 기술협력, 방산 영역 확장",
+       "id": "eddf59a82505"
       }
      ]
     },
     {
      "g": 3,
      "title": "예측정비 실증·계약",
-     "sub": "해병대 시연·육군 계약",
+     "sub": "CBM+ 시연·엣지 계약",
      "items": [
       {
-       "n": 13,
-       "h": "해병대 CBM+ 예측정비 시연",
+       "n": 17,
+       "h": "해병 CBM+ 예측정비 시연",
        "d": "지상 장비 예측정비 성과 확인",
        "id": "c6d44991770a"
       },
       {
-       "n": 14,
-       "h": "육군, 엣지 예측정비 계약",
-       "d": "Gallatin AI 등 3사 수주",
+       "n": 18,
+       "h": "Gallatin 등 육군 계약",
+       "d": "전술 엣지 예측정비 발전 계약 수주",
        "id": "50fdeecf9147"
+      },
+      {
+       "n": 16,
+       "h": "Tobyhanna 현대화 혁신",
+       "d": "2026년 현대화로 준비태세 제고",
+       "id": "930cc72e0869"
+      },
+      {
+       "n": 19,
+       "h": "TACOM 2026 성과 회고",
+       "d": "준비태세·혁신 성과 정리",
+       "id": "703db8595c41"
       }
      ]
     },
     {
      "g": 4,
-     "title": "군수 IT·보안 강화",
-     "sub": "공군 점검 강화·인증 획득",
+     "title": "군수 IT 보안·재고",
+     "sub": "클라우드 침해 후 점검 강화",
      "items": [
       {
-       "n": 15,
-       "h": "공군, 군수 IT 점검 강화",
+       "n": 20,
+       "h": "공군 군수 IT 점검 강화",
        "d": "클라우드 침해 후 도상훈련 이상 요구",
        "id": "e14f77670042"
       },
       {
-       "n": 16,
-       "h": "HD현대重 CMMC 레벨2 획득",
-       "d": "미 함정 공급망 진입 추진",
-       "id": "569f969e3370"
+       "n": 21,
+       "h": "계약업체 관리 기반시설",
+       "d": "민간 관리 환경의 대비태세 확보 분석",
+       "id": "db981fd6d651"
+      },
+      {
+       "n": 22,
+       "h": "DLA 공급업체 관리 재고",
+       "d": "VMI의 임무 지원 기여 소개",
+       "id": "24f619f1393b"
       }
      ]
     },
     {
      "g": 5,
-     "title": "국방 AI·컴퓨팅",
-     "sub": "美 예산 검토·국내 플랫폼",
+     "title": "국방 AI·투자",
+     "sub": "인프라·플랫폼·예산 확대",
      "items": [
       {
-       "n": 17,
-       "h": "AI 컴퓨팅 500억$ 증액 검토",
-       "d": "클라우드 대기업 국방 수주 전망",
+       "n": 24,
+       "h": "美 AI 컴퓨팅 500억달러",
+       "d": "예산 증액 검토, 클라우드 수주 전망",
        "id": "48101071497e"
       },
       {
-       "n": 18,
-       "h": "펀진, 국방 AI 플랫폼 공개",
-       "d": "지휘결심·무인·군수지원 아우름",
+       "n": 25,
+       "h": "펀진 국방 AI 플랫폼",
+       "d": "지휘결심~군수지원 아우르는 플랫폼",
        "id": "67441dc39390"
       },
       {
-       "n": 19,
-       "h": "펀진, K-DEX 3대 플랫폼",
-       "d": "수출 영역 소프트웨어로 확장",
+       "n": 23,
+       "h": "네이버클라우드 국방 AI",
+       "d": "육·해·공군 연결 AI 인프라 제시",
+       "id": "3ab73a4154d9"
+      },
+      {
+       "n": 26,
+       "h": "펀진 K-DEX 3대 플랫폼",
+       "d": "소프트웨어로 수출 영역 확장 구상",
        "id": "20b05522f130"
+      },
+      {
+       "n": 27,
+       "h": "총리, 모두의 AI 신뢰 당부",
+       "d": "서비스 품질·신뢰도 제고 주문",
+       "id": "e1a8cd37fd9c"
       }
      ]
     },
     {
      "g": 6,
-     "title": "창정비·보급 혁신",
-     "sub": "F-35 계약·재고관리 사례",
+     "title": "신무기·지속지원",
+     "sub": "레이저·드론·F-35 계약",
      "items": [
       {
-       "n": 21,
-       "h": "록히드, F-35 지속지원 수주",
-       "d": "해군 계약 변경 총 39.6억 달러",
+       "n": 31,
+       "h": "F-35 지속지원 39.6억달러",
+       "d": "록히드마틴 해군 계약 변경 수주",
        "id": "f9e38446a82e"
       },
       {
-       "n": 24,
-       "h": "DLA, 공급업체 관리 재고",
-       "d": "VMI의 임무 지원 기여 소개",
-       "id": "24f619f1393b"
+       "n": 28,
+       "h": "고에너지 레이저 실사격",
+       "d": "4개 업체 각 100만달러 계약",
+       "id": "b392e3e5d8b0"
       },
       {
-       "n": 20,
-       "h": "Tobyhanna 창정비 현대화",
-       "d": "2026년 전투원 준비태세 제고",
-       "id": "930cc72e0869"
+       "n": 30,
+       "h": "英 드론엔진 10만대 공장",
+       "d": "Greenjets 신공장, 연 10만대 생산 가능",
+       "id": "0dbbb1359e37"
       },
       {
-       "n": 23,
-       "h": "TACOM 2026 성과 정리",
-       "d": "준비태세·혁신 성과 회고",
-       "id": "703db8595c41"
-      },
-      {
-       "n": 22,
-       "h": "육군 장비편성 콘퍼런스",
-       "d": "부대 간 동기화·준비태세 제고",
-       "id": "8cf399d58a63"
+       "n": 29,
+       "h": "日 육자대 1만명 감축",
+       "d": "10년간 정원 1만 명 이상 축소 계획",
+       "id": "baa3498caa52"
       }
      ]
     }
    ],
    "imps": [
     {
-     "t": "신뢰도 지표 점검",
-     "d": "美 가용률 10년 하락, 우리 軍 추세 점검"
+     "t": "수리부속 예측",
+     "d": "부속 지연·가용률 하락 지표 반영"
     },
     {
-     "t": "예측정비 실증 확대",
-     "d": "CBM+·엣지 사례, 수리부속·인력 예측 접목"
+     "t": "신뢰도 예측 연계",
+     "d": "CBM+ 방식 상태기반 신뢰도 예측 검토"
     },
     {
-     "t": "군수IT 보안 점검",
-     "d": "공군 침해 사례, 국방군수통합정보체계 점검"
+     "t": "정비인력 수급",
+     "d": "MRO 경쟁 확대 속 정비인력 수요 점검"
     },
     {
-     "t": "MRO·공급망 대응",
-     "d": "MRO 경쟁·CMMC, 정비인력 수요 점검"
+     "t": "체계 보안 점검",
+     "d": "클라우드 침해 사례 계기 군수 IT 점검 강화"
     }
    ],
-   "h": "4a2b2e3fb3",
-   "at": "2026-12-17 10:58"
+   "h": "56c1c57fb0",
+   "at": "2026-12-18 00:25"
   },
   "reg": {
    "us": {
-    "n": 44,
-    "d": -24,
+    "n": 47,
+    "d": -21,
     "top": [
      "930cc72e0869",
      "58a9abd37ea4",
@@ -9515,20 +9593,22 @@
     ]
    },
    "kr": {
-    "n": 37,
-    "d": -22,
+    "n": 44,
+    "d": -15,
     "top": [
      "1810df8ccc23",
      "469e47e54084",
      "9668b2dd94fe",
-     "a5ab2d3be66a"
+     "3ab73a4154d9"
     ]
    },
    "etc": {
-    "n": 2,
-    "d": -1,
+    "n": 4,
+    "d": 1,
     "top": [
+     "5108286e9792",
      "baa3498caa52",
+     "db981fd6d651",
      "f5205071ce62"
     ]
    }
@@ -9536,28 +9616,28 @@
   "cmp": {
    "prev": "2026-W50",
    "prev_label": "2026년 50주차(12.7~12.13)",
-   "n": 84,
+   "n": 96,
    "pn": 136,
-   "d": -52,
-   "pct": -38,
+   "d": -40,
+   "pct": -29,
    "regions": [
     {
      "k": "us",
-     "now": 44,
+     "now": 47,
      "prev": 68,
-     "d": -24
+     "d": -21
     },
     {
      "k": "kr",
-     "now": 37,
+     "now": 44,
      "prev": 59,
-     "d": -22
+     "d": -15
     },
     {
      "k": "etc",
-     "now": 2,
+     "now": 4,
      "prev": 3,
-     "d": -1
+     "d": 1
     },
     {
      "k": "eu",
@@ -9569,41 +9649,41 @@
    "domains": [
     {
      "k": "wpn",
-     "now": 54,
+     "now": 64,
      "prev": 76,
-     "d": -22
+     "d": -12
     },
     {
      "k": "fcst",
-     "now": 13,
+     "now": 14,
      "prev": 17,
-     "d": -4
+     "d": -3
     },
     {
      "k": "lis",
-     "now": 10,
+     "now": 11,
      "prev": 22,
-     "d": -12
+     "d": -11
     }
    ],
    "kinds": [
     {
      "k": "contract",
-     "now": 55,
+     "now": 63,
      "prev": 88,
-     "d": -33
+     "d": -25
     },
     {
      "k": "news",
-     "now": 26,
+     "now": 28,
      "prev": 45,
-     "d": -19
+     "d": -17
     },
     {
      "k": "policy",
-     "now": 3,
+     "now": 5,
      "prev": 3,
-     "d": 0
+     "d": 2
     }
    ],
    "new_kw": [
@@ -9613,28 +9693,28 @@
    "up_kw": [
     [
      "MRO",
-     5
+     7
     ]
    ],
    "down_kw": [
     [
      "AI",
-     13
+     12
     ],
     [
      "가동률·준비태세",
-     11
+     8
     ],
     [
      "클라우드",
-     9
+     8
     ],
     [
      "사이버보안",
      6
     ],
     [
-     "수리부속",
+     "국방 AX",
      3
     ]
    ],
@@ -9652,8 +9732,8 @@
      "prev": null
     },
     {
-     "streak": 2,
-     "prev": "국방AX 시장 경쟁"
+     "streak": 1,
+     "prev": null
     },
     {
      "streak": 1,
@@ -9666,56 +9746,52 @@
    ]
   },
   "flow": {
-   "h": "5734fb0bc5",
-   "ov": "이번 주는 GAO의 항공 가용률 장기 하락 지적과 미 육군·해병대의 예지정비 사례가 맞물려 준비태세 점검이 부각됐다. 지난주 AI 정비 전환 논의는 한국 조선사의 미 해군 MRO 진출 경쟁과 클라우드·AI 인프라 투자·보안 이슈로 넓어졌다.",
+   "h": "90a42cebd6",
+   "ov": "지난주 'AI 정비 전환과 준비태세'가 화두였다면, 이번 주는 GAO 보고서로 미 항공 가용률의 장기 악화와 부품 지연이 수치로 확인됐다. 한국에서는 삼성중공업의 美 해군 MSRA 체결로 조선 3사의 MRO 경쟁이 본격화됐다.",
    "flows": [
     {
-     "t": "가용률 하락과 준비태세",
-     "d": "GAO가 항공 가용률 10년 하락과 무기체계 지속지원 임무수행률 및 O&S 비용 문제를 지적함",
+     "t": "미 항공 가용률 악화",
+     "d": "GAO가 항공기 77%의 임무가능률 목표 미달과 부품 지연, 유지비 증가를 지적했다.",
      "dir": "확대"
     },
     {
-     "t": "예지정비 실증·계약",
-     "d": "해병대 CBM+ 시연과 美 육군의 예지 지속지원 계약 등 데이터 기반 정비가 현장으로 확산됨",
-     "dir": "지속"
+     "t": "K조선 美 함정 MRO 진출",
+     "d": "삼성重 MSRA 체결, HD현대 CMMC 레벨2 획득, 한화오션 협력 MOU 등이 이어졌다.",
+     "dir": "신규"
     },
     {
-     "t": "K조선 美 MRO 진출",
-     "d": "삼성重 MSRA 체결, HD현대 CMMC 2 획득 등 한국 업체의 미 함정정비 경쟁이 본격화됨",
-     "dir": "신규"
+     "t": "예지정비·AI 인프라 실증",
+     "d": "해병대 CBM+ 시연, 육군 예지정비 계약, 국방 AI 클라우드·플랫폼 공개가 나왔다.",
+     "dir": "지속"
     }
    ],
    "tech": [
     {
      "id": "T-AI-6-1",
-     "why": "해병대 CBM+ 시연과 육군 예지 지속지원 계약이 예지정비와 직접 연계됨"
+     "why": "해병대 CBM+ 시연과 육군 예지정비 계약이 예지정비 기술과 직결됨"
+    },
+    {
+     "id": "T-AI-10-1",
+     "why": "네이버클라우드의 육·해·공군 연계 AI 인프라 제시와 맞닿음"
     },
     {
      "id": "T-CY-69-1",
-     "why": "HD현대 CMMC 2 획득과 공급망 진출로 방산 공급망 보안 요구가 부각됨"
-    },
-    {
-     "id": "T-AI-10-3",
-     "why": "美 국방부의 AI 컴퓨팅 예산 증액 검토가 GPU 자원 관리 수요와 연결됨"
+     "why": "HD현대 CMMC 획득과 공군 클라우드 침해 후 물류 IT 점검이 공급망 보안과 연관"
     }
    ],
    "tasks": [
     {
      "id": "K-44",
-     "why": "GAO의 가용률 하락 지적은 무기체계 CBM+ 데이터 체계 확립의 필요성을 시사함"
-    },
-    {
-     "id": "K-72",
-     "why": "공군 클라우드 침해 후 IT 점검 강화는 군 클라우드 환경 보안 설계에 시사점을 줌"
+     "why": "미군의 CBM+ 실증과 가용률 문제는 무기체계 CBM+ 센터의 데이터·진단체계 구축에 시사점을 줌"
     }
    ],
    "regions": {
-    "us": "GAO가 항공 가용률의 10년 하락과 무기체계 임무수행률 감소를 지적했다. 해병대 CBM+ 시연, 육군 예지 지속지원 계약, 국방부 AI 컴퓨팅 예산 증액 검토가 이어졌다.",
-    "eu": "영국에 드론 엔진을 10만 대 규모로 생산할 수 있는 신규 공장이 소개됐다.",
-    "kr": "삼성중공업이 미 해군 MSRA를 체결해 함정 MRO 입찰 자격을 얻었고, HD현대·한화와 경쟁이 본격화됐다. HD현대중공업은 CMMC 레벨2를 획득했고 펀진은 국방 AI 플랫폼을 공개했다.",
-    "etc": "일본이 육군 정원 1만여 개 직위 감축을 포함한 군 개편을 추진한다고 보도됐다. 미군의 위기 시 신속 증원 준비태세를 다룬 분석도 나왔다."
+    "us": "GAO가 항공기 77%의 임무가능률 목표 미달과 부품 지연을 지적했다. 해병대 CBM+ 시연, 육군 예지정비 계약, 공군 물류 IT 점검 강화도 이어졌다.",
+    "eu": "영국에서 드론 엔진을 10만 기 규모로 생산할 수 있는 신규 공장이 소개됐다.",
+    "kr": "삼성중공업이 美 해군 MSRA를 체결했고, HD현대중공업은 CMMC 레벨2를 획득했다. 네이버클라우드와 펀진은 국방 AI 인프라·플랫폼을 공개했다.",
+    "etc": "일본이 육군 직위 1만여 개 이상을 감축하는 개편안을 추진한다. 미군 항공 가용률 하락 보도와 계약자 관리 인프라 준비태세 논의도 나왔다."
    },
-   "at": "2026-12-17 10:59"
+   "at": "2026-12-18 00:26"
   }
  }
 }

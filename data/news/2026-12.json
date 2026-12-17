@@ -2,6 +2,404 @@
  "month": "2026-12",
  "articles": [
   {
+   "id": "ccf277fccac2",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T00:23",
+   "title": "[조달계획] 지게차 11000파운드 외주정비",
+   "source": "국방전자조달(D2B) · 공군제15특수임무비행단",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 공군제15특수임무비행단 · 용역 · 수의계약 · 발주예정 2026.12 · 조달판단중 · 판단번호 56461",
+   "score": 2.5,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "mro",
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [
+    "공군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 6.0,
+    "dh": 1,
+    "rel": 2.5
+   }
+  },
+  {
+   "id": "2af30704b21b",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T00:23",
+   "title": "[조달계획] 발전기 30KW 외주정비 등 2건",
+   "source": "국방전자조달(D2B) · 공군제15특수임무비행단",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 공군제15특수임무비행단 · 용역 · 수의계약 · 발주예정 2026.12 · 계약완료 · 판단번호 55768",
+   "score": 2.5,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "mro",
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [
+    "공군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 6.0,
+    "dh": 1,
+    "rel": 2.5
+   }
+  },
+  {
+   "id": "5414056cd483",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T00:23",
+   "title": "[조달계획] (26-172) 트럭, 위생처리용 외주정비 (26-189)",
+   "source": "국방전자조달(D2B) · 공군제10전투비행단",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 공군제10전투비행단 · 용역 · 수의계약 · 발주예정 2026.12 · 조달판단완료 · 판단번호 56593",
+   "score": 3.5,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "mro",
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [
+    "공군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 6.0,
+    "dh": 1,
+    "rel": 3.5
+   }
+  },
+  {
+   "id": "93684b0b4537",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T00:23",
+   "title": "[조달계획] (26-용역-971) 활주로 도장차 1종 외주정비",
+   "source": "국방전자조달(D2B) · 공군제19전투비행단",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 공군제19전투비행단 · 용역 · 수의계약 · 발주예정 2026.12 · 조달판단완료 · 판단번호 56515",
+   "score": 3.5,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "mro",
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [
+    "공군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 6.0,
+    "dh": 1,
+    "rel": 3.5
+   }
+  },
+  {
+   "id": "0424e57f0b2b",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T00:23",
+   "title": "[조달계획] 26-295 이동형 정비작업대 등 2종",
+   "source": "국방전자조달(D2B) · 공군제19전투비행단",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 공군제19전투비행단 · 구매 · 수의계약 · 발주예정 2026.12 · 조달판단완료 · 판단번호 56472",
+   "score": 3.5,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "mro",
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [
+    "공군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 6.0,
+    "dh": 1,
+    "rel": 3.5
+   }
+  },
+  {
+   "id": "c3b659fbf633",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T00:23",
+   "title": "[조달계획] 26-엽총 수리용역",
+   "source": "국방전자조달(D2B) · 제20전투비행단",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 제20전투비행단 · 용역 · 수의계약 · 발주예정 2026.12 · 조달판단완료 · 판단번호 56478",
+   "score": 1.0,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "kr",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 0,
+    "rel": 1.0
+   }
+  },
+  {
+   "id": "7aa8414116b4",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T23:49",
+   "title": "77% of US military aircraft types have flunked mission-readiness goal, GAO finds",
+   "source": "Defense News",
+   "url": "https://www.defensenews.com/pentagon/2026/12/17/77-of-us-military-aircraft-types-have-flunked-mission-readiness-goal-gao-finds/",
+   "lang": "en",
+   "summary": "“When comparing 2016 to 2024, the services spent $3.8 billion more to fly aircraft 360,000 fewer flight hours,” a GAO official told Defense News.",
+   "score": 5.0,
+   "also": [],
+   "origin": "rss",
+   "src": "defensenews",
+   "hint": "us",
+   "q": "",
+   "cats": [
+    "ram",
+    "policy"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "policy",
+   "plat": [
+    "air"
+   ],
+   "conf": {
+    "src": "B",
+    "lv": "중간",
+    "r": 4.5,
+    "dh": 2,
+    "rel": 5.0
+   }
+  },
+  {
+   "id": "5108286e9792",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T21:28",
+   "title": "US military aircraft readiness rates fall as spare parts delays mount: Report",
+   "source": "Interesting Engineering",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeGc3aXJBNkNOZ2lYejhGazBKeEZTM3J2MzVUX1BsQjhQWHAtNkVqRXA4bDVudkRtNlVsNVZfdldFd2ZnUld0M2p5Smg1djF6VmNQTmhwUkxiTXREY3BLSTVNVUdRbElXN0syYlZteDFLdUhZYThUNDZmOGNGbDJBSHhDbG1xMTZQYmVNOGdkZDFGdw?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 6.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": null,
+   "q": "aircraft readiness maintenance data military",
+   "cats": [
+    "ram",
+    "parts"
+   ],
+   "kw": [
+    "가동률·준비태세",
+    "수리부속"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "etc",
+   "domains": [
+    "wpn",
+    "fcst"
+   ],
+   "kind": "policy",
+   "plat": [
+    "air"
+   ],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 0,
+    "dh": 2,
+    "rel": 6.0
+   }
+  },
+  {
+   "id": "db981fd6d651",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T18:02",
+   "title": "Military Readiness in an Age of Contractor-Managed Infrastructure",
+   "source": "War on the Rocks",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPV1ZxeUQ4cktSY1AtdHJMVjVQZkllNkY2bUNzN2wzNkVRUXZHcFo4Wk92Wll0R3pPdHoyc3NyUzdZbmU2RWJSMzhadERlTUJaTDhsNzhCSnd2ZXRMWEFZU0o3b21ZM01zX0FESVd4dXZ3QnZyTXMyU1NhZlBJTEJGTFk0bHFWSGFJbGVFYjZVNGVmVkFVTXhlOHJFTUhGQXZrVTAtRS1sQQ?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 4.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": null,
+   "q": "aircraft readiness maintenance data military",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "etc",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "낮음",
+    "r": 0,
+    "dh": 1,
+    "rel": 4.0
+   }
+  },
+  {
+   "id": "3ab73a4154d9",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T13:24",
+   "title": "네이버클라우드, 육·해·공군 잇는 국방 AI 인프라 제시",
+   "source": "서울경제TV",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5oZ2RXU1BvT1lpaE1GSmVyUE9fblZMMWJ4b0FITmVDMldBclZoT0QwT0JvS19rcGg2OTBqX0ZRSUNSZkhuRndDdVUzVmYzQTR3cV9IdUEwR0lubmMxYlBVN2VzNVo?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 5.5,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": null,
+   "q": "국방 AX 인공지능 전환",
+   "cats": [
+    "sys",
+    "ai"
+   ],
+   "kw": [
+    "AI",
+    "클라우드"
+   ],
+   "ents": [
+    "공군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "lis"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 3.5,
+    "dh": 1,
+    "rel": 5.5
+   }
+  },
+  {
    "id": "5f1260e1cf87",
    "date": "2026-12-17",
    "ts": "2026-12-17T10:56",
@@ -264,6 +662,80 @@
     "r": 6.0,
     "dh": 0,
     "rel": 1.5
+   }
+  },
+  {
+   "id": "ac078f97d0b8",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T09:00",
+   "title": "Overhaul Of Tilt Actuator For An Spn-43",
+   "source": "SAM.gov · Dept Of The Navy",
+   "url": "https://sam.gov/workspace/contract/opp/c44ccc1e682147c794f941b440770b64/view",
+   "lang": "en",
+   "summary": "Combined Synopsis/Solicitation · N0042127Q1056 · DEPT OF THE NAVY > NAVAIR · 마감 2026-12-28",
+   "score": 3.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "mro"
+   ],
+   "kw": [
+    "MRO"
+   ],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5.5,
+    "dh": 1,
+    "rel": 3.0
+   }
+  },
+  {
+   "id": "2aa16b949df5",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T09:00",
+   "title": "Overhaul Of The Starter, Engine Hydraulic (Uh-60)",
+   "source": "SAM.gov · Dept Of The Army",
+   "url": "https://sam.gov/workspace/contract/opp/0101aa9bd25b4e9eb20c636ca8defd4b/view",
+   "lang": "en",
+   "summary": "Presolicitation · W58RGZ-27-B-A008 · DEPT OF THE ARMY > AMC · 마감 2027-01-04",
+   "score": 3.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "mro"
+   ],
+   "kw": [
+    "MRO"
+   ],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 1,
+    "rel": 3.0
    }
   },
   {
