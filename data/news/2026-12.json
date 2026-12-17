@@ -2,6 +2,396 @@
  "month": "2026-12",
  "articles": [
   {
+   "id": "5f1260e1cf87",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T10:56",
+   "title": "[조달계획] (26-물품-113)화생방수리부속(슬링등)구매(연내납품)",
+   "source": "국방전자조달(D2B) · 제11기동사단",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 제11기동사단 · 구매 · 수의계약 · 발주예정 2026.12 · 계약완료 · 판단번호 55010",
+   "score": 3.0,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "parts",
+    "policy",
+    "ind"
+   ],
+   "kw": [
+    "수리부속"
+   ],
+   "ents": [],
+   "axes": [
+    "parts"
+   ],
+   "region": "kr",
+   "domains": [
+    "fcst"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 1,
+    "rel": 3.0
+   }
+  },
+  {
+   "id": "d7f6987ed9d7",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T10:56",
+   "title": "[조달계획] 다목적 트랙로더 수리부속(링브러시 등 2종) 구매",
+   "source": "국방전자조달(D2B) · 제1862부대",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 제1862부대 · 구매 · 수의계약 · 발주예정 2026.12 · 수의협상중 · 판단번호 56433",
+   "score": 4.0,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "parts",
+    "policy",
+    "ind"
+   ],
+   "kw": [
+    "수리부속"
+   ],
+   "ents": [],
+   "axes": [
+    "parts"
+   ],
+   "region": "kr",
+   "domains": [
+    "fcst"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 5,
+    "dh": 1,
+    "rel": 4.0
+   }
+  },
+  {
+   "id": "46a18e702491",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T10:56",
+   "title": "[조달계획] 26년 정비화 구매",
+   "source": "국방전자조달(D2B) · 제25보병사단",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 제25보병사단 · 구매 · 수의계약 · 발주예정 2026.12 · 수의협상중 · 판단번호 56376",
+   "score": 1.5,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "mro",
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 1,
+    "rel": 1.5
+   }
+  },
+  {
+   "id": "7b75a3efd4fe",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T10:56",
+   "title": "[조달계획] 2027년 방위사업청 과천청사 X-Ray 유지보수 용역",
+   "source": "국방전자조달(D2B) · 방위사업청(운영지원과)",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 방위사업청(운영지원과) · 용역 · 수의계약 · 발주예정 2026.12 · 계약완료 · 판단번호 55216",
+   "score": 1.0,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [
+    "방위사업청"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 6.0,
+    "dh": 0,
+    "rel": 1.0
+   }
+  },
+  {
+   "id": "7bffc20503b0",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T10:56",
+   "title": "[조달계획] 26-Y-주파수변환기 정비 용역",
+   "source": "국방전자조달(D2B) · 연평부대",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 연평부대 · 용역 · 수의계약 · 발주예정 2026.12 · 계약완료 · 판단번호 55005",
+   "score": 2.5,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "mro",
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 1,
+    "rel": 2.5
+   }
+  },
+  {
+   "id": "60ec1f9727f9",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T10:56",
+   "title": "[조달계획] (26-용-046) 운0 진중버스 외주정비 용역",
+   "source": "국방전자조달(D2B) · 공군 작사예하 방포사예하 제3여단",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 공군 작사예하 방포사예하 제3여단 · 용역 · 수의계약 · 발주예정 2026.12 · 조달판단완료 · 판단번호 56422",
+   "score": 3.5,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "mro",
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [
+    "공군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 6.0,
+    "dh": 1,
+    "rel": 3.5
+   }
+  },
+  {
+   "id": "d8f64b40c70d",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T10:56",
+   "title": "[조달계획] (26F238-I)27년음식물류폐기물수집및운반위탁처리용역",
+   "source": "국방전자조달(D2B) · 국군재정관리단",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 국군재정관리단 · 용역 · 제한경쟁 · 발주예정 2026.12 · 조달판단중 · 판단번호 56427",
+   "score": 1.5,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "log",
+    "policy"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "kr",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 6.0,
+    "dh": 0,
+    "rel": 1.5
+   }
+  },
+  {
+   "id": "e14f77670042",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T07:25",
+   "title": "Air Force steps up logistics IT reviews after cloud breach",
+   "source": "Federal News Network (Defense)",
+   "url": "https://federalnewsnetwork.com/defense-main/2026/12/air-force-steps-up-logistics-it-reviews-after-cloud-breach/",
+   "lang": "en",
+   "summary": "“We’re looking to … make sure that these are a little bit more than tabletop exercises,” James Kelly said.",
+   "score": 4.5,
+   "also": [],
+   "origin": "rss",
+   "src": "fnn",
+   "hint": "us",
+   "q": "",
+   "cats": [
+    "sys",
+    "log"
+   ],
+   "kw": [
+    "클라우드"
+   ],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "lis"
+   ],
+   "kind": "news",
+   "plat": [],
+   "conf": {
+    "src": "B",
+    "lv": "중간",
+    "r": 3.5,
+    "dh": 1,
+    "rel": 4.5
+   }
+  },
+  {
+   "id": "fb37c911f32a",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T05:05",
+   "title": "US audit finds declining readiness in most Pentagon aviation programs — Breaking Defense",
+   "source": "UA.NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWjlIZ3lRSDhiOEQ2OWNWb2kxRWo0UDdTN3dETTRuTXgteW9YUU9xZFNSekR5TEJDbWp6RGFLMDdrMl9IUFZER1FpY3hDXzR0VTJ3SXZQWGx0UGItbDgyM2JpVU13UnFLbmQyTkh3VFJNOVRnM2x4S1k3bW9ucnVveW5RdEpjOTg0aFh3UUZiQmFGNUdfSmtuVHRtN1FxYXFyQ2h6WnZDamMwcndQTDNma1VFYl8xMEVFc1NOVDViUjZDdw?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 5.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": null,
+   "q": "aircraft readiness maintenance data military",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [
+    "미 국방부"
+   ],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "policy",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 2,
+    "dh": 1,
+    "rel": 5.0
+   }
+  },
+  {
+   "id": "58a9abd37ea4",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T04:50",
+   "title": "Pentagon sees decade-long slip in aircraft readiness rates: GAO",
+   "source": "Breaking Defense",
+   "url": "https://breakingdefense.com/2026/12/pentagon-sees-decade-long-slip-in-aircraft-readiness-rates-gao/",
+   "lang": "en",
+   "summary": "The new watchdog report shows the Air Force experienced the most acute drop, but even for services with positive numbers, maintenance and supply issues persisted.",
+   "score": 6.5,
+   "also": [],
+   "origin": "rss",
+   "src": "breakingdefense",
+   "hint": "us",
+   "q": "",
+   "cats": [
+    "ram",
+    "mro",
+    "policy"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [
+    "미 국방부"
+   ],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "policy",
+   "plat": [
+    "air"
+   ],
+   "conf": {
+    "src": "B",
+    "lv": "높음",
+    "r": 7.5,
+    "dh": 3,
+    "rel": 6.5
+   }
+  },
+  {
    "id": "cae1d641741a",
    "date": "2026-12-17",
    "ts": "2026-12-17T04:09",
@@ -891,6 +1281,70 @@
    }
   },
   {
+   "id": "597942647d12",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T09:00",
+   "title": "Fy27 Mk 46 Spares Order",
+   "source": "SAM.gov · Dept Of The Navy",
+   "url": "https://sam.gov/workspace/contract/opp/eeee50b2662046d0b614b76439be27d9/view",
+   "lang": "en",
+   "summary": "Presolicitation · N00019-27-RFPREQ-IWS-11-0027 · DEPT OF THE NAVY > NAVAIR · 마감 2026-12-31",
+   "score": 1.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "fcst"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5.5,
+    "dh": 1,
+    "rel": 1.0
+   }
+  },
+  {
+   "id": "3f48ec4b9708",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T09:00",
+   "title": "*Seaport Nxg Mac Holders Only* Nswcpd Engineering Systems Life Cycle Management Support",
+   "source": "SAM.gov · Dept Of The Navy",
+   "url": "https://sam.gov/workspace/contract/opp/7848fe8926de4989b519e54f2b655bd7/view",
+   "lang": "en",
+   "summary": "Solicitation · N6449827R0004 · DEPT OF THE NAVY > NAVSEA · 마감 2027-01-18",
+   "score": 1.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 0,
+    "rel": 1.0
+   }
+  },
+  {
    "id": "b392e3e5d8b0",
    "date": "2026-12-16",
    "ts": "2026-12-16T06:30",
@@ -1661,6 +2115,11 @@
      "source": "마일드경제",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA1T1pmZ0toTWZpbWNnaFh4Q2MtSnVFcE42enVaZnRnMzJMTVhrNS1pcWEzMXRBcDN2VTJhOWhkblROdkp2LW9acG5ZdWtibnpPQ0tUX2NuelcxQW9FRV9fdEx2Zm1GUW41RGFz?oc=5",
      "title": "삼성重, 美 해군과 함정정비협약 체결 \"MRO 사업 입찰 자격 확대\""
+    },
+    {
+     "source": "투데이에너지",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VMGJEV0lRUndGdW1hQm4xNU96RmJWdTlTdVVRcFRELXVQUFN2MXNrekRaYmpNeFloYUx4R3JUM3hSdGJzLXBOUFU2OWdCTXF6NkZrVDd5RTV6WEVLd1RVUmM1ZzA1cjJ6RlFRTA?oc=5",
+     "title": "삼성중공업, 美 해군과 함정정비협약… MRO 시장 진출 교두보"
     }
    ],
    "origin": "rss",
@@ -2540,6 +2999,46 @@
     "r": 1.5,
     "dh": 1,
     "rel": 4.0
+   }
+  },
+  {
+   "id": "fac9945f3d6f",
+   "date": "2026-12-14",
+   "ts": "2026-12-14T17:00",
+   "title": "Commander, Operations Group :: Joint Readiness Training Center and Fort Polk",
+   "source": "Army.mil",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNS1BMRmoyRUxObTRQMXE4OWlySk9vaXhYWThLanJyVTNqVlZpLWFrZ3pWYzVnNXplV0toWmV2UU1hMnpzYXhmWThKdDVIcEYwSHlLZnBtWGxEUHgxUFhfWU9zRXQ5U3o1T25wb2JRN29tem5JLWI2cnVDbU05MWVSaFVLbjRXR09pcXlKLU1IMVV4X0dwRXZuVzh5cXZXZ2pyb0hoTm5yUnZrOEEyODJ3UWY0U2o0b2JI?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 3.0,
+   "also": [],
+   "origin": "rss",
+   "src": "armymil",
+   "hint": "us",
+   "q": "",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 2.5,
+    "dh": 1,
+    "rel": 3.0
    }
   },
   {
