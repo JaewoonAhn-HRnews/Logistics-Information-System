@@ -2,6 +2,264 @@
  "month": "2026-12",
  "articles": [
   {
+   "id": "3ae5d481d49b",
+   "date": "2026-12-19",
+   "ts": "2026-12-19T00:19",
+   "title": "[조달계획] '27년 항공기 도면관리체계 유지보수 용역",
+   "source": "국방전자조달(D2B) · 공군군수사령부",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 공군군수사령부 · 용역 · 수의계약 · 발주예정 2026.12 · 계약완료 · 판단번호 54065",
+   "score": 2.0,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [
+    "공군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [
+    "air"
+   ],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 8.0,
+    "dh": 1,
+    "rel": 2.0
+   }
+  },
+  {
+   "id": "e27b698568fe",
+   "date": "2026-12-19",
+   "ts": "2026-12-19T00:19",
+   "title": "[조달계획] 26-224 정비사점검의자 등 2종",
+   "source": "국방전자조달(D2B) · 공군제1전투비행단",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 공군제1전투비행단 · 구매 · 수의계약 · 발주예정 2026.12 · 조달판단완료 · 판단번호 56759",
+   "score": 5.0,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "mro",
+    "policy",
+    "ind"
+   ],
+   "kw": [
+    "정비인력"
+   ],
+   "ents": [
+    "공군"
+   ],
+   "axes": [
+    "manpower"
+   ],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 6.0,
+    "dh": 1,
+    "rel": 5.0
+   }
+  },
+  {
+   "id": "74c688549368",
+   "date": "2026-12-19",
+   "ts": "2026-12-19T00:09",
+   "title": "The Pentagon’s acquisition overhaul is stalling. America’s allies can help.",
+   "source": "Breaking Defense",
+   "url": "https://breakingdefense.com/2026/12/the-pentagons-acquisition-overhaul-is-stalling-americas-allies-can-help/",
+   "lang": "en",
+   "summary": "The Defense Department should build on the AUKUS framework and extend it to other allies, tapping into the technological strengths of its partners, writes the author of this oped.",
+   "score": 4.0,
+   "also": [],
+   "origin": "rss",
+   "src": "breakingdefense",
+   "hint": "us",
+   "q": "",
+   "cats": [
+    "mro",
+    "policy"
+   ],
+   "kw": [
+    "MRO"
+   ],
+   "ents": [
+    "미 국방부"
+   ],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "conf": {
+    "src": "B",
+    "lv": "중간",
+    "r": 4.5,
+    "dh": 1,
+    "rel": 4.0
+   }
+  },
+  {
+   "id": "70800c410c38",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T20:04",
+   "title": "US Army Hires Raytheon for Qatar Patriot Depot Work and Training",
+   "source": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/12/18/raytheon-qatar-patriot-support/",
+   "lang": "en",
+   "summary": "The US Army has awarded Raytheon a $134-million contract for depot operations, technical assistance, and new equipment training for Qatar's Patriot air and missile defense system. The post US Army Hires Raytheon for Qatar Patriot Depot Work and Training appeared first on The Defense Post .",
+   "score": 4.0,
+   "also": [],
+   "origin": "rss",
+   "src": "thedefensepost",
+   "hint": "etc",
+   "q": "",
+   "cats": [
+    "mro",
+    "ind"
+   ],
+   "kw": [
+    "창정비"
+   ],
+   "ents": [
+    "미 육군"
+   ],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [
+    "missile"
+   ],
+   "conf": {
+    "src": "B",
+    "lv": "중간",
+    "r": 2.5,
+    "dh": 1,
+    "rel": 4.0
+   }
+  },
+  {
+   "id": "b5410c92e54d",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T20:00",
+   "title": "BAE wins US Army deal to upgrade Hercules recovery vehicles",
+   "source": "UK Defence Journal",
+   "url": "https://ukdefencejournal.org.uk/bae-wins-us-army-deal-to-upgrade-hercules-recovery-vehicles/",
+   "lang": "en",
+   "summary": "BAE Systems has won a $136.8m US Army contract to upgrade M88A2 Hercules recovery vehicles, the only vehicle able to recover an Abrams tank, working with Anniston Army Depot. The post BAE wins US Army deal to upgrade Hercules recovery vehicles first appeared on UK Defence Journal .",
+   "score": 4.0,
+   "also": [],
+   "origin": "rss",
+   "src": "ukdj",
+   "hint": "eu",
+   "q": "",
+   "cats": [
+    "mro",
+    "ind"
+   ],
+   "kw": [
+    "창정비"
+   ],
+   "ents": [
+    "미 육군"
+   ],
+   "axes": [],
+   "region": "eu",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [
+    "ground"
+   ],
+   "conf": {
+    "src": "B",
+    "lv": "중간",
+    "r": 4.5,
+    "dh": 3,
+    "rel": 4.0
+   }
+  },
+  {
+   "id": "055d3eaa69af",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T12:02",
+   "title": "논산시-육군항공학교, 회전익기 MRO 특화산단 성공 조성 위해 맞손",
+   "source": "내외일보",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02WHd5VTF3V25fem9yeEtHVVhiWE5xRy1ZVUVmbXZpSVFSQUNvYlVaSjdKU1lQWEtrSUMzd3lEWXJzckFPVi10Ym1OMjZXUDdSRmFrLWk0aXFNVTQ1T3hpWTBUc1BaZXlQak9tUmJ6Zw?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 3.0,
+   "also": [
+    {
+     "source": "더팩트",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9sQ21VUjRtZmc5NkpZN1pkaFNNVkJ5ZjdUS1NCTnh2OFNYWHBCQ0FoYS01am5ibXJESFd2WmRBMExEaTdqYW5RbUhqTHlkRDZfc3FOQ3hvc190RGF6ejVV?oc=5",
+     "title": "논산시·육군항공학교, 회전익기 MRO 특화산단 조성 '맞손' - 보도자료 | 기사"
+    },
+    {
+     "source": "뉴스워커",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5VZjJpMnEtdkZXaEVUZGZmVG5Fc0V3bGhDQnJBX01EakRVOWJfMnV0T1hiTmhQc3NJeGNhWUxCMTljX3BGQkVuZHNTS2w0YlpLTm5rQXkyUGctZXRmeDdOckdWc19zUlJIT2V6cThJUXjSAXRBVV95cUxQSXB2TnMxNXJ4dmZtUVhmaXI0WjZvYkpuSFk3eUg5NllSeXdPeXlyYktuWXlBZ29uZ2pfWC0zOUcyajVWMkFodXFJZ0diU1BuYVJhRUhpNFAxQVNLSEpoNnNpYVBIUmVmYzAzTlh6aElOdkI1bQ?oc=5",
+     "title": "논산시, 육군항공학교와 회전익기 MRO 특화산단 조성 업무협약 체결"
+    }
+   ],
+   "origin": "rss",
+   "src": "kida",
+   "hint": "kr",
+   "q": "",
+   "cats": [
+    "mro"
+   ],
+   "kw": [
+    "MRO"
+   ],
+   "ents": [
+    "육군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 6.0,
+    "dh": 2,
+    "rel": 3.0
+   }
+  },
+  {
    "id": "206dfa9769d3",
    "date": "2026-12-18",
    "ts": "2026-12-18T09:59",
@@ -155,6 +413,118 @@
     "r": 6.0,
     "dh": 1,
     "rel": 3.5
+   }
+  },
+  {
+   "id": "4e06d0aade27",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T09:00",
+   "title": "Logistics Support Team (Lst) Contract",
+   "source": "SAM.gov · Dept Of The Army",
+   "url": "https://sam.gov/workspace/contract/opp/c750be32902443099303d5ad95f66a83/view",
+   "lang": "en",
+   "summary": "Sources Sought · ASGJOCS29J27 · DEPT OF THE ARMY > AMC · 마감 2027-01-18",
+   "score": 2.5,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "log",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 0,
+    "rel": 2.5
+   }
+  },
+  {
+   "id": "3f676ed75d27",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T09:00",
+   "title": "Commercial Solution Brief (Csb) / Technical White Paper - Vendor Performance Scorecard, Capacity Marketplace, Digital Active Monitoring, Supply Chain Analysis & Munitions Industrial Base Illumination",
+   "source": "SAM.gov · Dept Of The Air Force",
+   "url": "https://sam.gov/workspace/contract/opp/3066b060451044c995801a0c8360f951/view",
+   "lang": "en",
+   "summary": "Special Notice · FA8659-27-W-0004 · DEPT OF THE AIR FORCE > AIR FORCE MATERIEL COMMAND · 마감 2027-01-04",
+   "score": 3.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "log"
+   ],
+   "kw": [
+    "공급망"
+   ],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "lis"
+   ],
+   "kind": "contract",
+   "plat": [
+    "missile"
+   ],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 1,
+    "rel": 3.0
+   }
+  },
+  {
+   "id": "9f31db5ab0e3",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T09:00",
+   "title": "C-5 Flap Asymmetry Brake Overhaul",
+   "source": "SAM.gov · Dept Of The Air Force",
+   "url": "https://sam.gov/workspace/contract/opp/153846d58a7f49cf89b05effbdc1a229/view",
+   "lang": "en",
+   "summary": "Presolicitation · FA853827RB009 · DEPT OF THE AIR FORCE > AIR FORCE MATERIEL COMMAND · 마감 2026-12-10",
+   "score": 3.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "mro"
+   ],
+   "kw": [
+    "MRO"
+   ],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [
+    "air"
+   ],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 1,
+    "rel": 3.0
    }
   },
   {
@@ -468,6 +838,47 @@
     "r": 4.5,
     "dh": 2,
     "rel": 5.0
+   }
+  },
+  {
+   "id": "51f89a4cc48d",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T23:36",
+   "title": "'피지컬 AI' 핵심부품 3종 육성한다…내년 개발 본격화",
+   "source": "대한민국 정책브리핑",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWGhLYU12Y3BNUnBReEF2WnB2Q3RsUjdKVkMweDN4V19hX09qMFZmZVVXQVgxQm9QeWpySXN6RWEyajNaQWxOS3BvYlg3LWxQUklOa3ZqZEJpdmxQNF9TVzV0cmJlSF9pQXlLYkpOV3dDa0pwLTFfRlc2RktyS19CTXkwdWs4SkZuZC04Sk1MeF9hY2FiSWFkUm4wSGg?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 3.0,
+   "also": [],
+   "origin": "rss",
+   "src": "mnd",
+   "hint": "kr",
+   "q": "",
+   "cats": [
+    "ai",
+    "parts"
+   ],
+   "kw": [
+    "AI"
+   ],
+   "ents": [],
+   "axes": [
+    "parts"
+   ],
+   "region": "kr",
+   "domains": [
+    "fcst"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 4.0,
+    "dh": 1,
+    "rel": 3.0
    }
   },
   {
@@ -1235,6 +1646,41 @@
     "r": 6.5,
     "dh": 1,
     "rel": 4.5
+   }
+  },
+  {
+   "id": "ef8dc69ece80",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T09:00",
+   "title": "Support Sustainment Of Naval Weapon Systems And Platforms Operating Beyond Their Projected Service Lives.",
+   "source": "SAM.gov · Dept Of The Navy",
+   "url": "https://sam.gov/workspace/contract/opp/b4e868d3e91e458483e40079c2e42620/view",
+   "lang": "en",
+   "summary": "Solicitation · N0018927QW001 · DEPT OF THE NAVY > NAVSUP · 마감 2026-12-22",
+   "score": 3.5,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "log"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5.5,
+    "dh": 1,
+    "rel": 3.5
    }
   },
   {
@@ -2537,7 +2983,13 @@
    "lang": "ko",
    "summary": "",
    "score": 4.5,
-   "also": [],
+   "also": [
+    {
+     "source": "폴리뉴스 Polinews",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1qVHJhWFY5elhWYldqVk5MUzlXSUczdUFzUDFRLUI4ZjI1QzVLOTJBNHdFTVd2VnFuRjJldzVtTkh2b21MQzZ1WHZIYlNuN2dYS0l5OFh0TWg5V19DVE1CSWk5VXV4eGVVS0xQdUlR?oc=5",
+     "title": "HD현대중공업, 美 방산 보안인증 확보···함정사업 공급망 진입 속도"
+    }
+   ],
    "origin": "rss",
    "src": "gnews",
    "hint": "kr",
@@ -2669,6 +3121,11 @@
      "source": "마일드경제",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA1T1pmZ0toTWZpbWNnaFh4Q2MtSnVFcE42enVaZnRnMzJMTVhrNS1pcWEzMXRBcDN2VTJhOWhkblROdkp2LW9acG5ZdWtibnpPQ0tUX2NuelcxQW9FRV9fdEx2Zm1GUW41RGFz?oc=5",
      "title": "삼성重, 美 해군 함정 정비 길 열었다… MSRA 체결"
+    },
+    {
+     "source": "해사신문",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0zZDNVRG0zendWVkpwRk1PRVNmbzBraE5lRzZ1WVJZQ3Q3OGdIdlFNZy1selo5S2pnSEhvVWN5NldMU2w0dHJEanozakNhOFdfWjQ0UGQta3drcHRpTHB0Q29yOVI1NGNMeXUw?oc=5",
+     "title": "삼성중공업, 美 해군 함정정비 자격 획득…전투함 MRO 시장 진출 길 열렸다"
     }
    ],
    "origin": "rss",
