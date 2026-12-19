@@ -2,6 +2,92 @@
  "month": "2026-12",
  "articles": [
   {
+   "id": "e98abe357bc7",
+   "date": "2026-12-19",
+   "ts": "2026-12-19T05:02",
+   "title": "US Military Aircraft Readiness Falls as Costs Climb",
+   "source": "Военное дело",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbm5sR09uTzlseTZ4WWxlcGZyM2VBeUszc2dqNGlndlpRMVNHdWNWVkV5TkIzandxUEpYbXFCMkwtNTQ5cFpYOTlzUzlrVjNDNGszd19LcFdIYlZFMVVCNHJJVmJhRkQwa2FMQzFqcnRDYUZzdzdSRHZYNTc1NEFjUWdhbi1zU2JHVHduOGEyRm9zME4tbDQ0?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 4.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": null,
+   "q": "aircraft readiness maintenance data military",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "etc",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [
+    "air"
+   ],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "낮음",
+    "r": 0,
+    "dh": 2,
+    "rel": 4.0
+   }
+  },
+  {
+   "id": "093c1bfce93b",
+   "date": "2026-12-19",
+   "ts": "2026-12-19T00:59",
+   "title": "GAO found 41 of 53 military aircraft fleets never met their yearly readiness goals from 2016 to 2025; only the MQ-9 Reaper and UH-1N Huey met them most years",
+   "source": "NewsBreak: Local News & Alerts",
+   "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPaUlIUmhqN21YQm9xM3NmeGxqRXp3eE1pemU0dWdmdnlwRmZOSWJpdldLTGN0WFlfRzNZTXQwbGt3cm5xNFJ6dVFMdE5LR0JDdm1ULVJfRW9XT3pYbC1PV19RdkZyNG44TDRxN3A0LWxXQ05FeGxZM1g4dUNFcFJrdF9hNTh2aUttMnlhX1I0QkNvVlA5THQ5bm9TWlJlZ3dUaXI3eTNlaHNVRExEaHNvSXdTQkplRTR2cDQ4QWtNX0lzOUVBMVE4Z1dPZ29XalItTGx4V1pvQ0VIVktyYWlKT0RJbHRROVBHRUxLeUJPUkhlZjhackp1UF82X1hPWUZSeWtrYVhKMUEwS19jbHFiUmQ3WmhwbVRwQ1FPSUluU0VyVG9ueTRJZWtyWnZKSVgwblg0SlBXUjdlbWd3OFl2NA?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 4.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": "us",
+   "q": "GAO weapon system sustainment",
+   "cats": [
+    "ram",
+    "policy"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "policy",
+   "plat": [
+    "unmanned",
+    "air"
+   ],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 4.5,
+    "dh": 2,
+    "rel": 4.0
+   }
+  },
+  {
    "id": "3ae5d481d49b",
    "date": "2026-12-19",
    "ts": "2026-12-19T00:19",
@@ -125,6 +211,46 @@
    }
   },
   {
+   "id": "d9278606765a",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T21:00",
+   "title": "Commission report confirms common procurement is key in strengthening defence readiness",
+   "source": "eunewsletter.eu",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbnM4cnpVU3dIanNPYTJ4Q0NySFU1ZURJeXduTXZMbTlCOGY2a2hMZDFMVUw0b1BOOGJYWGlQYlhRMTRhZ29LaUV3SnJ5ajZ6dTBRN29FZ2NUWllxMm5oWjh3Q1MwZmlheVZ0Y29nZTNWUTR0UU5XTUcydUxVdzBqc2J0MTZlRXdTZDdid2hGaGQ0YXJzX0Ffb3pIazdhNFVpalJ1dlVCNk1PREJXX2FXOTdn?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 4.0,
+   "also": [],
+   "origin": "rss",
+   "src": "defis",
+   "hint": "eu",
+   "q": "",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "eu",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "policy",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 2.5,
+    "dh": 1,
+    "rel": 4.0
+   }
+  },
+  {
    "id": "70800c410c38",
    "date": "2026-12-18",
    "ts": "2026-12-18T20:04",
@@ -228,6 +354,11 @@
      "source": "뉴스워커",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5VZjJpMnEtdkZXaEVUZGZmVG5Fc0V3bGhDQnJBX01EakRVOWJfMnV0T1hiTmhQc3NJeGNhWUxCMTljX3BGQkVuZHNTS2w0YlpLTm5rQXkyUGctZXRmeDdOckdWc19zUlJIT2V6cThJUXjSAXRBVV95cUxQSXB2TnMxNXJ4dmZtUVhmaXI0WjZvYkpuSFk3eUg5NllSeXdPeXlyYktuWXlBZ29uZ2pfWC0zOUcyajVWMkFodXFJZ0diU1BuYVJhRUhpNFAxQVNLSEpoNnNpYVBIUmVmYzAzTlh6aElOdkI1bQ?oc=5",
      "title": "논산시, 육군항공학교와 회전익기 MRO 특화산단 조성 업무협약 체결"
+    },
+    {
+     "source": "시사앤피플",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BcE05NzhhcFFfV251cTVna2w2WXVuTVZwVjFrb0UwTHV2MTMyNl9ob09ZV29SdWV0VzV6Yzg4aF9IY3Z4c3F2R9IBZEFVX3lxTFBUNEJvQlpSWU1jLW80VmJDU1lKQ0g5Z09xTGNIaGhfSkp4STJXYkxSRTFobDUwd3Q4dkh5cHV1RWRqb0Z4ZUp5aVFYTmdGRUQxZE5LYlR6QkRCbHdKZjNRTEJMM3Y?oc=5",
+     "title": "[논산시] 육군항공학교, 회전익기 MRO 특화산단 성공 조성 MOU:시사앤피플"
     }
    ],
    "origin": "rss",
@@ -525,6 +656,187 @@
     "r": 5,
     "dh": 1,
     "rel": 3.0
+   }
+  },
+  {
+   "id": "5ed29ecb0573",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T09:00",
+   "title": "Comprehensive Everglades Restoration Plan (Cerp), Indian River Lagoon South (Irl-S), C-44 Reservoir And Stormwater Treatment Area (C-44 Rsta), Seepage Management Feature - Relief Wells Contract A, Martin County, Florida",
+   "source": "SAM.gov · Dept Of The Army",
+   "url": "https://sam.gov/workspace/contract/opp/fdf703831a164ae6acf819871342be2c/view",
+   "lang": "en",
+   "summary": "Solicitation · W912EP27RA004 · DEPT OF THE ARMY > US ARMY CORPS OF ENGINEERS · 마감 2027-02-01",
+   "score": 1.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "ind"
+   ],
+   "kw": [],
+   "ents": [
+    "미 육군"
+   ],
+   "axes": [],
+   "region": "us",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 0,
+    "rel": 1.0
+   }
+  },
+  {
+   "id": "9f2ce83dca0a",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T09:00",
+   "title": "Sierra Mhe Preventative And Corrective Maintenance Services",
+   "source": "SAM.gov · Defense Logistics Agency",
+   "url": "https://sam.gov/workspace/contract/opp/f51de9dde97d47e7af7ee051f7f1ff1c/view",
+   "lang": "en",
+   "summary": "Solicitation · SP451027Q1004 · DEFENSE LOGISTICS AGENCY > DLA DISPOSITION SERVICES · 마감 2027-01-22",
+   "score": 5.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "mro",
+    "log"
+   ],
+   "kw": [],
+   "ents": [
+    "DLA"
+   ],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 6.5,
+    "dh": 1,
+    "rel": 5.0
+   }
+  },
+  {
+   "id": "0b340ee1bcc3",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T09:00",
+   "title": "Boundary Line Maintenance Nimrod-Blue Mountain Lakes",
+   "source": "SAM.gov · Dept Of The Army",
+   "url": "https://sam.gov/workspace/contract/opp/b871265da19e437c8533e1262467c60a/view",
+   "lang": "en",
+   "summary": "Award Notice · W9127S27PA007 · DEPT OF THE ARMY > US ARMY CORPS OF ENGINEERS",
+   "score": 2.5,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "mro"
+   ],
+   "kw": [],
+   "ents": [
+    "미 육군"
+   ],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5.5,
+    "dh": 1,
+    "rel": 2.5
+   }
+  },
+  {
+   "id": "4c9cc7faba61",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T09:00",
+   "title": "Radar Installation Kits, Management, Warehousing, And Delivery Of Parts/Materials Used To Overhaul Multiple Radar Antenna Systems And Fire Control Systems",
+   "source": "SAM.gov · Dept Of The Navy",
+   "url": "https://sam.gov/workspace/contract/opp/9a01513c940c4b3aa971928f04e14ae4/view",
+   "lang": "en",
+   "summary": "Solicitation · N0016427RLL17 · DEPT OF THE NAVY > NAVSEA · 마감 2027-02-01",
+   "score": 4.5,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "parts",
+    "mro"
+   ],
+   "kw": [
+    "MRO"
+   ],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 5,
+    "dh": 1,
+    "rel": 4.5
+   }
+  },
+  {
+   "id": "d7d76b73dfed",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T09:00",
+   "title": "Notice Of Intent - Integrated Heat Treatment And Logistics Support Services",
+   "source": "SAM.gov · Dept Of The Air Force",
+   "url": "https://sam.gov/workspace/contract/opp/6b6f7454f37a4d5d8b6fc4379b1b0d95/view",
+   "lang": "en",
+   "summary": "Presolicitation · FA9101-NOI-IHTLSS · DEPT OF THE AIR FORCE > AIR FORCE MATERIEL COMMAND · 마감 2027-01-04",
+   "score": 2.5,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "log"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 0,
+    "rel": 2.5
    }
   },
   {
