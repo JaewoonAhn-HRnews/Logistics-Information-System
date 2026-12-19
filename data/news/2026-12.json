@@ -2,6 +2,173 @@
  "month": "2026-12",
  "articles": [
   {
+   "id": "bb59bef2aa9c",
+   "date": "2026-12-19",
+   "ts": "2026-12-19T23:13",
+   "title": "Netherlands Explores Domestic Maintenance for Ukrainian F-16 Fleet",
+   "source": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/12/19/netherlands-explores-domestic-maintenance-for-ukrainian-f-16-fleet/",
+   "lang": "en",
+   "summary": "The Netherlands is looking at maintaining Ukraine's donated F-16 fighter jets on Dutch soil with Dutch companies, the defense minister has told parliament, as the aging fleet runs short of spare parts and repair capacity. The post Netherlands Explores Domestic Maintenance for Ukrainian F-16 Fleet appeared first on The Defense Post .",
+   "score": 4.5,
+   "also": [],
+   "origin": "rss",
+   "src": "thedefensepost",
+   "hint": "etc",
+   "q": "",
+   "cats": [
+    "parts",
+    "mro"
+   ],
+   "kw": [
+    "수리부속"
+   ],
+   "ents": [],
+   "axes": [],
+   "region": "eu",
+   "domains": [
+    "wpn",
+    "fcst"
+   ],
+   "kind": "news",
+   "plat": [
+    "air"
+   ],
+   "conf": {
+    "src": "B",
+    "lv": "중간",
+    "r": 5.5,
+    "dh": 4,
+    "rel": 4.5
+   }
+  },
+  {
+   "id": "8e3db43ae52d",
+   "date": "2026-12-19",
+   "ts": "2026-12-19T18:54",
+   "title": "DLA Distribution Susquehanna visit spotlights audit integrity, supply chain modernization, warfighter readiness",
+   "source": "Defense Logistics Agency (DLA) (.mil)",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1DNlJZSmcydnlEUmFLbVBnTFo3SXI3SXBwaFVpcTA0SkdfZmZZSnEwaGQxR3U3ajdQUkhpMEM5VEpycC1IVk5mblcwbTBuaFlzUjN5R2JPV3VUdFpFeW5zYVNic2VFM2VCck5MVmdQZy1hUVBiTEFFbU0yd19nQQ?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 7.0,
+   "also": [],
+   "origin": "rss",
+   "src": "dla",
+   "hint": "us",
+   "q": "",
+   "cats": [
+    "ram",
+    "log"
+   ],
+   "kw": [
+    "가동률·준비태세",
+    "공급망"
+   ],
+   "ents": [
+    "DLA"
+   ],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "lis",
+    "wpn"
+   ],
+   "kind": "policy",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 4.5,
+    "dh": 1,
+    "rel": 7.0
+   }
+  },
+  {
+   "id": "ee0687ce28a7",
+   "date": "2026-12-19",
+   "ts": "2026-12-19T12:30",
+   "title": "The Forge of Readiness: How the 128th Aviation Brigade is Building the Future of Aviation Maintenance",
+   "source": "Line of Departure (.mil)",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcXNLaGNrQ1EzTkVKeEM3a0NjOE5HcWlZbTB3U3dzM0VwSmNrSDNyWjgyVWlZeFV0T3pERGNMZUpRVExCWF9PTV9yZU5keDlmTWt6TG1WaWc5MG1ROWlSRkpyNWJnRENNQ3RrMU0wdXBiR0JjU291dTFLSFhGc3VVQzEyTDJ3dmdOZF9sVlAzX1Q4bXRVTFZyZGhfTkpRQllqRGpIdW12RnFHY3k0U01mRXJGY2Y?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 4.5,
+   "also": [],
+   "origin": "rss",
+   "src": "armymil",
+   "hint": "us",
+   "q": "",
+   "cats": [
+    "ram",
+    "mro"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 2.5,
+    "dh": 2,
+    "rel": 4.5
+   }
+  },
+  {
+   "id": "29e87fd12185",
+   "date": "2026-12-19",
+   "ts": "2026-12-19T11:01",
+   "title": "논산, 국방산업 넘어 항공정비로…육군항공학교와 MRO 거점 구축 맞손",
+   "source": "충청투데이",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8xRzB5M2VSUEx6RTk2SVpENGNSTFIwMEtkZFY4b2Y2QUVEb3hFV0FVSFhsQ1RxOWQtSmZBX0c4aHdBMU5DM2x5RUlJeldHY3gwb0tkQkVxdDE5RF8xWW1UdldGdUlMM0RPNlY3QzZ3?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 5.0,
+   "also": [],
+   "origin": "rss",
+   "src": "kida",
+   "hint": "kr",
+   "q": "",
+   "cats": [
+    "mro"
+   ],
+   "kw": [
+    "MRO"
+   ],
+   "ents": [
+    "육군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 6.0,
+    "dh": 3,
+    "rel": 5.0
+   }
+  },
+  {
    "id": "e98abe357bc7",
    "date": "2026-12-19",
    "ts": "2026-12-19T05:02",
@@ -359,6 +526,16 @@
      "source": "시사앤피플",
      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BcE05NzhhcFFfV251cTVna2w2WXVuTVZwVjFrb0UwTHV2MTMyNl9ob09ZV29SdWV0VzV6Yzg4aF9IY3Z4c3F2R9IBZEFVX3lxTFBUNEJvQlpSWU1jLW80VmJDU1lKQ0g5Z09xTGNIaGhfSkp4STJXYkxSRTFobDUwd3Q4dkh5cHV1RWRqb0Z4ZUp5aVFYTmdGRUQxZE5LYlR6QkRCbHdKZjNRTEJMM3Y?oc=5",
      "title": "[논산시] 육군항공학교, 회전익기 MRO 특화산단 성공 조성 MOU:시사앤피플"
+    },
+    {
+     "source": "데일리한국",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCd09JbVpiR2NaRmM3b29OeG5KcVFaLXBFejFLeWtzR0VYY3VibExNTWFjWktCMzFFa1IwR1UzdHNSd2MwSzRaYXFnVmVZVEU2RFlzMmtDQkhOTnRzeFJpcmhkb3V1NjlYN25HWmNEUdIBc0FVX3lxTE1MNHZQZ1c2WUQ5ejVzc3VUbXVENFpMb0t0QTc4YnFfVWNtOUczX1kwa2pLUEswMXIwU3BYNlFuYlMzdUFrdnNRRmVfRVA3TGV2WmhRWW1zZ29kd3pmZld5dzBIWEJPNjZXUlprLVNDUG9qWjg?oc=5",
+     "title": "[논산소식] 시·육군항공학교, ‘회전익기 MRO 특화산단’ 조성 맞손 외"
+    },
+    {
+     "source": "중도일보",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBEWjBSNW5CYnQzamhmSHlpZk5BMkFjdDhwbGxkTGxxZENRVDJMNG5ZWURjakNyU1Nlc1dqMEc3bFROTUwzR1l6REJXeml3QnpqUE0zNUROVXpKLWpKNkNuUUpHOA?oc=5",
+     "title": "논산시, 육군항공학교와 손잡고 ‘회전익기 MRO 산업’ 날개 편다"
     }
    ],
    "origin": "rss",
@@ -3071,6 +3248,59 @@
     "r": 5,
     "dh": 0,
     "rel": 1.0
+   }
+  },
+  {
+   "id": "69449297d461",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T09:00",
+   "title": "미 육군, AI 기반 신형 탄약 추적체계(TACTMIS) 4개월 만에 가동",
+   "source": "Defense One · 뉴스레터 제84호",
+   "url": "https://www.defenseone.com/technology/2026/12/armys-new-munitions-tracker-uses-ai-forecast-usage-solve-problems/417852/",
+   "lang": "ko",
+   "summary": "미 육군이 20년간 써온 탄약 관리 체계(TAMIS)를 대체하기 위해 4월 Appian과 계약을 맺고 불과 4개월 만인 8월 신형 시스템 TACTMIS를 가동했다. 기존 업체가 5년이 걸린다고 본 것과 대비되며, 소프트웨어에 '전투 중 변환(Transformation-in-Contact)' 철학을 적용해 핵심 기능부터 배포하고 현장 피드백으로 고도화하는 애자일 방식을 입증했다. 재고 파악을 넘어 과거 데이터 기반 소요 산출, 현재 소모량 기반 추세 예측, 부대별 직접 탄약 청구 기능을 코딩 지식이 필요 없는 로우코드·노코드 플랫폼으로 통합했고, 내장 AI 어시스턴트가 기존 채팅과 해결 사례를 학습해 부대의 질의와 문제 해결을 실시간 지원한다. 8월 부대 계층 구조 입력과 권한 부여, 9월 탄약 청구, 10월 실제 소모량과 계획치 비교 기능을 순차 도입했으며, 파병 부대의 탄약 관리 권한을 중부사령부 등 작전 지역 사령부로 유연하게 이관하는 기능을 추가 개발할 예정이다.",
+   "score": 9.5,
+   "also": [],
+   "origin": "nl",
+   "src": "nlarchive",
+   "hint": "us",
+   "q": "nl:84",
+   "cats": [
+    "sys",
+    "ai",
+    "parts",
+    "log",
+    "policy",
+    "ind"
+   ],
+   "kw": [
+    "AI",
+    "재고관리"
+   ],
+   "ents": [
+    "육군",
+    "미 육군"
+   ],
+   "axes": [
+    "parts"
+   ],
+   "region": "us",
+   "domains": [
+    "fcst",
+    "lis"
+   ],
+   "kind": "contract",
+   "plat": [
+    "missile"
+   ],
+   "orig_title": "Army's new munitions tracker uses AI to forecast usage, solve problems",
+   "nl": 84,
+   "conf": {
+    "src": "B",
+    "lv": "높음",
+    "r": 3.0,
+    "dh": 2,
+    "rel": 9.5
    }
   },
   {
