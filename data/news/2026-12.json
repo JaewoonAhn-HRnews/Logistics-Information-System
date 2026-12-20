@@ -2,6 +2,81 @@
  "month": "2026-12",
  "articles": [
   {
+   "id": "0a945c77e21a",
+   "date": "2026-12-20",
+   "ts": "2026-12-20T09:00",
+   "title": "[조달계획] 아름수리아파트 중문설치(주-집-2)",
+   "source": "국방전자조달(D2B) · 특수전사령부",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 특수전사령부 · 구매 · 수의계약 · 발주예정 2026.12 · 조달판단완료 · 판단번호 56908",
+   "score": 0.0,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "kr",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 0,
+    "rel": 0.0
+   }
+  },
+  {
+   "id": "dbf61f0a8875",
+   "date": "2026-12-19",
+   "ts": "2026-12-19T23:40",
+   "title": "Readiness Rates for Key Air Force Fleets Dropped 14 Percent in Last Decade: Report",
+   "source": "Air & Space Forces Magazine",
+   "url": "https://www.airandspaceforces.com/readiness-rates-key-air-force-fleets-down-14-percent/",
+   "lang": "en",
+   "summary": "The Air Force’s aircraft readiness rates declined considerably over the last decade, government auditors said in a new report, once again raising concerns over the military’s ability to keep critical planes maintained and ready. The post Readiness Rates for Key Air Force Fleets Dropped 14 Percent in Last Decade: Report appeared first on Air & Space Forces Magazine .",
+   "score": 5.0,
+   "also": [],
+   "origin": "rss",
+   "src": "airforcesmag",
+   "hint": "us",
+   "q": "",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "policy",
+   "plat": [
+    "air"
+   ],
+   "conf": {
+    "src": "B",
+    "lv": "중간",
+    "r": 3.5,
+    "dh": 2,
+    "rel": 5.0
+   }
+  },
+  {
    "id": "bb59bef2aa9c",
    "date": "2026-12-19",
    "ts": "2026-12-19T23:13",
@@ -40,6 +115,49 @@
     "r": 5.5,
     "dh": 4,
     "rel": 4.5
+   }
+  },
+  {
+   "id": "b5615c5fa134",
+   "date": "2026-12-19",
+   "ts": "2026-12-19T22:35",
+   "title": "The 151A Aviation Maintenance Technician Evolution: Enabling Readiness for the Future Fight",
+   "source": "Line of Departure (.mil)",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdl9STnNTblVFUm11NFM0OTAwZkJHWVpTeHBXb2k2Ri1zN2xWZmJpTDMxV2Jha05WNGNLWk51NTFPSDVfNk50VWc3Q1pySGoyUXM2YXlXd1AzWFBwN2xnSXZaclpYVXdJVktjV3QxTGZoanE2M25GenRpMnlWQi1lUHhNRW40UklDU3Azbjhwdzh5d3JKT3pPbkdkWnV0eGN2SERTdlNsZWpKN1V5bWFXTmJGMUNldFJQODJ5R09PYXBJMUY0V3NlTjRpZnFDcEx5RVdYMmltMzdwUQ?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 6.0,
+   "also": [],
+   "origin": "rss",
+   "src": "armymil",
+   "hint": "us",
+   "q": "",
+   "cats": [
+    "ram",
+    "mro"
+   ],
+   "kw": [
+    "가동률·준비태세",
+    "정비인력"
+   ],
+   "ents": [],
+   "axes": [
+    "ram",
+    "manpower"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 2.5,
+    "dh": 2,
+    "rel": 6.0
    }
   },
   {
