@@ -22,8 +22,8 @@
   "-1005630327823": "Logistics Information System"
  },
  "last": {
-  "at": "2026-12-21 09:49",
-  "msg": "텔레그램: 2026-12-20 요약 1곳 전송",
+  "at": "2026-12-22 03:19",
+  "msg": "텔레그램: 2026-12-21 요약 0곳 전송 (send_err 확인)",
   "token": true
  },
  "diag": {
@@ -33,9 +33,9 @@
   "webhook": false
  },
  "send_err": {
-  "chat": "-1005615531825",
+  "chat": "-1005630327823",
   "src": "secret",
-  "err": "{\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: chat not found\"}"
+  "err": "{\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: can't parse entities: Unclosed start tag \\\"a\\\" at byte offset 4989\"}"
  },
  "bad_chats": {
   "-1005615531825": "2026-12-06 18:04"
