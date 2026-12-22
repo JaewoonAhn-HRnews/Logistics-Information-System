@@ -2715,16 +2715,16 @@
      "d": 8
     },
     {
-     "k": "lis",
-     "now": 12,
-     "prev": 8,
-     "d": 4
-    },
-    {
      "k": "fcst",
      "now": 12,
      "prev": 15,
      "d": -3
+    },
+    {
+     "k": "lis",
+     "now": 12,
+     "prev": 8,
+     "d": 4
     }
    ],
    "kinds": [
@@ -9570,113 +9570,102 @@
   }
  },
  "2026-W52": {
-  "core": "준비태세 위기, AI·공급망·MRO 대응 가속",
+  "core": "준비태세 위기 속 AI 공급망·MRO 확대 가속",
   "themes": [
    {
     "no": 1,
-    "cat": "공급망·AI",
-    "head": "DLA·DARPA 공급망 AI",
+    "cat": "산업·MRO",
+    "head": "국내 방산 MRO 시장 확대",
     "points": [
-     "DLA, AI·파트너십을 준비태세 핵심으로 강조",
-     "DARPA 다층 공급망 AI 지도화",
-     "DLA 산업계 파트너십 강화"
+     "삼현 46억 레이저대공무기 부품계약",
+     "삼성중공업 전투함 MRO 사업 강화",
+     "K조선 미 해군 정비시장 공략"
     ],
-    "icon": "network",
+    "icon": "ship",
     "refs": [
      1,
-     4,
-     9,
-     16
+     8,
+     16,
+     22
     ],
     "ids": [
-     "218a8d0dc464",
-     "17d9430ef478",
-     "094bd8cfa733",
-     "06602bd789bf"
+     "c6de85b6cf0b",
+     "9f2dab051fa4",
+     "a56384990b7d",
+     "b7b3833a0cdb"
     ],
     "arch": {
      "l": [
       {
-       "d": "2025-09-30",
-       "t": "DARPA 관계자, AI의 새로운 보안 취약점 경고",
-       "s": "MeriTalk",
-       "u": "https://www.meritalk.com/articles/darpa-official-highlights-ai-security-gaps/",
-       "nl": 21,
-       "id": null,
+       "d": "2026-10-13",
+       "t": "방사청 방위력개선비 22.7조 추진",
+       "s": "파이낸셜뉴스",
+       "u": "https://www.fnnews.com/news/202610130855078553",
+       "nl": null,
+       "id": "29b5a49705c8",
        "k": [
-        "DARPA"
+        "방위사업청"
        ]
       },
       {
-       "d": "2026-09-14",
-       "t": "미 국방병참지원국(DLA), 'AI 디지털 직원' 185~190개 봇 운영 — 우크라이나·이란전 교훈 반영",
-       "s": "Government Executive",
-       "u": "https://www.govexec.com/technology/2026/09/digital-employees-are-coming-defense-logistics-agency/415963/",
-       "nl": 71,
-       "id": null,
+       "d": "2026-12-04",
+       "t": "무기체계 반도체 국산화 제도 정비",
+       "s": "지디넷코리아",
+       "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OM3ZmTkdTVjhKX1NNRTFncDBkZVFVamEyRG1GOC1WMXl4cjExMWxjVGxXejI1WVFwTmFMUFh1ZFJqZHkyQS0wYUhndUs5UDRQVkcwUjB3?oc=5",
+       "nl": null,
+       "id": "7d82750a660d",
        "k": [
-        "DLA"
+        "방위사업청"
        ]
       },
       {
-       "d": "2026-10-21",
-       "t": "미 국방부, AI 기반 군수망 혁신을 위한 전군 데이터 통합 추진",
-       "s": "MeriTalk",
-       "u": "https://www.meritalk.com/articles/dod-officials-detail-push-to-make-data-ready-for-mission-ai/",
-       "nl": 76,
-       "id": null,
+       "d": "2026-12-10",
+       "t": "방사청 군수지원 발전방안 논의",
+       "s": "불탑뉴스",
+       "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IZVc5eThHZllvRXZGWTIzNmszakhTMldDNGhGSnZ5YkgwN0hBdzBUaXhIRG9YYkd1dkE0ek11bjZ0RnRUY3YwMEoycnpjdEk3RF9EWEpQRl8wVTB0c2c?oc=5",
+       "nl": null,
+       "id": "3b7533f9fd22",
        "k": [
-        "DLA"
+        "방위사업청"
        ]
       },
       {
-       "d": "2026-12-09",
-       "t": "GenAI.mil에 Gemini 도입 1년 — 활성 사용자 170만 명, 누적 질의 3억 건",
-       "s": "Google Cloud Blog",
-       "u": "https://cloud.google.com/blog/topics/public-sector/one-year-of-gemini-on-genaimil",
-       "nl": 83,
-       "id": null,
+       "d": "2026-12-11",
+       "t": "방사청장 공급망 조기경보체계 완비 천명",
+       "s": "뉴스로드",
+       "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tSWtSWFBJNXhSblVsOFFycXpZaGpVWFQ4dTEyamtYcXE0UmIxdFo3OHgxVkVaN2U2RGs3TXBwRlpnbkRZM2xxWWlhUEpsMUFOZ0p5T1VLZzBXWWVjcGtrWnlmVUdJZUhNVTJ5NdIBb0FVX3lxTE5PcDBWT0ktdUNSelRMRUJSY21EV0E5SFJBYUppZ3dfLXhPTjNoUVBNUUs2V0ZXMV8yc0hJY3o4QWN3R1liVV9mU2kwdkIwZFdLY2NGb1o4eWsyT3Y2SlViMHJCc0ltTzZsS19HNVJHOA?oc=5",
+       "nl": null,
+       "id": "959618f9c91a",
        "k": [
-        "DLA"
-       ]
-      },
-      {
-       "d": "2026-12-14",
-       "t": "NASA·DLA 관계자, 양자·AI 투자에 '임무 우선' 원칙과 사전 검증 강조",
-       "s": "MeriTalk",
-       "u": "https://www.meritalk.com/articles/nasa-dla-officials-urge-mission-first-approach-to-quantum-ai-investments/",
-       "nl": 84,
-       "id": null,
-       "k": [
-        "DLA"
+        "방위사업청"
        ]
       }
      ],
-     "n": 45,
-     "since": "2025-06-12",
+     "n": 4,
+     "since": "2026-10-13",
      "terms": [
-      "DLA",
-      "DARPA"
+      "방위사업청",
+      "미 해군"
      ]
     },
-    "tr": "보안 경고·도입 확산에서 다층 공급망 AI 지도화로 확장",
-    "im": "군수통합정보체계 데이터 통합과 사전 검증을 선행해 수리부속 공급망 가시화 추진",
-    "ah": "373fedc6db"
+    "tr": "정책·제도 정비에서 민간 MRO 수주·해외 진출로 확장",
+    "im": "민간 MRO 정비이력을 국방군수통합정보체계에 연계해 수리부속 수요예측 고도화",
+    "ah": "44fa9e12ad"
    },
    {
     "no": 2,
-    "cat": "가동률",
-    "head": "항공기 가동률 위기",
+    "cat": "준비태세",
+    "head": "항공기 가동률 격차",
     "points": [
-     "F-22 가동률 목표 75%, 실적 32% 미만",
-     "MQ-9, 10년 연속 F-22·F-35 상회",
-     "영국, 2006년 F-35 정비시설 구상"
+     "F-22 목표 75%, 실적 32% 미만",
+     "MQ-9 10년 연속 F-22·F-35 상회",
+     "영국 F-35 정비시설 입지 검토"
     ],
     "icon": "plane",
     "refs": [
-     7,
-     8,
-     12
+     10,
+     11,
+     15
     ],
     "ids": [
      "90691723123a",
@@ -9753,52 +9742,114 @@
       "미 공군"
      ]
     },
-    "tr": "신규 무인기 도입 성과에서 기존 기체 가동률 실적 직시로",
-    "im": "신규 무기 도입 때 가동률 실적에 기반한 수리부속·정비인력 소요 예측 병행",
-    "ah": "846470f642"
+    "tr": "도입·실증 성과에서 가동률·정비기반 점검으로 이동",
+    "im": "신규 전력은 도입 시점부터 가동률·고장 데이터를 축적해 정비인력·부품 소요 예측",
+    "ah": "2f00524c26"
    },
    {
     "no": 3,
-    "cat": "정비산업",
-    "head": "K-MRO 시장 확대",
+    "cat": "공급망·AI",
+    "head": "AI 기반 공급망 가시화",
     "points": [
-     "삼성중공업, 전투함 MRO 강화",
-     "K조선, 미 해군 정비시장 공략",
-     "논산, 회전익기 MRO 육성 구상"
+     "DARPA 공급망 AI 지도화(500만 달러)",
+     "DLA 'AI·파트너십이 준비태세 핵심'",
+     "DLA 산업계 파트너십 강화"
     ],
-    "icon": "ship",
+    "icon": "network",
     "refs": [
-     5,
-     13,
-     18
+     2,
+     7,
+     12,
+     20
     ],
     "ids": [
-     "9f2dab051fa4",
-     "a56384990b7d",
-     "b7b3833a0cdb"
+     "218a8d0dc464",
+     "17d9430ef478",
+     "094bd8cfa733",
+     "06602bd789bf"
     ],
     "arch": {
-     "l": [],
-     "n": 0,
-     "since": null,
+     "l": [
+      {
+       "d": "2025-09-30",
+       "t": "DARPA 관계자, AI의 새로운 보안 취약점 경고",
+       "s": "MeriTalk",
+       "u": "https://www.meritalk.com/articles/darpa-official-highlights-ai-security-gaps/",
+       "nl": 21,
+       "id": null,
+       "k": [
+        "DARPA"
+       ]
+      },
+      {
+       "d": "2026-09-14",
+       "t": "미 국방병참지원국(DLA), 'AI 디지털 직원' 185~190개 봇 운영 — 우크라이나·이란전 교훈 반영",
+       "s": "Government Executive",
+       "u": "https://www.govexec.com/technology/2026/09/digital-employees-are-coming-defense-logistics-agency/415963/",
+       "nl": 71,
+       "id": null,
+       "k": [
+        "DLA"
+       ]
+      },
+      {
+       "d": "2026-10-21",
+       "t": "미 국방부, AI 기반 군수망 혁신을 위한 전군 데이터 통합 추진",
+       "s": "MeriTalk",
+       "u": "https://www.meritalk.com/articles/dod-officials-detail-push-to-make-data-ready-for-mission-ai/",
+       "nl": 76,
+       "id": null,
+       "k": [
+        "DLA"
+       ]
+      },
+      {
+       "d": "2026-12-09",
+       "t": "GenAI.mil에 Gemini 도입 1년 — 활성 사용자 170만 명, 누적 질의 3억 건",
+       "s": "Google Cloud Blog",
+       "u": "https://cloud.google.com/blog/topics/public-sector/one-year-of-gemini-on-genaimil",
+       "nl": 83,
+       "id": null,
+       "k": [
+        "DLA"
+       ]
+      },
+      {
+       "d": "2026-12-14",
+       "t": "NASA·DLA 관계자, 양자·AI 투자에 '임무 우선' 원칙과 사전 검증 강조",
+       "s": "MeriTalk",
+       "u": "https://www.meritalk.com/articles/nasa-dla-officials-urge-mission-first-approach-to-quantum-ai-investments/",
+       "nl": 84,
+       "id": null,
+       "k": [
+        "DLA"
+       ]
+      }
+     ],
+     "n": 45,
+     "since": "2025-06-12",
      "terms": [
-      "미 해군"
+      "DLA",
+      "DARPA"
      ]
-    }
+    },
+    "tr": "AI 도구 확산·데이터 통합에서 공급망 가시화 투자로 구체화",
+    "im": "국방군수통합정보체계 데이터 통합 위에 AI 공급망 지도화와 사전 검증 적용",
+    "ah": "c14bf19d40"
    },
    {
     "no": 4,
-    "cat": "위기·정책",
-    "head": "탄약 고갈·방산기반 경고",
+    "cat": "방산기반",
+    "head": "탄약·방산기반 취약 경고",
     "points": [
-     "탄약 비축 '위험할 정도 고갈'",
-     "방산 기반 회복에 '몇 년' 소요",
+     "탄약 비축 '위험할 정도로 고갈'",
+     "기반 복구 '몇 달 아닌 몇 년'",
      "2030 유럽·러시아 전면전 위험 분석"
     ],
-    "icon": "shield",
+    "icon": "tank",
     "refs": [
-     3,
-     10
+     4,
+     13
     ],
     "ids": [
      "eda60ea86f91",
@@ -9813,21 +9864,105 @@
    },
    {
     "no": 5,
-    "cat": "AI·정보화",
-    "head": "국방 AI 조달 전환",
+    "cat": "부품·국산화",
+    "head": "부품 국산화·현장 수리",
     "points": [
-     "2027 AI 조달, 시연→야전 지속지원",
-     "육군본부 정보화참모부 기술교류회",
-     "협회 국방분과 위원 참석"
+     "방사청 부품국산화 연구기관 모집",
+     "신청 마감 2027년 2월 2일",
+     "DISCMAM 현장수리·예비부품 검증"
+    ],
+    "icon": "parts",
+    "refs": [
+     5,
+     6,
+     21
+    ],
+    "ids": [
+     "9126785f9070",
+     "de8cbc7909be",
+     "8797d96cff4e"
+    ],
+    "arch": {
+     "l": [
+      {
+       "d": "2026-10-13",
+       "t": "방사청 방위력개선비 22.7조 추진",
+       "s": "파이낸셜뉴스",
+       "u": "https://www.fnnews.com/news/202610130855078553",
+       "nl": null,
+       "id": "29b5a49705c8",
+       "k": [
+        "방위사업청"
+       ]
+      },
+      {
+       "d": "2026-12-04",
+       "t": "무기체계 반도체 국산화 제도 정비",
+       "s": "지디넷코리아",
+       "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OM3ZmTkdTVjhKX1NNRTFncDBkZVFVamEyRG1GOC1WMXl4cjExMWxjVGxXejI1WVFwTmFMUFh1ZFJqZHkyQS0wYUhndUs5UDRQVkcwUjB3?oc=5",
+       "nl": null,
+       "id": "7d82750a660d",
+       "k": [
+        "방위사업청"
+       ]
+      },
+      {
+       "d": "2026-12-10",
+       "t": "방사청 군수지원 발전방안 논의",
+       "s": "불탑뉴스",
+       "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IZVc5eThHZllvRXZGWTIzNmszakhTMldDNGhGSnZ5YkgwN0hBdzBUaXhIRG9YYkd1dkE0ek11bjZ0RnRUY3YwMEoycnpjdEk3RF9EWEpQRl8wVTB0c2c?oc=5",
+       "nl": null,
+       "id": "3b7533f9fd22",
+       "k": [
+        "방위사업청"
+       ]
+      },
+      {
+       "d": "2026-12-11",
+       "t": "방사청장 공급망 조기경보체계 완비 천명",
+       "s": "뉴스로드",
+       "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tSWtSWFBJNXhSblVsOFFycXpZaGpVWFQ4dTEyamtYcXE0UmIxdFo3OHgxVkVaN2U2RGs3TXBwRlpnbkRZM2xxWWlhUEpsMUFOZ0p5T1VLZzBXWWVjcGtrWnlmVUdJZUhNVTJ5NdIBb0FVX3lxTE5PcDBWT0ktdUNSelRMRUJSY21EV0E5SFJBYUppZ3dfLXhPTjNoUVBNUUs2V0ZXMV8yc0hJY3o4QWN3R1liVV9mU2kwdkIwZFdLY2NGb1o4eWsyT3Y2SlViMHJCc0ltTzZsS19HNVJHOA?oc=5",
+       "nl": null,
+       "id": "959618f9c91a",
+       "k": [
+        "방위사업청"
+       ]
+      }
+     ],
+     "n": 4,
+     "since": "2026-10-13",
+     "terms": [
+      "방위사업청",
+      "수리부속"
+     ]
+    },
+    "tr": "반도체 국산화 제도 정비에서 연구기관 모집·현장수리 검증으로",
+    "im": "국산화 수리부속은 현장 검증 결과를 신뢰도 자료로 환류해 조달 위험 완화",
+    "ah": "244fc65414"
+   },
+   {
+    "no": 6,
+    "cat": "AI·정보화",
+    "head": "AI 지속지원·준비태세 관리",
+    "points": [
+     "2027 국방 AI 조달, 시연→야전 지속지원",
+     "육군 준비태세 평가 프로그램 ARAP",
+     "육군 정보화참모부 기술교류회"
     ],
     "icon": "data",
     "refs": [
-     11,
-     14
+     3,
+     9,
+     14,
+     17,
+     19
     ],
     "ids": [
+     "32910f7643c1",
+     "23c45a42669b",
      "776fe052292f",
-     "ecdb488a046c"
+     "ecdb488a046c",
+     "c76cb327398f"
     ],
     "arch": {
      "l": [],
@@ -9838,225 +9973,222 @@
       "국방 AI"
      ]
     }
-   },
-   {
-    "no": 6,
-    "cat": "준비태세",
-    "head": "육군 준비태세 관리",
-    "points": [
-     "ARAP, 육군 준비태세 평가 프로그램",
-     "ARL 첫 과학기술 심포지엄 개최",
-     "Fort Buchanan 인프라 개선"
-    ],
-    "icon": "chart",
-    "refs": [
-     2,
-     6,
-     15
-    ],
-    "ids": [
-     "32910f7643c1",
-     "23c45a42669b",
-     "c76cb327398f"
-    ],
-    "arch": {
-     "l": [],
-     "n": 0,
-     "since": null,
-     "terms": []
-    }
    }
   ],
   "recs": [
    {
-    "t": "공급망 AI 가시화",
-    "d": "수리부속 다층 공급망의 AI 가시화 검토"
-   },
-   {
     "t": "가동률 격차 관리",
-    "d": "목표 대비 실적 격차 원인을 신뢰도 예측에 반영"
+    "d": "목표 대비 가동률 격차 상시 점검 체계화"
    },
    {
-    "t": "MRO 인력 수요 예측",
-    "d": "MRO 시장 확대에 따른 정비인력 수요 점검"
+    "t": "수리부속 예측 강화",
+    "d": "공급망 가시화·국산화 연계 수급 예측"
+   },
+   {
+    "t": "정비인력 수요예측",
+    "d": "MRO 확대 대비 인력 수요 모델화"
    }
   ],
-  "h": "5f5f8f2591",
-  "at": "2026-12-22 11:57",
-  "n": 18,
+  "h": "36b02d8afe",
+  "at": "2026-12-23 01:14",
+  "n": 22,
   "v2": {
-   "tag": "AI 공급망 가시화 × 가동률 위기",
+   "tag": "MRO 확대 × 준비태세·공급망 AI",
    "groups": [
     {
      "g": 1,
-     "title": "공급망 AI 전환",
-     "sub": "DLA·DARPA 공급망 AI",
+     "title": "산업·MRO",
+     "sub": "방산 MRO 시장 확대",
      "items": [
-      {
-       "n": 2,
-       "h": "DARPA, 공급망 AI 지도화",
-       "d": "Altana 플랫폼 도입, 500만 달러 계약",
-       "id": "17d9430ef478"
-      },
-      {
-       "n": 1,
-       "h": "DLA, AI·파트너십 강조",
-       "d": "전투원 준비태세의 핵심으로 제시",
-       "id": "218a8d0dc464"
-      },
       {
        "n": 3,
-       "h": "DLA, 산업계 협력 강화",
-       "d": "군 즉응태세 제고 목적",
-       "id": "094bd8cfa733"
-      },
-      {
-       "n": 4,
-       "h": "DLA 공급망 심포지엄 폐막",
-       "d": "심포지엄·전시회 마지막 날 소개",
-       "id": "06602bd789bf"
-      }
-     ]
-    },
-    {
-     "g": 2,
-     "title": "항공기 가동률 위기",
-     "sub": "F-22 목표 75%, 실제 32% 미만",
-     "items": [
-      {
-       "n": 5,
-       "h": "F-22 가동률 목표 미달",
-       "d": "목표 75% 대비 32%에도 못 미침",
-       "id": "90691723123a"
-      },
-      {
-       "n": 6,
-       "h": "MQ-9, 10년 연속 우위",
-       "d": "F-22·F-35보다 높은 준비태세",
-       "id": "e9162f75ccd8"
-      },
-      {
-       "n": 7,
-       "h": "F-35 정비허브 영국 구상",
-       "d": "2006년 RAF 로시머스 정비시설 계획",
-       "id": "3efe7c8d63c1"
-      }
-     ]
-    },
-    {
-     "g": 3,
-     "title": "K-MRO 시장 확대",
-     "sub": "조선·회전익 MRO 공략",
-     "items": [
-      {
-       "n": 9,
        "h": "K조선, 美 해군 정비시장 공략",
-       "d": "신조 이후 새 먹거리로 MRO 부상",
+       "d": "신조 이후 먹거리로 MRO 부상",
        "id": "a56384990b7d"
       },
       {
-       "n": 8,
-       "h": "삼성중공업 전투함 MRO 주력",
+       "n": 2,
+       "h": "삼성중공업, 전투함 MRO 강화",
        "d": "방산 후발주자의 MRO 사업 확대",
        "id": "9f2dab051fa4"
       },
       {
-       "n": 10,
-       "h": "논산, 회전익 MRO 승부수",
+       "n": 1,
+       "h": "삼현, 레이저대공 부품 계약",
+       "d": "46억원 공급계약 계기로 MRO 확대",
+       "id": "c6de85b6cf0b"
+      },
+      {
+       "n": 4,
+       "h": "논산, 회전익기 MRO 승부수",
        "d": "육군항공학교 협력 '헌츠빌' 구상",
        "id": "b7b3833a0cdb"
       }
      ]
     },
     {
-     "g": 4,
-     "title": "탄약 고갈·방산기반 경고",
-     "sub": "의회 지연, 준비태세 경고",
+     "g": 2,
+     "title": "항공기 가동률",
+     "sub": "가동률 목표와 실적 격차",
      "items": [
       {
+       "n": 5,
+       "h": "F-22 가동률 목표 75% 미달",
+       "d": "실제 가동률 32%에도 못 미침",
+       "id": "90691723123a"
+      },
+      {
+       "n": 6,
+       "h": "MQ-9, 10년 연속 가동 우위",
+       "d": "F-22·F-35보다 높은 준비태세",
+       "id": "e9162f75ccd8"
+      },
+      {
+       "n": 7,
+       "h": "영국 F-35 정비거점 구상",
+       "d": "2006년 로시머스 설치 검토",
+       "id": "3efe7c8d63c1"
+      }
+     ]
+    },
+    {
+     "g": 3,
+     "title": "AI 공급망",
+     "sub": "AI 기반 공급망 가시화",
+     "items": [
+      {
+       "n": 9,
+       "h": "DARPA, 공급망 AI 지도화",
+       "d": "Altana 플랫폼 도입, 500만 달러 계약",
+       "id": "17d9430ef478"
+      },
+      {
+       "n": 8,
+       "h": "DLA, AI·파트너십 강조",
+       "d": "전투원 준비태세의 핵심 요소로 제시",
+       "id": "218a8d0dc464"
+      },
+      {
+       "n": 10,
+       "h": "DLA, 산업계 협력 강화",
+       "d": "군 즉응태세 제고 목적",
+       "id": "094bd8cfa733"
+      },
+      {
        "n": 11,
-       "h": "Harrigan, 의회 지연 경고",
-       "d": "탄약 비축 고갈, 방산기반 복구 수년 소요",
+       "h": "DLA 공급망 심포지엄 폐막",
+       "d": "연합 심포지엄·전시회 마지막 날 소개",
+       "id": "06602bd789bf"
+      }
+     ]
+    },
+    {
+     "g": 4,
+     "title": "방산기반 취약",
+     "sub": "탄약 고갈·전면전 위험",
+     "items": [
+      {
+       "n": 12,
+       "h": "탄약 비축 '위험 수준 고갈'",
+       "d": "의회의 준비태세 시정 시간 부족 경고",
        "id": "eda60ea86f91"
       },
       {
-       "n": 12,
+       "n": 13,
        "h": "2030 유럽·러시아 취약성",
-       "d": "준비태세·전략적 취약성, 전면전 위험",
+       "d": "준비태세·전면전 위험 분석",
        "id": "66f0d0898715"
       }
      ]
     },
     {
      "g": 5,
-     "title": "국방 AI 조달 전환",
-     "sub": "시연에서 야전 지속지원으로",
+     "title": "부품 국산화",
+     "sub": "국산화 지원·현장 수리",
      "items": [
       {
-       "n": 13,
-       "h": "AI 조달, 시연→야전 지속지원",
-       "d": "2027년 시연보다 야전 지속지원 중시 전망",
-       "id": "776fe052292f"
+       "n": 14,
+       "h": "방사청, 부품국산화 기관 모집",
+       "d": "2027년 2월 2일까지 신청 접수",
+       "id": "9126785f9070"
       },
       {
-       "n": 14,
-       "h": "육군 정보화참모부 기술교류회",
-       "d": "협회 국방분과·육군본부 기념촬영",
-       "id": "ecdb488a046c"
+       "n": 15,
+       "h": "DISCMAM, 현장 수리 검증",
+       "d": "현장 수리·예비부품 방식 유효성 검증",
+       "id": "de8cbc7909be"
+      },
+      {
+       "n": 16,
+       "h": "국산화 주역 기능한국인 선정",
+       "d": "PCB 도금장비·정전척·RF부품 기여",
+       "id": "8797d96cff4e"
       }
      ]
     },
     {
      "g": 6,
-     "title": "육군 준비태세 관리",
-     "sub": "평가·연구·인프라 기반 강화",
+     "title": "AI·준비태세",
+     "sub": "시연에서 야전 지속지원으로",
      "items": [
       {
-       "n": 15,
-       "h": "육군 준비태세 평가 ARAP",
+       "n": 19,
+       "h": "국방 AI, 시연→야전 지속지원",
+       "d": "2027년 조달 무게 이동 전망",
+       "id": "776fe052292f"
+      },
+      {
+       "n": 17,
+       "h": "미 육군 ARAP 준비태세 평가",
        "d": "전투준비센터 제공 평가 프로그램",
        "id": "32910f7643c1"
       },
       {
-       "n": 16,
+       "n": 18,
        "h": "ARL 첫 과학기술 심포지엄",
-       "d": "협력·전략 비전, 준비태세 핵심",
+       "d": "협력·전략 비전, 육군 준비태세 핵심",
        "id": "23c45a42669b"
       },
       {
-       "n": 17,
-       "h": "Buchanan 인프라 개선",
-       "d": "인프라 개선을 통한 준비태세 강화",
+       "n": 21,
+       "h": "Fort Buchanan 인프라 개선",
+       "d": "인프라 개선으로 준비태세 강화",
        "id": "c76cb327398f"
+      },
+      {
+       "n": 20,
+       "h": "제6차 기술교류회 개최",
+       "d": "국방분과 위원·육군 정보화참모부 기념촬영",
+       "id": "ecdb488a046c"
       }
      ]
     }
    ],
    "imps": [
     {
-     "t": "공급망 가시성 확보",
-     "d": "다층 공급망 AI 지도화를 수리부속 예측에 접목"
+     "t": "가동률 예측 고도화",
+     "d": "목표-실적 격차 대비 신뢰도 예측 강화"
     },
     {
-     "t": "가동률 격차 관리",
-     "d": "목표·실적 괴리 추적, 신뢰도 지표화"
+     "t": "공급망 가시화",
+     "d": "다층 공급망 AI 지도화 사례 벤치마킹"
     },
     {
-     "t": "AI 지속지원 체계",
-     "d": "시연 넘어 야전 운용·지속지원 설계"
+     "t": "수리부속 국산화",
+     "d": "부품국산화·현장 수리 방식 연계 검토"
     },
     {
-     "t": "MRO 역량 연계",
-     "d": "K-MRO 확대에 맞춘 정비인력 수요 예측"
+     "t": "정비인력 예측",
+     "d": "MRO 시장 확대 대비 정비인력 수급 예측"
     }
    ],
-   "h": "6b4ed2c867",
-   "at": "2026-12-22 11:57"
+   "h": "8ce8828e4d",
+   "at": "2026-12-23 01:15"
   },
   "reg": {
    "us": {
-    "n": 17,
-    "d": -60,
+    "n": 23,
+    "d": -54,
     "top": [
      "218a8d0dc464",
      "32910f7643c1",
@@ -10065,21 +10197,22 @@
     ]
    },
    "eu": {
-    "n": 2,
-    "d": -2,
+    "n": 3,
+    "d": -1,
     "top": [
+     "de8cbc7909be",
      "66f0d0898715",
      "3efe7c8d63c1"
     ]
    },
    "kr": {
-    "n": 5,
-    "d": -51,
+    "n": 7,
+    "d": -49,
     "top": [
+     "c6de85b6cf0b",
+     "9126785f9070",
      "9f2dab051fa4",
-     "a56384990b7d",
-     "ecdb488a046c",
-     "8797d96cff4e"
+     "a56384990b7d"
     ]
    },
    "etc": {
@@ -10093,28 +10226,28 @@
   "cmp": {
    "prev": "2026-W51",
    "prev_label": "2026년 51주차(12.14~12.20)",
-   "n": 25,
+   "n": 34,
    "pn": 143,
-   "d": -118,
-   "pct": -83,
+   "d": -109,
+   "pct": -76,
    "regions": [
     {
      "k": "us",
-     "now": 17,
+     "now": 23,
      "prev": 77,
-     "d": -60
+     "d": -54
     },
     {
      "k": "kr",
-     "now": 5,
+     "now": 7,
      "prev": 56,
-     "d": -51
+     "d": -49
     },
     {
      "k": "eu",
-     "now": 2,
+     "now": 3,
      "prev": 4,
-     "d": -2
+     "d": -1
     },
     {
      "k": "etc",
@@ -10126,15 +10259,15 @@
    "domains": [
     {
      "k": "wpn",
-     "now": 17,
+     "now": 22,
      "prev": 101,
-     "d": -84
+     "d": -79
     },
     {
      "k": "fcst",
-     "now": 4,
+     "now": 7,
      "prev": 18,
-     "d": -14
+     "d": -11
     },
     {
      "k": "lis",
@@ -10146,15 +10279,15 @@
    "kinds": [
     {
      "k": "news",
-     "now": 17,
+     "now": 19,
      "prev": 42,
-     "d": -25
+     "d": -23
     },
     {
      "k": "contract",
-     "now": 8,
+     "now": 15,
      "prev": 90,
-     "d": -82
+     "d": -75
     },
     {
      "k": "policy",
@@ -10170,11 +10303,11 @@
    "down_kw": [
     [
      "가동률·준비태세",
-     22
+     20
     ],
     [
      "MRO",
-     15
+     14
     ],
     [
      "창정비",
@@ -10217,44 +10350,48 @@
    ]
   },
   "flow": {
-   "h": "b18830fa59",
-   "ov": "이번 주는 DLA·DARPA 등 미국 기관이 AI를 공급망 가시성과 준비태세 개선의 핵심 수단으로 제시했다. 한국에서는 조선·회전익기 MRO 산업화 기사가 늘었다. 지난주 예측정비 중심 논의에서 공급망 매핑과 현장 유지지원 쪽으로 무게가 옮겨갔다.",
+   "h": "d5799af794",
+   "ov": "이번 주는 AI 기반 군수·공급망 가시화(DLA, DARPA)와 민간 조선·항공 업계의 MRO 진출이 두드러졌다. 지난주 예측정비·AI 도입 가속 기조가 이어지면서, 데모 단계를 넘어 야전 지속지원과 부품 국산화·현지수리로 논의의 무게가 옮겨갔다.",
    "flows": [
     {
-     "t": "AI 기반 공급망 가시화",
-     "d": "DARPA의 다층 공급망 AI 지도화와 DLA의 AI·산업 파트너십 강조로 군수 가시성 확보 논의가 확대됨",
+     "t": "AI 군수·공급망 가시화",
+     "d": "DLA가 AI와 협력을 강조하고 DARPA는 다층 공급망 지도화를 추진하며, 조달이 야전 지속지원 중심으로 이동한다는 전망이 나왔다.",
      "dir": "확대"
     },
     {
-     "t": "항공기 가용률·준비태세",
-     "d": "F-22 75% 가용률 목표, MQ-9의 가용률 우위, 의회의 준비태세 개선 촉구가 이어짐",
-     "dir": "지속"
+     "t": "민간 MRO·국산화 확대",
+     "d": "삼성중공업과 K조선이 함정 MRO에 진출하고, 논산 회전익기 MRO 추진, 방사청 부품국산화 과제 모집, 삼현 부품 계약이 이어졌다.",
+     "dir": "신규"
     },
     {
-     "t": "국내 MRO 산업 확장",
-     "d": "삼성중공업·K조선의 함정 MRO와 논산 회전익기 MRO 등 민간·지자체의 정비 시장 진출이 부각됨",
-     "dir": "신규"
+     "t": "가용률·즉응태세 점검",
+     "d": "F-22 75% 목표, MQ-9 가동률 우위, 미 의회의 readiness 경고, 유럽 대비태세 논의가 이어졌다. 현장 수리·예비품 접근법 검증도 나왔다.",
+     "dir": "지속"
     }
    ],
    "tech": [
     {
      "id": "T-CY-69-1",
-     "why": "DARPA의 공급망 AI 매핑 기사와 연계되며 공급망 구성요소 보안 식별·검증 필요성과 맞닿음"
+     "why": "DARPA의 AI 공급망 지도화는 구성품 유통 단계의 위협 식별·검증과 맞닿음"
     }
    ],
    "tasks": [
     {
+     "id": "K-184",
+     "why": "삼현의 레이저대공무기 부품 계약과 연결되며, 체계 적용 후 부품 지원체계 검토 필요"
+    },
+    {
      "id": "K-204",
-     "why": "육군항공학교 중심 회전익기 MRO 추진과 연계되며 회전익기 운용·정비 기반 확충에 시사점"
+     "why": "논산 회전익기 MRO 추진과 연결되며, 신기종 정비·동적구성품 지원기반 선제 고려 필요"
     }
    ],
    "regions": {
-    "us": "DLA와 DARPA가 AI·산업 파트너십으로 공급망 가시성과 준비태세를 높이려 했다. F-22 가용률 목표와 MQ-9의 가용률 우위 기사도 나왔다.",
-    "eu": "유럽은 2030년까지 러시아 대비 군사 준비태세의 전략적 취약성을 다룬 분석이 나왔다. 영국에서는 F-35 정비 거점 입지 관련 기사가 있었다.",
-    "kr": "삼성중공업과 K조선이 전투함·미 해군 MRO 시장 공략에 나서는 모습이 보도됐다. 논산시는 육군항공학교와 회전익기 MRO 산업 육성을 추진한다.",
-    "etc": "국방 AI 조달이 시연 중심에서 현장 유지지원 중심으로 이동할 것이라는 2027년 전망 기사가 나왔다."
+    "us": "DLA는 AI와 산업계 파트너십을 readiness 핵심으로 제시했고, DARPA는 AI로 다층 공급망을 지도화하기로 했다. F-22 75% 가용률 목표와 MQ-9의 10년 연속 최고 가동률 기사, 의회의 readiness 개선 촉구도 나왔다.",
+    "eu": "DISCMAM 프로젝트가 유럽 방산 분야의 현장 수리·예비부품 접근법을 검증했다. 영국에서는 F-35 정비거점 관련 기사가, 유럽 군사 대비태세의 취약성을 다룬 분석도 나왔다.",
+    "kr": "삼성중공업과 K조선이 함정 MRO·미 해군 정비시장 진출에 힘을 싣고 있다. 방사청은 무기체계 부품국산화 연구기관을 모집하고, 삼현은 레이저대공무기 부품 46억원 계약을 맺었으며, 논산시는 회전익기 MRO 산업을 추진한다.",
+    "etc": "Unite.AI는 2027년 국방 AI 조달이 시연 중심에서 야전 지속지원(sustainment) 중심으로 옮겨갈 것이라고 전망했다."
    },
-   "at": "2026-12-22 11:58"
+   "at": "2026-12-23 01:15"
   }
  }
 }

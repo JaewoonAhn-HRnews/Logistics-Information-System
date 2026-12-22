@@ -2,6 +2,143 @@
  "month": "2026-12",
  "articles": [
   {
+   "id": "de8cbc7909be",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T22:08",
+   "title": "DISCMAM project validates on-site repair & spare parts approach for European defence sector",
+   "source": "TCT Magazine",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcWgtSUcyOV9HZGt3UzBKOHhYMU4xd0tBek9NVHFEY1FfQ2VTRmdWV0xBTmxNemg1SHRaYjRRbm1EcU9RNjMwSE5uWm0zVXdZSGRFVVBhTFhPSlRSMVV0eU0yR1NFUWVxa3h4WUlkYUlKSUgtdUc3U3Z4SXdEMVU4NXFBYzZWLTg1RVdwYi1DRld3cjV4MjZwRDcxaXVURnZoeDh1M0pnZmVxenRzN2RYdUt6MV9ZMkxFYmc?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 4.5,
+   "also": [],
+   "origin": "rss",
+   "src": "defis",
+   "hint": "eu",
+   "q": "",
+   "cats": [
+    "parts",
+    "mro"
+   ],
+   "kw": [
+    "수리부속"
+   ],
+   "ents": [],
+   "axes": [],
+   "region": "eu",
+   "domains": [
+    "fcst"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 4.5,
+    "dh": 1,
+    "rel": 4.5
+   }
+  },
+  {
+   "id": "dd80a54b83cd",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T21:18",
+   "title": "Economic Development Administration: Selected Small Communities Face Challenges Applying for Grants",
+   "source": "GAO 보고서",
+   "url": "https://www.gao.gov/products/gao-27-108729",
+   "lang": "en",
+   "summary": "What GAO Found The Economic Development Administration (EDA) provides grants to support state and local economic development activities, including planning, technical assistance, and infrastructure construction. Applicants seeking EDA funding must demonstrate project readiness and financial and administrative capacity. Small communities (fewer than 10,000 residents) and other applicants may receive support in meeting these requirements from consu",
+   "score": 3.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gao",
+   "hint": "us",
+   "q": "",
+   "cats": [
+    "ram",
+    "policy",
+    "ind"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 2.5,
+    "dh": 1,
+    "rel": 3.0
+   }
+  },
+  {
+   "id": "c6de85b6cf0b",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T13:44",
+   "title": "삼현, 방사청과 46억원 규모 레이저대공무기 부품 공급계약…방산 MRO 확대",
+   "source": "중앙이코노미뉴스",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE80WGVUY0xLOW5WMFZtRU5wbnM0bVFaMFBWUFNBYU5yUDFEeWI5TURqMXpwWVluNGlwYUxoTDJqNHdydEpaMEw3Tk44N3JJd01pNlJmTDFuZEhmcjdOY3J3RThvUXFlSDN6cmlQWHVqRnJUZw?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 6.5,
+   "also": [
+    {
+     "source": "이데일리",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcGJiZUx3OUE5NEJDaEcxWGxTbjZwYmdaM3ZxWVZkOTBHdlpvVV9vZ2ZVakUwWHRoczY5c09IV09MWE8wa1hDNEJkSnNZRlBpSFl4T3gxQ0dyaWVPR1Fhai1XRDM4ZUpCTlBYRTNCNEFteW5GSm02WEdpa3F3MlVXNg?oc=5",
+     "title": "삼현, 방위사업청과 46억 규모 방산 MRO 사업 계약"
+    },
+    {
+     "source": "한스경제",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5NdmZtOTBaUk55RnlnaWdNZzdsZU9HQnJXemlzXzBxS2d6SE9POGZLeEZ6Z21qVHBBUUdTUkZiTlAtN25NX2hJRVpWOUtGUWtGYWpfMERwRjdzS016TnRjMnpRQmludGlYQ0Mw0gFvQVVfeXFMUE5wNDZyZ0xPTVNmRlJGVjdUUHhEMmxTcmlOclFDRzB1TDVLdTBCX2hTZzZVUEJTeUpNYjBObzRTaTFlRlY2djA4SW1KZTdGVmZfeW82SXdSajhZSjQ3Y3VwbWppSXoyQlQzcGRyWHlN?oc=5",
+     "title": "삼현, 방위사업청과 46억원 규모 방산 MRO 계약 체결"
+    }
+   ],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": null,
+   "q": "국방 MRO",
+   "cats": [
+    "parts",
+    "mro",
+    "policy",
+    "ind"
+   ],
+   "kw": [
+    "MRO"
+   ],
+   "ents": [
+    "방위사업청"
+   ],
+   "axes": [
+    "parts"
+   ],
+   "region": "kr",
+   "domains": [
+    "wpn",
+    "fcst"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "높음",
+    "r": 3.5,
+    "dh": 2,
+    "rel": 6.5
+   }
+  },
+  {
    "id": "eda60ea86f91",
    "date": "2026-12-22",
    "ts": "2026-12-22T10:33",
@@ -79,6 +216,226 @@
     "lv": "중간",
     "r": 4.0,
     "dh": 2,
+    "rel": 4.0
+   }
+  },
+  {
+   "id": "9126785f9070",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T09:35",
+   "title": "[정부지원사업] 방위사업청, 무기체계 부품국산화개발 연구개발기관 모집… 2027년 2월 2일까지 신청",
+   "source": "CEO Economy",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGczd4TVQ2VmhiQ0EtbGdIbTMwNjRRZ1REeU5TRXNsQjNsOTY3S2FJNDBxSjU2elFIcmtLODltSFdla2puX2RyU3ZoeWhybm4tSXozbkRoNXdobFkwS2d6SU1YcWZtLU1uX1lFRGhiendscFI5SWc?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 5.0,
+   "also": [],
+   "origin": "rss",
+   "src": "krit",
+   "hint": "kr",
+   "q": "",
+   "cats": [
+    "parts",
+    "policy"
+   ],
+   "kw": [
+    "국산화"
+   ],
+   "ents": [
+    "방위사업청"
+   ],
+   "axes": [
+    "parts"
+   ],
+   "region": "kr",
+   "domains": [
+    "wpn",
+    "fcst"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 6.0,
+    "dh": 1,
+    "rel": 5.0
+   }
+  },
+  {
+   "id": "a0118a6a71ed",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T09:00",
+   "title": "Market Research - Army Readiness Through Advanced Manufacturing And Partnerships (Aramp)",
+   "source": "SAM.gov · Dept Of The Army",
+   "url": "https://sam.gov/workspace/contract/opp/ee2f3fb99b9a402c999d1ada89229355/view",
+   "lang": "en",
+   "summary": "Special Notice · W519TC-27-R-RAMP · DEPT OF THE ARMY · 마감 2027-01-06",
+   "score": 4.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "ram",
+    "ind"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 5,
+    "dh": 1,
+    "rel": 4.0
+   }
+  },
+  {
+   "id": "9835caf49cb3",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T09:00",
+   "title": "Eglin Air Show Event Logistics",
+   "source": "SAM.gov · Dept Of The Air Force",
+   "url": "https://sam.gov/workspace/contract/opp/db08be1de50d462aa7ac8f98461bd0a4/view",
+   "lang": "en",
+   "summary": "Solicitation · FA282327Q3002 · DEPT OF THE AIR FORCE > AIR FORCE MATERIEL COMMAND · 마감 2026-12-29",
+   "score": 2.5,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "log"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 0,
+    "rel": 2.5
+   }
+  },
+  {
+   "id": "67617b2346a8",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T09:00",
+   "title": "Replace Lifecycle Replacement (Lcr) Of Ac Ups System In Cp Tango Bldg 3104, Rm X12",
+   "source": "SAM.gov · Dept Of The Army",
+   "url": "https://sam.gov/workspace/contract/opp/7af22c217c464d4b811a7612d95409df/view",
+   "lang": "en",
+   "summary": "Solicitation · W91QVN27QA008 · DEPT OF THE ARMY > AMC · 마감 2026-12-29",
+   "score": 1.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 0,
+    "rel": 1.0
+   }
+  },
+  {
+   "id": "84d931b638b5",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T09:00",
+   "title": "Rfeye Array 300 And Node 100 System Sustainment, Extended Hardware Warranty",
+   "source": "SAM.gov · Dept Of The Navy",
+   "url": "https://sam.gov/workspace/contract/opp/734375410ddc4dcd9d98c71ae3ad3d3d/view",
+   "lang": "en",
+   "summary": "Solicitation · N6817127QN018 · DEPT OF THE NAVY > NAVSUP · 마감 2026-12-28",
+   "score": 3.5,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "log"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5.5,
+    "dh": 1,
+    "rel": 3.5
+   }
+  },
+  {
+   "id": "64031c26f12d",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T09:00",
+   "title": "Uss John Finn (Ddg 113) 7C1 Docking-Selected Restricted Availability (Dsra) Bundle#1",
+   "source": "SAM.gov · Dept Of The Navy",
+   "url": "https://sam.gov/workspace/contract/opp/25c2a63cf1674df58ba9cc0b1fefc94a/view",
+   "lang": "en",
+   "summary": "Presolicitation · N6264927RA009 · DEPT OF THE NAVY > NAVSUP · 마감 2027-01-02",
+   "score": 4.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "신뢰도·가용도"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5.5,
+    "dh": 0,
     "rel": 4.0
    }
   },
