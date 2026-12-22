@@ -2,6 +2,340 @@
  "month": "2026-12",
  "articles": [
   {
+   "id": "eda60ea86f91",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T10:33",
+   "title": "Pat Harrigan Warns Congress Is Losing Time to Fix America’s Military Readiness as Defense Bill Stalls — Says Munitions Stockpiles Are “Dangerously Depleted” and Defense Industry Weaknesses Could Take “Years, Not Months” to Correct",
+   "source": "NewsBreak: Local News & Alerts",
+   "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxQSDBrSU16TEtaZVR0S1NuYTFqVWZfN3RwUVEwejZzNjN4dGtkc0tGb2ZRMmRXSjI5YWdpczduc2VpTWtvQ2ZsVm9HQWM5RFRxV0VmVkZoQjRXVl9sT3YzZ3BieTFxTHFXS3V2QjJpdkx2RUoyYzFXU2c5cF9WUmxMUENHelRNT29NYWJlZlRUeTVYa2FFMTlhS1p1cmhuVHlmMkNqVVJOMUhNbzg5aEozRXVkNXIzWUoyc2VlMWpTZTZkc0NoQnItSmhWR09xZDN2WXRXRE9NcHNDS1Jzb3BwOWhfSkVNUndTcld4N21ob0tOR0hFb0RLZ2ljT3BoRF9ibVpfd3QzX2tYME9VUVBLNEoyV0c4MjVTTHJLMndhbjVWS0RKS0x1SWdTNU8zOE42cHprTktXdVdxanpSejg2QmV6YVhtR2ZhNmhocFJ5WGJNWlBzTmpzUms3OFQxeUVvT1p6N3EtOU5XeWlhLUFKSUVMN0VrZjRvSUx1dm84Z2FwQTBraWdROV9icWJPcHY2bUpYUjlnd0ROUQ?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 5.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": null,
+   "q": "military supply chain artificial intelligence",
+   "cats": [
+    "ram",
+    "policy"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [
+    "missile"
+   ],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 2,
+    "dh": 1,
+    "rel": 5.0
+   }
+  },
+  {
+   "id": "9f2dab051fa4",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T09:47",
+   "title": "방산 후발주자 삼성중공업, 전투함 MRO 사업에 힘주는 까닭",
+   "source": "Daum",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5iSGdGUUFVQmJrY2JacmsxUi1EaEs3UWcxNnlMSEFTTmp2dTRvWkdmX3dZbjVfbmNDZ1ZEbkVqY0syZTZsTXc?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 4.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": "kr",
+   "q": "함정 MRO 한국",
+   "cats": [
+    "mro"
+   ],
+   "kw": [
+    "MRO"
+   ],
+   "ents": [],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 4.0,
+    "dh": 2,
+    "rel": 4.0
+   }
+  },
+  {
+   "id": "17d9430ef478",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T07:19",
+   "title": "DARPA to map out U.S. military’s scattered, multi-tiered supply chain with AI",
+   "source": "DefenseScoop",
+   "url": "https://defensescoop.com/2026/12/21/darpa-military-supply-chain-mapping-ai/",
+   "lang": "en",
+   "summary": "The Pentagon’s innovation arm will deploy Altana’s Network Intelligence platform under a new deal worth $5 million. The post DARPA to map out U.S. military’s scattered, multi-tiered supply chain with AI appeared first on DefenseScoop .",
+   "score": 4.5,
+   "also": [],
+   "origin": "rss",
+   "src": "defensescoop",
+   "hint": "us",
+   "q": "",
+   "cats": [
+    "ai",
+    "log"
+   ],
+   "kw": [
+    "AI",
+    "공급망"
+   ],
+   "ents": [
+    "미 국방부"
+   ],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "lis",
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "conf": {
+    "src": "B",
+    "lv": "중간",
+    "r": 6.5,
+    "dh": 1,
+    "rel": 4.5
+   }
+  },
+  {
+   "id": "23c45a42669b",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T04:19",
+   "title": "Inaugural ARL Science and Technology Symposium fosters collaboration, strategic vision critical to Army readiness",
+   "source": "Army.mil",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaDc1VkRhYU5HdkNNWmV1NWVLSFNTQURvOEFFY1pkYzRORDdDOW14Z01aUUN2aHBzam1obExQaWMxeGdpZ0k2bUwyUFJJTXNWNXc4WU9tYUQzWVlybFZSdGIzOFFiclNZWlJCM0J5LXhtcVk0N0VEdHp4ZjQ4NUJvaGJPbVdHbzJxMGlNYllvSERMQkFBeVZDZGFzUHVlbjFDTkd0TllOdXFnN1h0Z3VJd3NPUzB4ZHYzMno5MExUYWRKdzdveFdZd2ZnekczM2RhNllMZGVna09BWVppbnpBOWZn0gHnAUFVX3lxTE9VbXJqemdZdThvcDNOaUZzN1NxQlZmQVJQOVpwN1I3QVJsZ2dIczZDUFZyb3E5NjJVZF9YOTRkM3VydEo3Vm5EbkRsQmdaSzV2SEpzNzRsSWJaX3J1emdvQ2w0Zy1VQ1c2RlVJdDBiZGQyLV91RG1ESzZzc2U4RW9CMkxqdlRBY3RDM2VHaEg5UUVJRWh5dHVKQ1BQX2ZxaW1HYTczb3JTNmpfSnFvVHFRbWFLMnVLdVdoZmlORVVweDFWSVpkaUtYMS1DZS10MEVjNGRzUTJFaDhyMUlGTTlCc1NKVTRiNA?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 4.0,
+   "also": [],
+   "origin": "rss",
+   "src": "armymil",
+   "hint": "us",
+   "q": "",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 3.5,
+    "dh": 1,
+    "rel": 4.0
+   }
+  },
+  {
+   "id": "c76cb327398f",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T04:17",
+   "title": "Fort Buchanan strengthens readiness through infrastructure improvements",
+   "source": "Army.mil",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOFJWYmw0NzYyZXV2YU1FTFNjaDA3Mm1ibDZlWG9TSjFYTEVzZk5zbHc0bm1wSW1XMTRxdVd1VHZnejA4S1VHcmtxMmt1QkxVZXl2emN4NU1OOE5lTG1JRVdQcEJiQ21oQm9fU0hNaFpXYU1idklFWDZxWFVOY3ZreHBSZkV2M1o5aE9PTE5pYmV6aTUtS3BpcjQwQmhEanVRXzh1eExfYlN4SEXSAbABQVVfeXFMT2MtYjU4SU8tN0c5dEFlZEtoanVqbFo3em9BQjJzOE9VS3lrYm5GNEotc2M1SjFPd1pEeGgwcGs2b3VBc1MxOWlGNGx5NzFZcC1tVTIzOU1IZ2tqZm96X3Y5VUZTQncwbHByQ3J5U0FQQVdTNk03RzJSbTBxQTJZTDQ0UzVMbFFGQlgxZDZJZUhuc1NMMnFKdmZPY0NKSHVsOWZjcGR3Z0R6dXNkVFRiSTU?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 3.0,
+   "also": [],
+   "origin": "rss",
+   "src": "armymil",
+   "hint": "us",
+   "q": "",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 2.5,
+    "dh": 1,
+    "rel": 3.0
+   }
+  },
+  {
+   "id": "90691723123a",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T03:33",
+   "title": "The U.S. Air Force Set a 75% Readiness Goal for Its F-22 Raptor Stealth Fighters. The Fleet Didn't Even Hit 32%",
+   "source": "19FortyFive",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaUlCaUJiVmN2eDAzY0tEeFVnMjlEdVFKZ08tejNIRWlrRDB2MF9wbjVhUkQ1c0pGLTdQTVpTeDR6WjlPRGUxRVppN1YxZUUtSHRiUGpGUmFLbEp6cG11TlBYdEVpOFFCa2dZemRReVdES1QtV1lRQmlJVXc2cV9kdGctMDY1d1pDcURabjlGdEJkQXF4R2lSY0lobGJ3M0lVTWhiUFp2eVRHZWFzcnJSQlJCQ2s5d3NLUG1BZk5VMmxNZHZjYUlXOHMtdEJ6aUh3ZHhJRGg1eXh6VkE?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 4.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": null,
+   "q": "aircraft readiness maintenance data military",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [
+    "air"
+   ],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 5,
+    "dh": 2,
+    "rel": 4.0
+   }
+  },
+  {
+   "id": "e9162f75ccd8",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T03:15",
+   "title": "MQ-9 Reaper Tops F-22 & F-35 Jets for 10 Straight Years, Emerges Winner in U.S. Aircraft Readiness Crisis",
+   "source": "EurAsian Times",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QN2piVHROVWdPVEdsckhkdFJpT1NoN3VCdlByS3hYMHh5cFdrODMxcDF5NDlKZm1IYlVzdzZ1S1RpTDU1ZjI1eC1aVnJkMEVzWHFaYW1oWnh1M0R5dlpqMVBMS2tVT04zcnZ0Z1FR0gFuQVVfeXFMTlA3amJUdE5VZ09UR2xySGR0UmlPU2g3dUJ2UHJLeFgweHlwV2s4MzFwMXk0OUpmbUhiVXN3NnVLVGlMNTVmMjV4LVpWcmQwRXNYcVphbWhaeHUzRHl2WmoxUExLa1VPTjNydnRnUVE?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 4.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": null,
+   "q": "aircraft readiness maintenance data military",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [
+    "F-35"
+   ],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [
+    "air",
+    "unmanned"
+   ],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 3,
+    "dh": 4,
+    "rel": 4.0
+   }
+  },
+  {
+   "id": "218a8d0dc464",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T02:47",
+   "title": "News - DLA leadership emphasizes AI, partnerships as critical to warfighter readiness",
+   "source": "DVIDS",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeE8tT0lKSXE1N2V0MGF1M0hvWi1TQUgtaFFuTV82cGFPcWZxV3NJSkU3Y0dlWjZVWlpYSG43RVpoOHhTMmM0U2tJRzR3bGJpMlQ4WkhXVW12Q2I1YlEtQTFtekE2djh2YTB6b2ZpRW9aNzJmN19fSFhHVVFQdGczbEtfZXVQWW9FQ0JQa3dJYkNzaGQ2WjNjaXJIMWViU09zVzlEMHJFaXU4WUc3?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 5.5,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": null,
+   "q": "military logistics AI",
+   "cats": [
+    "ai",
+    "ram"
+   ],
+   "kw": [
+    "AI",
+    "가동률·준비태세"
+   ],
+   "ents": [
+    "DLA"
+   ],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 2,
+    "dh": 1,
+    "rel": 5.5
+   }
+  },
+  {
    "id": "094bd8cfa733",
    "date": "2026-12-21",
    "ts": "2026-12-21T23:15",
@@ -39,6 +373,46 @@
     "src": "A",
     "lv": "중간",
     "r": 4.5,
+    "dh": 1,
+    "rel": 4.0
+   }
+  },
+  {
+   "id": "66f0d0898715",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T23:08",
+   "title": "Europe and Russia 2030 — Military Readiness - Strategic Vulnerabilities and the Risk of Full-Scale Conflict",
+   "source": "https://debuglies.com",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRDQ0MEJNdV9tVXh6VTQ3LXQwV0Z4V0t2M3VjdzJyUUhoUEZMTGxKSzZFT3RJc1Q0T1EyZ3EtMG4yMWVpZVl2cVZQblB6OTdrNWE3U0JUN20zOHc5WWVtQnNFTEV3b3lWNkZKQW1RT1U0bjFCQnhCRU02bGhtR2ZPeVpENmpwT0JTUjg0Q05tSWwyYmJuNzRIUlo1cnBrLWhNODF6UEtEVXhrSUljbUJwTFBuUzl6SnB5UWpXR1lFaWlOVFJsRXdtY3plYl83Y0NJNkIw?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 4.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": null,
+   "q": "aircraft readiness maintenance data military",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "eu",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 2,
     "dh": 1,
     "rel": 4.0
    }
@@ -122,6 +496,46 @@
     "r": 7.5,
     "dh": 3,
     "rel": 4.0
+   }
+  },
+  {
+   "id": "06602bd789bf",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T17:43",
+   "title": "A look at the final day of the DLA Supply Chain Alliance Symposium and Exhibition",
+   "source": "Defense Logistics Agency (DLA) (.mil)",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeGx3NGw3M3JJSHpUeTNwcUN1TGlpRkNMZHQtS2JhN290UDBNUUU3WWpyZnJrQlh2VmdXNkJ6TG03X3Q3NVQwQVRWMWdydWUwbzhfZ1ozeG1nTVFlOGFxa2RCRVhQVldGLWtIc2VwYkRxN3RYX19MSm5nTVA1cnR4bm52Zw?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 3.0,
+   "also": [],
+   "origin": "rss",
+   "src": "dla",
+   "hint": "us",
+   "q": "",
+   "cats": [
+    "log"
+   ],
+   "kw": [
+    "공급망"
+   ],
+   "ents": [
+    "DLA"
+   ],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "lis"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 4.5,
+    "dh": 1,
+    "rel": 3.0
    }
   },
   {
@@ -354,6 +768,107 @@
     "r": 7.5,
     "dh": 1,
     "rel": 3.0
+   }
+  },
+  {
+   "id": "855c1feee1dc",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T09:00",
+   "title": "Ddg 51 Class Post Shakedown Availabilities At San Diego",
+   "source": "SAM.gov · Dept Of The Navy",
+   "url": "https://sam.gov/workspace/contract/opp/d91f17ef456b426a84b5e37def124bda/view",
+   "lang": "en",
+   "summary": "Presolicitation · N61177-27-R-2004 · DEPT OF THE NAVY > NAVSEA · 마감 2027-01-05",
+   "score": 1.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 0,
+    "rel": 1.0
+   }
+  },
+  {
+   "id": "320936017184",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T09:00",
+   "title": "Video Wall Maintenance Services",
+   "source": "SAM.gov · Washington Headquarters Services (Whs)",
+   "url": "https://sam.gov/workspace/contract/opp/b3a18b684ccd47e1b842e6c86724b8aa/view",
+   "lang": "en",
+   "summary": "Sources Sought · 2S2092220260914 · WASHINGTON HEADQUARTERS SERVICES (WHS) > WASHINGTON HEADQUARTERS SERVICES · 마감 2027-01-14",
+   "score": 1.5,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "mro"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 1,
+    "rel": 1.5
+   }
+  },
+  {
+   "id": "42a55d8d9135",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T09:00",
+   "title": "P-8 Arms And Ngtssc Cots Spares - Raaf",
+   "source": "SAM.gov · Dept Of The Navy",
+   "url": "https://sam.gov/workspace/contract/opp/92a4ba6e591e4b3c9403b073866fdcb9/view",
+   "lang": "en",
+   "summary": "Award Notice · N61340-27-P-1007 · DEPT OF THE NAVY > NAVAIR",
+   "score": 1.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "fcst"
+   ],
+   "kind": "contract",
+   "plat": [
+    "air"
+   ],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5.5,
+    "dh": 1,
+    "rel": 1.0
    }
   },
   {

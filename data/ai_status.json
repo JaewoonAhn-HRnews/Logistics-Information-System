@@ -1,10 +1,10 @@
 {
- "checked": "2026-12-22 03:16",
+ "checked": "2026-12-22 11:55",
  "has_key": true,
  "key_kind": "sk-ant-usr…",
  "model": "claude-sonnet-5-5",
  "ok": true,
- "calls_ok": 7,
+ "calls_ok": 9,
  "calls_fail": 0,
  "last_err": ""
 }
