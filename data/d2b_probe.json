@@ -1,13 +1,28 @@
 {
- "at": "2026-12-23 10:43",
+ "at": "2026-12-24 01:01",
  "base": "https://apis.data.go.kr/1690000/PrcurePlanInfoService",
  "ops": {
   "getDmstcPrcurePlanList": {
    "ok": true,
    "code": "00",
    "n": 100,
-   "head": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><beffatStndrdOthbcAt>미공개</beffatStndrdOthbcAt><bidMth>총액제</bidMth><cntrctMth>수의계약</cntrctMth><dcsNo>57181</dcsNo><demandYear>2026</demandYear><excutTy>구매</excutTy><orderPrearngeMt>202701</orderPrearngeMt><ornt>",
+   "head": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><beffatStndrdOthbcAt>미공개</beffatStndrdOthbcAt><bidMth>총액제</bidMth><cntrctMth>2단계경쟁(동시)</cntrctMth><dcsNo>57842</dcsNo><demandYear>2026</demandYear><excutTy>용역</excutTy><orderPrearngeMt>202701</orderPrearnge",
    "sample": [
+    {
+     "beffatStndrdOthbcAt": "미공개",
+     "bidMth": "총액제",
+     "cntrctMth": "2단계경쟁(동시)",
+     "dcsNo": "57842",
+     "demandYear": "2026",
+     "excutTy": "용역",
+     "orderPrearngeMt": "202701",
+     "ornt": "국군재정관리단",
+     "orntCode": "UMM",
+     "progrsSttus": "조달판단중",
+     "progrsSttusCode": "19",
+     "reprsntPrdlstNm": "(26G231-A) 27년 안전관리자 위탁 용역",
+     "spcifyPrcureAt": "N"
+    },
     {
      "beffatStndrdOthbcAt": "미공개",
      "bidMth": "총액제",
@@ -36,21 +51,6 @@
      "progrsSttus": "조달판단중",
      "progrsSttusCode": "19",
      "reprsntPrdlstNm": "2027년 정보화장비 통합 유지보수 용역",
-     "spcifyPrcureAt": "N"
-    },
-    {
-     "beffatStndrdOthbcAt": "미공개",
-     "bidMth": "총액제",
-     "cntrctMth": "일반경쟁",
-     "dcsNo": "56418",
-     "demandYear": "2026",
-     "excutTy": "용역",
-     "orderPrearngeMt": "202701",
-     "ornt": "국군재정관리단",
-     "orntCode": "UMM",
-     "progrsSttus": "조달판단중",
-     "progrsSttusCode": "19",
-     "reprsntPrdlstNm": "(26F240-A)27년 대기오염물질 측정용역(특정일반물질)",
      "spcifyPrcureAt": "N"
     }
    ]
@@ -132,14 +132,14 @@
    "ok": true,
    "code": "00",
    "n": 100,
-   "head": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><bidMth>총액제</bidMth><budgetAmount>291004000</budgetAmount><cntrctMth>일반경쟁</cntrctMth><cntrwkNm>00부대 병영생활관 행정동 신축 냉난방기 구매설치</cntrwkNm><cntrwkNo>2026-23214</cntrwkNo><cntrwkSe>물품",
+   "head": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><bidMth>총액제</bidMth><budgetAmount>0</budgetAmount><cntrctMth>일반경쟁</cntrctMth><cntrwkNm>002여단 간부숙소 신축 관급(가구) 제조구매</cntrwkNm><cntrwkNo>2026-23286</cntrwkNo><cntrwkSe>물품제조 설치 </cn",
    "sample": [
     {
      "bidMth": "총액제",
-     "budgetAmount": "291004000",
+     "budgetAmount": "0",
      "cntrctMth": "일반경쟁",
-     "cntrwkNm": "00부대 병영생활관 행정동 신축 냉난방기 구매설치",
-     "cntrwkNo": "2026-23214",
+     "cntrwkNm": "002여단 간부숙소 신축 관급(가구) 제조구매",
+     "cntrwkNo": "2026-23286",
      "cntrwkSe": "물품제조 설치",
      "orderPrearngeMt": "202612",
      "ornt": "제50보병사단",

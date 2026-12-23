@@ -2,6 +2,249 @@
  "month": "2026-12",
  "articles": [
   {
+   "id": "f8f5998c910f",
+   "date": "2026-12-24",
+   "ts": "2026-12-24T01:01",
+   "title": "[조달계획] CCTV 정통대대 외주정비(2차)",
+   "source": "국방전자조달(D2B) · 공군제15특수임무비행단",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 공군제15특수임무비행단 · 용역 · 수의계약 · 발주예정 2026.12 · 계약완료 · 판단번호 57299",
+   "score": 2.5,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "mro",
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [
+    "공군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 6.0,
+    "dh": 1,
+    "rel": 2.5
+   }
+  },
+  {
+   "id": "b62cd839038c",
+   "date": "2026-12-24",
+   "ts": "2026-12-24T01:01",
+   "title": "[조달계획] '27년 패트리어트 VR 유지보수 용역",
+   "source": "국방전자조달(D2B) · 제1방공유도탄여단",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 제1방공유도탄여단 · 용역 · 수의계약 · 발주예정 2026.12 · 조달판단완료 · 판단번호 57852",
+   "score": 0.0,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "kr",
+   "domains": [],
+   "kind": "contract",
+   "plat": [
+    "missile"
+   ],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 0,
+    "rel": 0.0
+   }
+  },
+  {
+   "id": "2965991ed2e6",
+   "date": "2026-12-23",
+   "ts": "2026-12-23T22:00",
+   "title": "제주 함정 정비산업 새 전기…해군 MRO 사업으로 지역경제 활력 기대",
+   "source": "시사의창",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DZUt0X2RPckEtNkFUYmNCX2t0SmNNdVNiNVU1WXlLbTRtOEpjd29SRFVyazJSdWRjRDZwQ3NHNm5KWVU1WGlBM0xFXzRrZXo0aUtFZg?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 5.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": "kr",
+   "q": "함정 MRO 한국",
+   "cats": [
+    "mro"
+   ],
+   "kw": [
+    "MRO"
+   ],
+   "ents": [
+    "해군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [
+    "naval"
+   ],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 6.0,
+    "dh": 4,
+    "rel": 5.0
+   }
+  },
+  {
+   "id": "6a037b173035",
+   "date": "2026-12-23",
+   "ts": "2026-12-23T19:02",
+   "title": "Amentum to Bring AI Predictive Maintenance to NGA Headquarters Under $630M NICS Contract",
+   "source": "GovCon Wire",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSnppejM4bU1ST2p0NXFETUFYVkJkOGhZM20wR2ItUEJ4Rm9fMWl0NnJVajliaEdQNVA5aFpuaE9Hd1VWYWRCSmJoam9BZFFWX0dzR3YxSjdMYkZGYnBlU1VqQzc0WUpTTXdQODQybEdLNHlydThOTXZlamg2YURxTzVPNFJieTk5Uk1BeGpSaFM?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 5.0,
+   "also": [],
+   "origin": "rss",
+   "src": "govconwire",
+   "hint": "us",
+   "q": "",
+   "cats": [
+    "ai",
+    "ram",
+    "mro",
+    "ind"
+   ],
+   "kw": [
+    "AI",
+    "예측정비"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 2.5,
+    "dh": 2,
+    "rel": 5.0
+   }
+  },
+  {
+   "id": "d3831fb51486",
+   "date": "2026-12-23",
+   "ts": "2026-12-23T18:14",
+   "title": "Quantum Spare-Parts Forecasting Goes Operational for US Air Force",
+   "source": "Next Gen Defense",
+   "url": "https://nextgendefense.com/usaf-quantum-spare-parts-forecasting/?utm_source=rss&utm_medium=rss&utm_campaign=usaf-quantum-spare-parts-forecasting",
+   "lang": "en",
+   "summary": "The wing using it is the US Air Force's single inventory control point, managing more than $71 billion in critical spare parts for its weapon systems.",
+   "score": 5.0,
+   "also": [],
+   "origin": "rss",
+   "src": "nextgendefense",
+   "hint": "etc",
+   "q": "",
+   "cats": [
+    "parts"
+   ],
+   "kw": [
+    "수리부속",
+    "수요예측",
+    "재고관리"
+   ],
+   "ents": [],
+   "axes": [
+    "parts"
+   ],
+   "region": "etc",
+   "domains": [
+    "fcst"
+   ],
+   "kind": "news",
+   "plat": [],
+   "conf": {
+    "src": "B",
+    "lv": "중간",
+    "r": 1.5,
+    "dh": 3,
+    "rel": 5.0
+   }
+  },
+  {
+   "id": "d398796f936b",
+   "date": "2026-12-23",
+   "ts": "2026-12-23T16:02",
+   "title": "HJ중공업, '조선 1번지' 영도서 첫 1만TEU 선박 … 美해군 MRO도 넘본다",
+   "source": "매일경제",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41Z3JZM05QMlVfM2t4b0FqMl8tcnVqejZBTkltZHRyWFFrOUk5ZXVPWng5c3p3cFcwMFNmeHdZRDkyZEt4aUJmdmV0R2tZOVBrLWlPXzdNcXI4Vl9nU21j?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 4.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": "kr",
+   "q": "함정 MRO 한국",
+   "cats": [
+    "mro"
+   ],
+   "kw": [
+    "MRO"
+   ],
+   "ents": [
+    "해군",
+    "HJ중공업"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 8.0,
+    "dh": 2,
+    "rel": 4.0
+   }
+  },
+  {
    "id": "f849d7c9601e",
    "date": "2026-12-23",
    "ts": "2026-12-23T10:43",
@@ -263,6 +506,113 @@
     "r": 6.0,
     "dh": 1,
     "rel": 2.5
+   }
+  },
+  {
+   "id": "890b4a7a96a5",
+   "date": "2026-12-23",
+   "ts": "2026-12-23T09:00",
+   "title": "Joint Standoff Weapon (Jsow) Agm-154C Block Iii C Initial Integrated Logistics Support (Ils) And Training For Royal Bahraini Air Force (Rbaf)",
+   "source": "SAM.gov · Dept Of The Navy",
+   "url": "https://sam.gov/workspace/contract/opp/b7b0f204a0a5454f906c32c1e7620980/view",
+   "lang": "en",
+   "summary": "Presolicitation · N00019-26-RFPREQ-WPM201-0037 · DEPT OF THE NAVY > NAVAIR · 마감 2027-01-07",
+   "score": 3.5,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "log"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 6.5,
+    "dh": 0,
+    "rel": 3.5
+   }
+  },
+  {
+   "id": "bcb20aecf013",
+   "date": "2026-12-23",
+   "ts": "2026-12-23T09:00",
+   "title": "Overhaul Of B-2 Tailpipe",
+   "source": "SAM.gov · Dept Of The Air Force",
+   "url": "https://sam.gov/workspace/contract/opp/57fa522ba9e4448b96d1ff7f452db043/view",
+   "lang": "en",
+   "summary": "Award Notice · FA811927DB0001_Tailpipes_Notice_Award · DEPT OF THE AIR FORCE > AIR FORCE MATERIEL COMMAND",
+   "score": 3.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "mro"
+   ],
+   "kw": [
+    "MRO"
+   ],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 1,
+    "rel": 3.0
+   }
+  },
+  {
+   "id": "0437e20e14a3",
+   "date": "2026-12-23",
+   "ts": "2026-12-23T09:00",
+   "title": "Ssmg Overhaul",
+   "source": "SAM.gov · Dept Of The Navy",
+   "url": "https://sam.gov/workspace/contract/opp/38d56c8f2cf54ba7a85fc2db3c2c2bf8/view",
+   "lang": "en",
+   "summary": "Award Notice · N4215826QC002 · DEPT OF THE NAVY > NAVSEA",
+   "score": 3.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "mro"
+   ],
+   "kw": [
+    "MRO"
+   ],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 1,
+    "rel": 3.0
    }
   },
   {
