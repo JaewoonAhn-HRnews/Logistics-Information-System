@@ -2,6 +2,283 @@
  "month": "2026-12",
  "articles": [
   {
+   "id": "92d4516c77e0",
+   "date": "2026-12-24",
+   "ts": "2026-12-24T10:49",
+   "title": "[조달계획] (자재) 총기보관함 부품셋트 구매",
+   "source": "국방전자조달(D2B) · 육군종합정비창",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 육군종합정비창 · 구매 · 수의계약 · 발주예정 2026.12 · 계약완료 · 판단번호 51932",
+   "score": 5.0,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "parts",
+    "mro",
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [
+    "육군"
+   ],
+   "axes": [
+    "parts"
+   ],
+   "region": "kr",
+   "domains": [
+    "wpn",
+    "fcst"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 6.0,
+    "dh": 1,
+    "rel": 5.0
+   }
+  },
+  {
+   "id": "cff11c2fc2bb",
+   "date": "2026-12-24",
+   "ts": "2026-12-24T10:49",
+   "title": "[조달계획] 공병교 도하장비 정비고 환풍기 보수 설치 납품",
+   "source": "국방전자조달(D2B) · 육군공병학교",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 육군공병학교 · 구매 · 수의계약 · 발주예정 2026.12 · 계약완료 · 판단번호 57823",
+   "score": 2.5,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "mro",
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [
+    "육군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 6.0,
+    "dh": 1,
+    "rel": 2.5
+   }
+  },
+  {
+   "id": "48744b65cd16",
+   "date": "2026-12-24",
+   "ts": "2026-12-24T10:49",
+   "title": "[조달계획] '27년 차량정비용(기아) 수리부속 구매",
+   "source": "국방전자조달(D2B) · 국방부근무지원단",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 국방부근무지원단 · 구매 · 수의계약 · 발주예정 2026.12 · 계약완료 · 판단번호 50757",
+   "score": 5.5,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "parts",
+    "mro",
+    "policy",
+    "ind"
+   ],
+   "kw": [
+    "수리부속"
+   ],
+   "ents": [
+    "국방부"
+   ],
+   "axes": [
+    "parts"
+   ],
+   "region": "kr",
+   "domains": [
+    "wpn",
+    "fcst"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 6.0,
+    "dh": 1,
+    "rel": 5.5
+   }
+  },
+  {
+   "id": "21c82209cdd6",
+   "date": "2026-12-24",
+   "ts": "2026-12-24T10:49",
+   "title": "[조달계획] 27년 항온항습기 유지보수용역(27-DB-030)",
+   "source": "국방전자조달(D2B) · 국군의무사령부",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 국군의무사령부 · 용역 · 수의계약 · 발주예정 2026.12 · 수의협상중 · 판단번호 57896",
+   "score": 0.0,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "kr",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 6.0,
+    "dh": 0,
+    "rel": 0.0
+   }
+  },
+  {
+   "id": "24c4206b9c43",
+   "date": "2026-12-24",
+   "ts": "2026-12-24T10:49",
+   "title": "[조달계획] 공병대대 정비고, 차고 냉난방기 구매설치",
+   "source": "국방전자조달(D2B) · 국군재정관리단",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 국군재정관리단 · 구매 · 제한경쟁 · 발주예정 2026.12 · 계약완료 · 판단번호 52054",
+   "score": 1.5,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "mro",
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 6.0,
+    "dh": 1,
+    "rel": 1.5
+   }
+  },
+  {
+   "id": "8336e4501ec0",
+   "date": "2026-12-24",
+   "ts": "2026-12-24T02:11",
+   "title": "Britain’s new support ship work ramping up in Belfast",
+   "source": "UK Defence Journal",
+   "url": "https://ukdefencejournal.org.uk/britains-new-support-ship-work-ramping-up-in-belfast/",
+   "lang": "en",
+   "summary": "Harland & Wolff's new FSS director Adrian Driscoll on test blocks, skills transfer from Spain, the workforce challenge and what 2027 will bring for the RFA's new support ships. The post Britain’s new support ship work ramping up in Belfast first appeared on UK Defence Journal .",
+   "score": 4.0,
+   "also": [],
+   "origin": "rss",
+   "src": "ukdj",
+   "hint": "eu",
+   "q": "",
+   "cats": [
+    "mro"
+   ],
+   "kw": [
+    "정비인력"
+   ],
+   "ents": [],
+   "axes": [
+    "manpower"
+   ],
+   "region": "eu",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "conf": {
+    "src": "B",
+    "lv": "중간",
+    "r": 8.5,
+    "dh": 1,
+    "rel": 4.0
+   }
+  },
+  {
+   "id": "55eb24dd5c90",
+   "date": "2026-12-24",
+   "ts": "2026-12-24T01:24",
+   "title": "Argentina Orders Overhaul of Second C-130H Hercules From FAdeA",
+   "source": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/12/23/argentina-overhaul-c-130h-hercules/",
+   "lang": "en",
+   "summary": "Argentina has signed a contract with state aircraft maker FAdeA to overhaul a second C-130H Hercules transport as its air force works to restore its tactical airlift fleet. The post Argentina Orders Overhaul of Second C-130H Hercules From FAdeA appeared first on The Defense Post .",
+   "score": 4.0,
+   "also": [],
+   "origin": "rss",
+   "src": "thedefensepost",
+   "hint": "etc",
+   "q": "",
+   "cats": [
+    "mro",
+    "ind"
+   ],
+   "kw": [
+    "MRO"
+   ],
+   "ents": [],
+   "axes": [],
+   "region": "etc",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [
+    "air"
+   ],
+   "conf": {
+    "src": "B",
+    "lv": "중간",
+    "r": 1.5,
+    "dh": 3,
+    "rel": 4.0
+   }
+  },
+  {
    "id": "f8f5998c910f",
    "date": "2026-12-24",
    "ts": "2026-12-24T01:01",
@@ -74,6 +351,46 @@
     "r": 5,
     "dh": 0,
     "rel": 0.0
+   }
+  },
+  {
+   "id": "b5739c990553",
+   "date": "2026-12-23",
+   "ts": "2026-12-23T23:22",
+   "title": "Building aviation readiness where it matters most",
+   "source": "Army.mil",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUDNYLVVxbjY1UnFoOVRiaGhEU3lSTVB6Z0RlNmM3RWh0SjdwaUlydVltY0xXSDhCZmdRdlVhV292X1FkRHl4VTl2ekZCNTlwVExvTG1VcktLRWZlVWhScHBTbkVTVlRTSl9aWUVxWWpmZl9fTzQ5Wk85dm5SZURNMVZDLWtUa05PVVcxU2l30gGTAUFVX3lxTE9OOFU3ZlJsOFp5ckJ2ZXdHN1RnY3BNT05iU1R5UUxEbk41UXNUa25zWlZydXVad0tTTWtlQ0wxOEotNzlkZ3k0MWdlOVZzTUVXWVFJSkN2bzBSMFlKVUpsbkpXNldBNmtYV3lpZy0yN3JQNlRvUnBIY0NnNndORUVLb0NvOE5qODNXQ2lZQnNSS0tiSQ?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 3.0,
+   "also": [],
+   "origin": "rss",
+   "src": "armymil",
+   "hint": "us",
+   "q": "",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 2.5,
+    "dh": 1,
+    "rel": 3.0
    }
   },
   {
@@ -406,8 +723,14 @@
    "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
    "lang": "ko",
    "summary": "국내 조달계획 · 제9121부대 · 용역 · 수의계약 · 발주예정 2026.12 · 계약준비중(낙찰단가처리중) · 판단번호 56298",
-   "score": 2.5,
-   "also": [],
+   "score": 3.5,
+   "also": [
+    {
+     "source": "국방전자조달(D2B) · 육군 제37보병사단",
+     "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+     "title": "[조달계획] 27년 사단 음식물류 폐기물 위탁처리 용역"
+    }
+   ],
    "origin": "api",
    "src": "d2b-api",
    "hint": "kr",
@@ -595,6 +918,79 @@
    "q": "sam",
    "cats": [
     "mro"
+   ],
+   "kw": [
+    "MRO"
+   ],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 1,
+    "rel": 3.0
+   }
+  },
+  {
+   "id": "fda694ee0b5f",
+   "date": "2026-12-23",
+   "ts": "2026-12-23T09:00",
+   "title": "Winn Army Community Hospital (Wach), Sustainment & Decommissioning Of Backup Generator And Transformer At Wach",
+   "source": "SAM.gov · Dept Of The Army",
+   "url": "https://sam.gov/workspace/contract/opp/dc544e7022084f4cb72f9701655b760d/view",
+   "lang": "en",
+   "summary": "Solicitation · W9124M-27-Q-A007 · DEPT OF THE ARMY > AMC · 마감 2027-01-08",
+   "score": 3.5,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "log"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 1,
+    "rel": 3.5
+   }
+  },
+  {
+   "id": "e43b49a9e290",
+   "date": "2026-12-23",
+   "ts": "2026-12-23T09:00",
+   "title": "427_2S Lcs 1 Class Waterjet And Impeller Shaft Overhaul Contract_Fy26",
+   "source": "SAM.gov · Dept Of The Navy",
+   "url": "https://sam.gov/workspace/contract/opp/830846c299424fa69963c62eb8e44e51/view",
+   "lang": "en",
+   "summary": "Solicitation · N6449826R0018 · DEPT OF THE NAVY > NAVSEA · 마감 2027-01-19",
+   "score": 3.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "mro",
+    "ind"
    ],
    "kw": [
     "MRO"

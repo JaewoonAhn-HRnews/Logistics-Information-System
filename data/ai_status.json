@@ -1,10 +1,10 @@
 {
- "checked": "2026-12-24 01:01",
+ "checked": "2026-12-24 10:49",
  "has_key": true,
  "key_kind": "sk-ant-usr…",
  "model": "claude-sonnet-5-5",
  "ok": true,
- "calls_ok": 9,
- "calls_fail": 0,
- "last_err": ""
+ "calls_ok": 2,
+ "calls_fail": 5,
+ "last_err": "HTTP 400: HTTP Error 400: Bad Request"
 }
