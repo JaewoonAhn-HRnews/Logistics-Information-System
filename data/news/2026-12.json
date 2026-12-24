@@ -2,6 +2,90 @@
  "month": "2026-12",
  "articles": [
   {
+   "id": "2f79a745b7ec",
+   "date": "2026-12-24",
+   "ts": "2026-12-24T19:54",
+   "title": "Text - H.R.8747 - 119th Congress (2025-2026): K–12 AI Literacy and Readiness Act of 2026",
+   "source": "Congress.gov",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQY2ZCY0Q4dUlPZHRjMW50aXljUHloUXF1a0U4ZWsyU05icVRNcldHYmdMMy1zR21JQXg0VS1QWmw0eGNaRDhoUmwzckxYeHo5UlVLNTRxWnFOcXcwX2h0aWJ6alJ5ZkdXMnN0TGtsYkRRVmIzT0NMc01LZ3lkNUlBblM2bnl3V3ZYenR2N3pqem5GQmZtdUlXQXNwdw?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 3.5,
+   "also": [],
+   "origin": "rss",
+   "src": "crs",
+   "hint": "us",
+   "q": "",
+   "cats": [
+    "ai",
+    "ram",
+    "policy"
+   ],
+   "kw": [
+    "AI",
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 4.5,
+    "dh": 1,
+    "rel": 3.5
+   }
+  },
+  {
+   "id": "3c50cc887040",
+   "date": "2026-12-24",
+   "ts": "2026-12-24T17:32",
+   "title": "AI 팩토리·국방 AX 힘주는 네이버클라우드",
+   "source": "매일경제",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4telAybXptSDJFQndWT1RYN0VhY0ZDNXpxLVJFQ25CNzM3b29hNlNsSl9PNWlwRk40S1dNLWxVY1BYc0Y4UGxYSUE4Zy1yQQ?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 4.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": null,
+   "q": "국방 정비 인공지능",
+   "cats": [
+    "sys",
+    "ai"
+   ],
+   "kw": [
+    "AI",
+    "클라우드",
+    "국방 AX"
+   ],
+   "ents": [],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "lis"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 1.5,
+    "dh": 1,
+    "rel": 4.0
+   }
+  },
+  {
    "id": "92d4516c77e0",
    "date": "2026-12-24",
    "ts": "2026-12-24T10:49",
@@ -723,7 +807,7 @@
    "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
    "lang": "ko",
    "summary": "국내 조달계획 · 제9121부대 · 용역 · 수의계약 · 발주예정 2026.12 · 계약준비중(낙찰단가처리중) · 판단번호 56298",
-   "score": 3.5,
+   "score": 2.5,
    "also": [
     {
      "source": "국방전자조달(D2B) · 육군 제37보병사단",
@@ -1009,6 +1093,39 @@
     "r": 5,
     "dh": 1,
     "rel": 3.0
+   }
+  },
+  {
+   "id": "880530f436c9",
+   "date": "2026-12-23",
+   "ts": "2026-12-23T09:00",
+   "title": "Logistics Analyst (Toa Support) And Administrative Assistant Services",
+   "source": "SAM.gov · Dept Of The Navy",
+   "url": "https://sam.gov/workspace/contract/opp/69aa9e98c35146bbaf2493f3acba0353/view",
+   "lang": "en",
+   "summary": "Combined Synopsis/Solicitation · N0024427Q0018 · DEPT OF THE NAVY > NAVSUP · 마감 2026-12-31",
+   "score": 2.5,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "log"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5.5,
+    "dh": 0,
+    "rel": 2.5
    }
   },
   {
@@ -2522,7 +2639,7 @@
    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxORWJWTVBSaVhIZ2tuTHltV0dNUk53SzhZQkJQZ1ExSTNkemhYclpYa1oyc0JXZUdTU3Y3R043VkRvYzJlb0ZjbjFHVV9oSDJYOHp4aWswbWduWE5IT01HZlN3LVUtanAxUEZBR0tuMUE3emJlM2NTSnFXMm1BaUFHUEU0bzg1WVAyM1V1OGlhblhfZ1pyOWwydEFXU2xKZFFVdmJoR1BLN3NPQjdxR21ZX1owUlk2b3VjTVBLNEhqMHFvMl9jQXpRVGhpcmMzMHdzT3ZXVnF4OEFhTTUycjNmbWJXeDFuNk9qXzhVV3dVMzlQaWhP?oc=5",
    "lang": "en",
    "summary": "",
-   "score": 5.5,
+   "score": 4.0,
    "also": [],
    "origin": "rss",
    "src": "armymil",

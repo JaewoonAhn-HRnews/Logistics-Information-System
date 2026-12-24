@@ -1,10 +1,11 @@
 {
- "checked": "2026-12-24 10:49",
+ "checked": "2026-12-25 00:57",
  "has_key": true,
  "key_kind": "sk-ant-usr…",
  "model": "claude-sonnet-5-5",
- "ok": true,
- "calls_ok": 2,
- "calls_fail": 5,
+ "ok": false,
+ "err": "HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i",
+ "calls_ok": 0,
+ "calls_fail": 8,
  "last_err": "HTTP 400: HTTP Error 400: Bad Request"
 }
