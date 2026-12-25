@@ -2,6 +2,84 @@
  "month": "2026-12",
  "articles": [
   {
+   "id": "0741a979a10f",
+   "date": "2026-12-25",
+   "ts": "2026-12-25T09:37",
+   "title": "U.S. Department of War says Navy team will lead engineering for joint laser weapons scaling to 500 kW",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/u-s-department-of-war-says-navy-team-will-lead-engineering-for-joint-laser-weapons-scaling-to-500-kw/",
+   "lang": "en",
+   "summary": "A Navy team in California will lead the engineering and logistics work for the Pentagon's Joint Laser Weapon System (JLWS), a program to give every branch of the military powerful lasers to shoot down cruise missiles and drones.",
+   "score": 4.5,
+   "also": [],
+   "origin": "rss",
+   "src": "defindeu",
+   "hint": "eu",
+   "q": "",
+   "cats": [
+    "log"
+   ],
+   "kw": [],
+   "ents": [
+    "미 국방부"
+   ],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "conf": {
+    "src": "B",
+    "lv": "중간",
+    "r": 4.5,
+    "dh": 1,
+    "rel": 4.5
+   }
+  },
+  {
+   "id": "1488013b1dd5",
+   "date": "2026-12-25",
+   "ts": "2026-12-25T06:04",
+   "title": "DoD seeks to overhaul contractor profit policy",
+   "source": "Federal News Network (Defense)",
+   "url": "https://federalnewsnetwork.com/acquisition-policy/2026/12/dod-seeks-to-overhaul-contractor-profit-policy/",
+   "lang": "en",
+   "summary": "“It would be a significant shift because it moves from contract-by-contract analysis to a broader defense industrial base analysis,” Alan Chvotkin said.",
+   "score": 4.0,
+   "also": [],
+   "origin": "rss",
+   "src": "fnn",
+   "hint": "us",
+   "q": "",
+   "cats": [
+    "mro",
+    "policy",
+    "ind"
+   ],
+   "kw": [
+    "MRO"
+   ],
+   "ents": [
+    "미 국방부"
+   ],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "B",
+    "lv": "중간",
+    "r": 4.5,
+    "dh": 1,
+    "rel": 4.0
+   }
+  },
+  {
    "id": "2f79a745b7ec",
    "date": "2026-12-24",
    "ts": "2026-12-24T19:54",
@@ -1285,6 +1363,46 @@
    ],
    "kind": "contract",
    "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 2.5,
+    "dh": 1,
+    "rel": 3.0
+   }
+  },
+  {
+   "id": "3170c1ea07da",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T17:00",
+   "title": "AER Loans and Financial Readiness",
+   "source": "Army.mil",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5TOXZSUUNNSWxkdGQ3ZnVfOFhqQW9Pemcwbm5lQ0xUcU1rcEQ0WW5vTHl4bW9iNS1JX21scFdUT2R4eGctNjRvUVcwdl8zZVBxenp1RXpsa0VEdEN1aUxFelhKclZsUUp3TmYxQ19Yc0d4T1ZBNmcw?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 3.0,
+   "also": [],
+   "origin": "rss",
+   "src": "armymil",
+   "hint": "us",
+   "q": "",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
    "conf": {
     "src": "A",
     "lv": "낮음",
