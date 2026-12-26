@@ -2,6 +2,42 @@
  "month": "2026-12",
  "articles": [
   {
+   "id": "39b43a5e7306",
+   "date": "2026-12-27",
+   "ts": "2026-12-27T00:16",
+   "title": "[조달계획] 26-육-353 27년 비용분석모델 SW 유지보수 용역",
+   "source": "국방전자조달(D2B) · 육군본부",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 육군본부 · 용역 · 수의계약 · 발주예정 2026.12 · 조달판단완료 · 판단번호 58260",
+   "score": 1.0,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [
+    "육군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 6.0,
+    "dh": 0,
+    "rel": 1.0
+   }
+  },
+  {
    "id": "ca71d8bf670b",
    "date": "2026-12-26",
    "ts": "2026-12-26T00:59",

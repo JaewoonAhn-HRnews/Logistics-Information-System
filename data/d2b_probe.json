@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26 10:40",
+ "at": "2026-12-27 00:16",
  "base": "https://apis.data.go.kr/1690000/PrcurePlanInfoService",
  "ops": {
   "getDmstcPrcurePlanList": {
