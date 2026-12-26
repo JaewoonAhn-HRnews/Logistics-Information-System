@@ -518,6 +518,46 @@
    }
   },
   {
+   "id": "abc240eeb81f",
+   "date": "2026-12-24",
+   "ts": "2026-12-24T05:28",
+   "title": "Alpha Injenuity beats out four to win Navy Commander, Naval Surface Group Central Readiness Support task",
+   "source": "OrangeSlices AI",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPX2w0dlhXRy13RjJlUWd5U2pGeDJKZnpvTzU4THhQLWNnWlpDLXpsRjNXQlAwLWE2MG5CcXQ5cXJFYzFkc1JiM0RnT21uV1NuNE01UjNqXzA1dHphWkF6bWpBS2xZWDNlRTI4Nnk4aXlRWVJfSE1USTdtdjhrRExYeExhbFlKTXJQaEZodmZNbFFRcXZ4Q1hkNnYxei1mOGVsODJRdlNsUEpmbjhKU3JkT3B0OTB3RDgtX0xsbkJybE5kb1JlTk5Z?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 4.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": "us",
+   "q": "Marine Corps logistics AI",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 3.5,
+    "dh": 1,
+    "rel": 4.0
+   }
+  },
+  {
    "id": "8336e4501ec0",
    "date": "2026-12-24",
    "ts": "2026-12-24T02:11",
