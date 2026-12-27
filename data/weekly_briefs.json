@@ -297,16 +297,16 @@
      "d": 2
     },
     {
-     "k": "eu",
-     "now": 3,
-     "prev": 3,
-     "d": 0
-    },
-    {
      "k": "etc",
      "now": 3,
      "prev": 1,
      "d": 2
+    },
+    {
+     "k": "eu",
+     "now": 3,
+     "prev": 3,
+     "d": 0
     }
    ],
    "domains": [
@@ -2715,16 +2715,16 @@
      "d": 8
     },
     {
-     "k": "lis",
-     "now": 12,
-     "prev": 8,
-     "d": 4
-    },
-    {
      "k": "fcst",
      "now": 12,
      "prev": 15,
      "d": -3
+    },
+    {
+     "k": "lis",
+     "now": 12,
+     "prev": 8,
+     "d": 4
     }
    ],
    "kinds": [
@@ -7101,12 +7101,12 @@
        ]
       },
       {
-       "d": "2026-10-21",
-       "t": "미 국방부, AI 기반 군수망 혁신을 위한 전군 데이터 통합 추진",
-       "s": "MeriTalk",
-       "u": "https://www.meritalk.com/articles/dod-officials-detail-push-to-make-data-ready-for-mission-ai/",
-       "nl": 76,
-       "id": null,
+       "d": "2026-11-09",
+       "t": "DLA 무기체계 지원사령부 신설",
+       "s": "Defense Logistics Agency (DLA) (.mil)",
+       "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRDNDUFJsY0NjTUNZcWVPYmQ0SzVFdFZJTldRUGRKd1p1UTlwUnk2RVpfYy1vb2pmWEN6RzNYZjNBV1FpQjM2N1YxRG1oQ3lHelV0UzB4aTdieUh1NGpCMWRuSFhWWUZaMlA3c3B0ejBzYmJyYmNYdnNERUFhUUpiaWc4cEd0LVp0b3ZWOGlTRVdtc0dPYl9La3V3NGIwOE1SMXNwbkRWWHhCczNpVmpqQ1diVTdBNE9QdGd2aVdWUWxZOHBKYXlUWk5fajlRU2wzVkF0NQ?oc=5",
+       "nl": null,
+       "id": "b23d1ac8e18d",
        "k": [
         "DLA"
        ]
@@ -10172,8 +10172,8 @@
   },
   "reg": {
    "us": {
-    "n": 44,
-    "d": -33,
+    "n": 45,
+    "d": -32,
     "top": [
      "df9e45368796",
      "218a8d0dc464",
@@ -10214,16 +10214,16 @@
   "cmp": {
    "prev": "2026-W51",
    "prev_label": "2026년 51주차(12.14~12.20)",
-   "n": 78,
+   "n": 79,
    "pn": 143,
-   "d": -65,
+   "d": -64,
    "pct": -45,
    "regions": [
     {
      "k": "us",
-     "now": 44,
+     "now": 45,
      "prev": 77,
-     "d": -33
+     "d": -32
     },
     {
      "k": "kr",
@@ -10247,9 +10247,9 @@
    "domains": [
     {
      "k": "wpn",
-     "now": 50,
+     "now": 51,
      "prev": 101,
-     "d": -51
+     "d": -50
     },
     {
      "k": "fcst",
@@ -10273,9 +10273,9 @@
     },
     {
      "k": "news",
-     "now": 33,
+     "now": 34,
      "prev": 42,
-     "d": -9
+     "d": -8
     },
     {
      "k": "policy",
