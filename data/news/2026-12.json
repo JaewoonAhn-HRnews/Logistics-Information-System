@@ -2,6 +2,212 @@
  "month": "2026-12",
  "articles": [
   {
+   "id": "424026fcb429",
+   "date": "2026-12-29",
+   "ts": "2026-12-29T04:26",
+   "title": "[조달계획] 00전대 정비대대 본부 신축-YL형 울타리",
+   "source": "국방전자조달(D2B) · 공군제15특수임무비행단",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 공군제15특수임무비행단 · 구매 · 수의계약 · 발주예정 2026.12 · 계약완료 · 판단번호 58501",
+   "score": 2.5,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "mro",
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [
+    "공군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 6.0,
+    "dh": 1,
+    "rel": 2.5
+   }
+  },
+  {
+   "id": "0461901d53b1",
+   "date": "2026-12-29",
+   "ts": "2026-12-29T04:26",
+   "title": "[조달계획] 관사 및 주거시설 수리부품 구매",
+   "source": "국방전자조달(D2B) · 육군항공사령부",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 육군항공사령부 · 구매 · 수의계약 · 발주예정 2026.12 · 조달판단중 · 판단번호 58509",
+   "score": 3.5,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "parts",
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [
+    "육군"
+   ],
+   "axes": [
+    "parts"
+   ],
+   "region": "kr",
+   "domains": [
+    "fcst"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 6.0,
+    "dh": 1,
+    "rel": 3.5
+   }
+  },
+  {
+   "id": "bbf12eb5da44",
+   "date": "2026-12-28",
+   "ts": "2026-12-28T14:53",
+   "title": "현대로템, K2 전차 공급망 확대…해병대 첫 진출",
+   "source": "스페셜경제",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoUE05ZFlSNFpJdy1KbHdjek80Y3o1YktPTmdwUHpaaDc2NkFHNndBOVExb3FEWklTd25ka3VQelNybkQxZ1d2c04wbHFFREs0MzlyWUpHVzV5bHc4RFNFc3o5OE0xMW5CWk9ZTA?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 4.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": "kr",
+   "q": "방위사업청 군수 사업",
+   "cats": [
+    "log"
+   ],
+   "kw": [
+    "공급망"
+   ],
+   "ents": [
+    "해병대",
+    "현대로템",
+    "K2 전차"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn",
+    "lis"
+   ],
+   "kind": "news",
+   "plat": [
+    "ground"
+   ],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 10.0,
+    "dh": 2,
+    "rel": 4.0
+   }
+  },
+  {
+   "id": "cbf902546bdd",
+   "date": "2026-12-28",
+   "ts": "2026-12-28T14:39",
+   "title": "김유원 네이버클라우드 AI 팩토리·국방 AX에 힘 싣고 있는데, 해킹 악재에 신뢰 '흔들'",
+   "source": "비즈니스포스트",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1fZ09JanlrWnRyZEFiZWNxVkxHVGR0WFpIamJZeHd5Z0tNUVBCRFdhaWt4MkpnZnlURUotV2hDQkNxd1JZQlJlV0NLYk11TE55LVJ3OE5WMFBBblJJRzhaVlNlai1JYTM4bWJaQndQVVp4UmM?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 4.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": null,
+   "q": "국방 AX 인공지능 전환",
+   "cats": [
+    "sys",
+    "ai"
+   ],
+   "kw": [
+    "AI",
+    "클라우드",
+    "국방 AX"
+   ],
+   "ents": [],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "lis"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 1.5,
+    "dh": 1,
+    "rel": 4.0
+   }
+  },
+  {
+   "id": "133db54a1c77",
+   "date": "2026-12-28",
+   "ts": "2026-12-28T12:30",
+   "title": "US, South Korea logged fewer military exercises in 2026 despite call for readiness",
+   "source": "Stars and Stripes",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQN21hOXotTnA1alNkdEhYNmFvX09hNUluOXJlY1pwSThzbXlSUXgzVnV1c3Fic2dWZlJUSW1PNlNrcTVia29Ld1ozcUg5b2YxMEc4NzctOU9pR3Y5S3BZb0ZqNHRzQlNXRDg1bHNyS2pYZEI2RTFUX1VjZG5sZ0hKYWJWa01FQmFEeTkyX0xJLURQVWFGMElZaU84aW1QZE1JQjNkaHBRNzZsZE1JZXlWQw?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 4.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": null,
+   "q": "aircraft readiness maintenance data military",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 2,
+    "dh": 1,
+    "rel": 4.0
+   }
+  },
+  {
    "id": "39627ad15690",
    "date": "2026-12-28",
    "ts": "2026-12-28T10:38",
@@ -106,6 +312,113 @@
     "src": "A",
     "lv": "낮음",
     "r": 6.0,
+    "dh": 0,
+    "rel": 1.0
+   }
+  },
+  {
+   "id": "28f376685117",
+   "date": "2026-12-28",
+   "ts": "2026-12-28T10:35",
+   "title": "제논-키페어, 양자내성암호 기반 AI 플랫폼 개발 협력…금융·방산 공략",
+   "source": "전자신문",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE52YkJuSEhtb2hkVXFZT01WZlB0MFJ5TnNXeDdIMXYtVjF0dWl1RzZpTlI5YW1kQnB3RU54VEtNaXQ2SUVBNlFwemI4VEEyZw?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 3.0,
+   "also": [],
+   "origin": "rss",
+   "src": "etnewsdef",
+   "hint": "kr",
+   "q": "",
+   "cats": [
+    "sys",
+    "ai"
+   ],
+   "kw": [
+    "AI"
+   ],
+   "ents": [],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "lis"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "B",
+    "lv": "낮음",
+    "r": 4.0,
+    "dh": 1,
+    "rel": 3.0
+   }
+  },
+  {
+   "id": "084c52007a3b",
+   "date": "2026-12-28",
+   "ts": "2026-12-28T09:00",
+   "title": "Request For Information (Rfi) Enterprise Agreements Service Center (Easc) Business, Technical, And Analytics Support",
+   "source": "SAM.gov · Dept Of The Navy",
+   "url": "https://sam.gov/workspace/contract/opp/efc264fac9a340f8bec6e472ebc3e059/view",
+   "lang": "en",
+   "summary": "Sources Sought · N6600127Q3510 · DEPT OF THE NAVY > SPAWAR · 마감 2027-01-15",
+   "score": 1.5,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "ai"
+   ],
+   "kw": [
+    "빅데이터"
+   ],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 0,
+    "rel": 1.5
+   }
+  },
+  {
+   "id": "5d3a0503ce9e",
+   "date": "2026-12-28",
+   "ts": "2026-12-28T09:00",
+   "title": "Indefinite Delivery Indefinite Quantity (Idiq) Multiple Award Contract (Mac) For Outsourcing Work On Availabilities On All Submarines",
+   "source": "SAM.gov · Dept Of The Navy",
+   "url": "https://sam.gov/workspace/contract/opp/197946cb6c2c4099bd342b56d8549be6/view",
+   "lang": "en",
+   "summary": "Solicitation · N0002427R4320 · DEPT OF THE NAVY > NAVSEA · 마감 2026-12-31",
+   "score": 1.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "ind"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
     "dh": 0,
     "rel": 1.0
    }
