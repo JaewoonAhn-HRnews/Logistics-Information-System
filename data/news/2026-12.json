@@ -2,6 +2,158 @@
  "month": "2026-12",
  "articles": [
   {
+   "id": "39627ad15690",
+   "date": "2026-12-28",
+   "ts": "2026-12-28T10:38",
+   "title": "[조달계획] '27년 음식물류폐기물 처리 용역",
+   "source": "국방전자조달(D2B) · 제31보병사단",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 제31보병사단 · 용역 · 수의계약 · 발주예정 2026.12 · 계약준비중(낙찰단가처리중) · 판단번호 00088",
+   "score": 1.5,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "log",
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "kr",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 0,
+    "rel": 1.5
+   }
+  },
+  {
+   "id": "1c48c8f34d36",
+   "date": "2026-12-28",
+   "ts": "2026-12-28T10:38",
+   "title": "[조달계획] 2027년도 국내 학술 데이터베이스 구독 계약",
+   "source": "국방전자조달(D2B) · 방위사업청(운영지원과)",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 방위사업청(운영지원과) · 구매 · 수의계약 · 발주예정 2026.12 · 조달판단완료 · 판단번호 58430",
+   "score": 1.0,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [
+    "방위사업청"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 6.0,
+    "dh": 0,
+    "rel": 1.0
+   }
+  },
+  {
+   "id": "4f3a6317ef18",
+   "date": "2026-12-28",
+   "ts": "2026-12-28T10:38",
+   "title": "[조달계획] (2단계)AI, 빅데이터 기반 기뢰전작전지원체계 구축",
+   "source": "국방전자조달(D2B) · 국군재정관리단",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 국군재정관리단 · 용역 · 수의계약 · 발주예정 2026.12 · 계약완료 · 판단번호 56580",
+   "score": 1.0,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "ai",
+    "policy",
+    "ind"
+   ],
+   "kw": [
+    "AI",
+    "빅데이터"
+   ],
+   "ents": [],
+   "axes": [],
+   "region": "kr",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 6.0,
+    "dh": 0,
+    "rel": 1.0
+   }
+  },
+  {
+   "id": "eaff559c0503",
+   "date": "2026-12-28",
+   "ts": "2026-12-28T07:47",
+   "title": "[WHY] Why Is the U.S. Air Force Using Quantum Computers to Manage Military Aircraft Parts Inventory?",
+   "source": "저스트 이코노믹스",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuQktMc2pEZEF4d0RLVTRkb2RQNTJ6MmtNQnhFcHc3bjB4a0VHajM4Qkl2WTgzcjlLenhRek1JYjBpUTZ3U1ZVdzZzWVhFRWJZRmpMbHFlTHZKcm4xejJV?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 5.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": null,
+   "q": "military logistics AI",
+   "cats": [
+    "parts"
+   ],
+   "kw": [
+    "재고관리"
+   ],
+   "ents": [],
+   "axes": [
+    "parts"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn",
+    "fcst"
+   ],
+   "kind": "news",
+   "plat": [
+    "air"
+   ],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 5,
+    "dh": 1,
+    "rel": 5.0
+   }
+  },
+  {
    "id": "5c2abebdd02a",
    "date": "2026-12-28",
    "ts": "2026-12-28T00:39",
@@ -110,6 +262,43 @@
     "r": 0.5,
     "dh": 1,
     "rel": 3.5
+   }
+  },
+  {
+   "id": "efef3536773f",
+   "date": "2026-12-27",
+   "ts": "2026-12-27T09:00",
+   "title": "3040 Major Overhaul Kit",
+   "source": "SAM.gov · Dept Of The Navy",
+   "url": "https://sam.gov/workspace/contract/opp/a6557b235780408a87090e1cc7326f31/view",
+   "lang": "en",
+   "summary": "Solicitation · N0040627Q0109 · DEPT OF THE NAVY > NAVSUP · 마감 2026-01-08",
+   "score": 3.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "mro"
+   ],
+   "kw": [
+    "MRO"
+   ],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5.5,
+    "dh": 1,
+    "rel": 3.0
    }
   },
   {
