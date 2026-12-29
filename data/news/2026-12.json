@@ -2,6 +2,411 @@
  "month": "2026-12",
  "articles": [
   {
+   "id": "a3011a07afcd",
+   "date": "2026-12-29",
+   "ts": "2026-12-29T12:59",
+   "title": "[조달계획] 2027년 스마트교실 교육망 유지보수",
+   "source": "국방전자조달(D2B) · 공군교육사령부",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 공군교육사령부 · 용역 · 수의계약 · 발주예정 2026.12 · 조달판단중 · 판단번호 58629",
+   "score": 1.0,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [
+    "공군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 6.0,
+    "dh": 0,
+    "rel": 1.0
+   }
+  },
+  {
+   "id": "b3f211cb2900",
+   "date": "2026-12-29",
+   "ts": "2026-12-29T12:59",
+   "title": "[조달계획] 26-136 공기충전기 외주정비",
+   "source": "국방전자조달(D2B) · 공군제38전투비행전대",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 공군제38전투비행전대 · 용역 · 수의계약 · 발주예정 2026.12 · 조달판단완료 · 판단번호 58645",
+   "score": 3.5,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "mro",
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [
+    "공군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 6.0,
+    "dh": 1,
+    "rel": 3.5
+   }
+  },
+  {
+   "id": "7e238aeb5e39",
+   "date": "2026-12-29",
+   "ts": "2026-12-29T12:59",
+   "title": "[조달계획] 26-육-360 '27년 노코드 기반 AI실습플랫폼 유지보수",
+   "source": "국방전자조달(D2B) · 육군본부",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 육군본부 · 용역 · 수의계약 · 발주예정 2026.12 · 조달판단완료 · 판단번호 58625",
+   "score": 3.0,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "sys",
+    "ai",
+    "policy",
+    "ind"
+   ],
+   "kw": [
+    "AI"
+   ],
+   "ents": [
+    "육군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "lis"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 6.0,
+    "dh": 1,
+    "rel": 3.0
+   }
+  },
+  {
+   "id": "36aba00b6dbe",
+   "date": "2026-12-29",
+   "ts": "2026-12-29T12:59",
+   "title": "[조달계획] 27년 인터넷 및 모바일 홈페이지 유지보수 용역",
+   "source": "국방전자조달(D2B) · 육군훈련소",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 육군훈련소 · 용역 · 수의계약 · 발주예정 2026.12 · 공고의뢰중 · 판단번호 58648",
+   "score": 1.0,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [
+    "육군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 6.0,
+    "dh": 0,
+    "rel": 1.0
+   }
+  },
+  {
+   "id": "df15b7a1fc45",
+   "date": "2026-12-29",
+   "ts": "2026-12-29T12:59",
+   "title": "[조달계획] 27년 입영장정관리체계 통합 유지보수 용역",
+   "source": "국방전자조달(D2B) · 육군훈련소",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 육군훈련소 · 용역 · 수의계약 · 발주예정 2026.12 · 공고의뢰중 · 판단번호 58652",
+   "score": 1.0,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [
+    "육군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 6.0,
+    "dh": 0,
+    "rel": 1.0
+   }
+  },
+  {
+   "id": "b167c1abe5f9",
+   "date": "2026-12-29",
+   "ts": "2026-12-29T12:59",
+   "title": "[조달계획] 정비고 신축 시설부대비(물가정보지 등)",
+   "source": "국방전자조달(D2B) · 제2공병여단",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 제2공병여단 · 구매 · 수의계약 · 발주예정 2026.12 · 계약완료 · 판단번호 58663",
+   "score": 2.5,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "mro",
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 1,
+    "rel": 2.5
+   }
+  },
+  {
+   "id": "24565c4bb9f0",
+   "date": "2026-12-29",
+   "ts": "2026-12-29T12:59",
+   "title": "[조달계획] '27년 통합사이버교육시스템 유지보수 용역",
+   "source": "국방전자조달(D2B) · 국방대학교",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 국방대학교 · 용역 · 제한경쟁 · 발주예정 2026.12 · 계약완료 · 판단번호 51966",
+   "score": 1.5,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "policy",
+    "ind"
+   ],
+   "kw": [
+    "사이버보안"
+   ],
+   "ents": [],
+   "axes": [],
+   "region": "kr",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 0,
+    "rel": 1.5
+   }
+  },
+  {
+   "id": "19d97f97ebb0",
+   "date": "2026-12-29",
+   "ts": "2026-12-29T12:59",
+   "title": "[조달계획] '27년 도서관리자동화시스템 유지보수 용역",
+   "source": "국방전자조달(D2B) · 국방대학교",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 국방대학교 · 용역 · 수의계약 · 발주예정 2026.12 · 계약완료 · 판단번호 56875",
+   "score": 1.0,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "kr",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 0,
+    "rel": 1.0
+   }
+  },
+  {
+   "id": "738b69b5b6fa",
+   "date": "2026-12-29",
+   "ts": "2026-12-29T12:59",
+   "title": "[조달계획] 27년 기록물관리장비 유지보수용역(27-DB-028)",
+   "source": "국방전자조달(D2B) · 국군의무사령부",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 국군의무사령부 · 용역 · 수의계약 · 발주예정 2026.12 · 계약완료 · 판단번호 57891",
+   "score": 0.0,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "kr",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 6.0,
+    "dh": 0,
+    "rel": 0.0
+   }
+  },
+  {
+   "id": "4c196570d117",
+   "date": "2026-12-29",
+   "ts": "2026-12-29T08:45",
+   "title": "[한국군의 숨은 전투력 ②] 첨단무기도 고장 나면 고철…한국군 정비·군수체계 점검",
+   "source": "뉴스임팩트",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5sZno4UGw0a0lVM29uekgxejF0aWo3aFN3ZGk1Ul9laDZnX29NSXdzVzJkdkM4Sm40OEFxeFN5VXFoWGFDSWY2ZnFRX2U1aFAtREQ2UEYwZHh1MnJ1S2FvWmxNVkFKMVBrM2NsUWxHQm9ZZw?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 7.0,
+   "also": [],
+   "origin": "rss",
+   "src": "kida",
+   "hint": "kr",
+   "q": "",
+   "cats": [
+    "ram",
+    "mro"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 8.0,
+    "dh": 1,
+    "rel": 7.0
+   }
+  },
+  {
+   "id": "bbfb18a1b459",
+   "date": "2026-12-29",
+   "ts": "2026-12-29T08:40",
+   "title": "US Navy 3D-Prints Copper-Nickel Pipe Fittings to Repair Ford-Class Carrier",
+   "source": "Next Gen Defense",
+   "url": "https://nextgendefense.com/us-navy-3d-prints-copper-nickel-pipe-fittings-to-repair-ford-class-carrier/?utm_source=rss&utm_medium=rss&utm_campaign=us-navy-3d-prints-copper-nickel-pipe-fittings-to-repair-ford-class-carrier",
+   "lang": "en",
+   "summary": "Welders at General Dynamics NASSCO-Norfolk helped certify that the printed parts met welding and installation standards before they went into the ship.",
+   "score": 4.0,
+   "also": [],
+   "origin": "rss",
+   "src": "nextgendefense",
+   "hint": "etc",
+   "q": "",
+   "cats": [
+    "parts",
+    "mro"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "conf": {
+    "src": "B",
+    "lv": "중간",
+    "r": 2.5,
+    "dh": 1,
+    "rel": 4.0
+   }
+  },
+  {
    "id": "424026fcb429",
    "date": "2026-12-29",
    "ts": "2026-12-29T04:26",
@@ -420,6 +825,39 @@
     "lv": "낮음",
     "r": 5,
     "dh": 0,
+    "rel": 1.0
+   }
+  },
+  {
+   "id": "2b6e48e41f9a",
+   "date": "2026-12-28",
+   "ts": "2026-12-28T09:00",
+   "title": "Technical Engineering And Analytical Capabilities For Advanced Weapon System Development, Maturation, And Lifecycle Advancements (Aws-Dmla)",
+   "source": "SAM.gov · Dept Of The Air Force",
+   "url": "https://sam.gov/workspace/contract/opp/591eeaa670a141649d64f59ac2d287a6/view",
+   "lang": "en",
+   "summary": "Solicitation · FA8682-27-R-B001 · DEPT OF THE AIR FORCE > AIR FORCE MATERIEL COMMAND · 마감 2027-02-01",
+   "score": 1.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 1,
     "rel": 1.0
    }
   },
