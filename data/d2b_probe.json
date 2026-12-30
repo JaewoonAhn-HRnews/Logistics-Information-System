@@ -1,13 +1,44 @@
 {
- "at": "2026-12-30 11:11",
+ "at": "2026-12-31 01:31",
  "base": "https://apis.data.go.kr/1690000/PrcurePlanInfoService",
  "ops": {
   "getDmstcPrcurePlanList": {
    "ok": true,
    "code": "00",
    "n": 100,
-   "head": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><beffatStndrdOthbcAt>미공개</beffatStndrdOthbcAt><bidMth>단가제</bidMth><budgetAmount>1975395051</budgetAmount><cntrctMth>제한경쟁</cntrctMth><dcsNo>58924</dcsNo><demandYear>2026</demandYear><excutTy>제조</excutTy><orderPr",
+   "head": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><beffatStndrdOthbcAt>미공개</beffatStndrdOthbcAt><bidMth>단가제</bidMth><cntrctMth>제한경쟁</cntrctMth><dcsNo>59072</dcsNo><demandYear>2026</demandYear><excutTy>제조/구매 </excutTy><orderPrearngeMt>202701</orderPrearngeM",
    "sample": [
+    {
+     "beffatStndrdOthbcAt": "미공개",
+     "bidMth": "단가제",
+     "cntrctMth": "제한경쟁",
+     "dcsNo": "59072",
+     "demandYear": "2026",
+     "excutTy": "제조/구매",
+     "orderPrearngeMt": "202701",
+     "ornt": "공군제16전투비행단",
+     "orntCode": "HDL",
+     "progrsSttus": "조달판단중",
+     "progrsSttusCode": "19",
+     "reprsntPrdlstNm": "27년 예성회관 김치류 구매",
+     "spcifyPrcureAt": "N"
+    },
+    {
+     "beffatStndrdOthbcAt": "미공개",
+     "bidMth": "단가제",
+     "budgetAmount": "34189000",
+     "cntrctMth": "제한경쟁",
+     "dcsNo": "59080",
+     "demandYear": "2026",
+     "excutTy": "제조/구매",
+     "orderPrearngeMt": "202701",
+     "ornt": "공군제16전투비행단",
+     "orntCode": "HDL",
+     "progrsSttus": "공고중",
+     "progrsSttusCode": "24",
+     "reprsntPrdlstNm": "27년 예성회관 김치류 구매",
+     "spcifyPrcureAt": "N"
+    },
     {
      "beffatStndrdOthbcAt": "미공개",
      "bidMth": "단가제",
@@ -22,38 +53,6 @@
      "progrsSttus": "공고중",
      "progrsSttusCode": "24",
      "reprsntPrdlstNm": "27-1차 빵류 다수품목 제조",
-     "spcifyPrcureAt": "N"
-    },
-    {
-     "beffatStndrdOthbcAt": "미공개",
-     "bidMth": "총액제",
-     "budgetAmount": "49286000",
-     "cntrctMth": "제한경쟁",
-     "dcsNo": "57215",
-     "demandYear": "2026",
-     "excutTy": "용역",
-     "orderPrearngeMt": "202701",
-     "ornt": "국방출판지원단",
-     "orntCode": "UAC",
-     "progrsSttus": "공고중",
-     "progrsSttusCode": "24",
-     "reprsntPrdlstNm": "2027년 정보화장비 통합 유지보수 용역",
-     "spcifyPrcureAt": "N"
-    },
-    {
-     "beffatStndrdOthbcAt": "미공개",
-     "bidMth": "총액제",
-     "budgetAmount": "139300000",
-     "cntrctMth": "협상에의한계약(전자)",
-     "dcsNo": "58662",
-     "demandYear": "2026",
-     "excutTy": "용역",
-     "orderPrearngeMt": "202701",
-     "ornt": "지상작전사령부",
-     "orntCode": "LDA",
-     "progrsSttus": "공고중",
-     "progrsSttusCode": "24",
-     "reprsntPrdlstNm": "(26I-29) 00부대 드론 실증사업",
      "spcifyPrcureAt": "N"
     }
    ]

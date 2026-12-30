@@ -2,6 +2,132 @@
  "month": "2026-12",
  "articles": [
   {
+   "id": "90520baf8b0c",
+   "date": "2026-12-31",
+   "ts": "2026-12-31T01:31",
+   "title": "[조달계획] 26-270 동력장비 수리부속 4종",
+   "source": "국방전자조달(D2B) · 공군제19전투비행단",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 공군제19전투비행단 · 구매 · 수의계약 · 발주예정 2026.12 · 계약완료 · 판단번호 57647",
+   "score": 5.0,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "parts",
+    "policy",
+    "ind"
+   ],
+   "kw": [
+    "수리부속"
+   ],
+   "ents": [
+    "공군"
+   ],
+   "axes": [
+    "parts"
+   ],
+   "region": "kr",
+   "domains": [
+    "fcst"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 6.0,
+    "dh": 1,
+    "rel": 5.0
+   }
+  },
+  {
+   "id": "c7650cf2e9ea",
+   "date": "2026-12-30",
+   "ts": "2026-12-30T19:28",
+   "title": "Renewing the Armscor Dockyard: Renewing the engineering backbone of South Africa’s naval readiness",
+   "source": "defenceWeb",
+   "url": "https://defenceweb.co.za/company-zones/armscor/renewing-the-armscor-dockyard-renewing-the-engineering-backbone-of-south-africas-naval-readiness/",
+   "lang": "en",
+   "summary": "Behind every naval vessel that safely navigates the seas is an ecosystem of engineering and maintenance. At the Armscor Dockyard [...]",
+   "score": 4.5,
+   "also": [],
+   "origin": "rss",
+   "src": "defenceweb",
+   "hint": "etc",
+   "q": "",
+   "cats": [
+    "ram",
+    "mro"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "etc",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [
+    "naval"
+   ],
+   "conf": {
+    "src": "B",
+    "lv": "중간",
+    "r": 8.5,
+    "dh": 3,
+    "rel": 4.5
+   }
+  },
+  {
+   "id": "5bd036a84e17",
+   "date": "2026-12-30",
+   "ts": "2026-12-30T17:31",
+   "title": "테크엘, 156억원에 디지티 경영권 인수 추진…AI 가전 부품 공략",
+   "source": "전자신문",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAxR2w4MjNyTHhQWGFtS2N0ckk2ZndQWkRHbURTdDdfYnlyVEJnSk93RFdLNUxIeUNFcDF2R1JFT0hoS1RLNS1zdGU2Ym5SZw?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 3.0,
+   "also": [],
+   "origin": "rss",
+   "src": "etnewsdef",
+   "hint": "kr",
+   "q": "",
+   "cats": [
+    "ai",
+    "parts"
+   ],
+   "kw": [
+    "AI"
+   ],
+   "ents": [],
+   "axes": [
+    "parts"
+   ],
+   "region": "kr",
+   "domains": [
+    "fcst"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "B",
+    "lv": "낮음",
+    "r": 4.0,
+    "dh": 1,
+    "rel": 3.0
+   }
+  },
+  {
    "id": "e9f1f28056e3",
    "date": "2026-12-30",
    "ts": "2026-12-30T11:11",
@@ -160,6 +286,44 @@
     "r": 8.0,
     "dh": 1,
     "rel": 3.5
+   }
+  },
+  {
+   "id": "70960fe0d412",
+   "date": "2026-12-30",
+   "ts": "2026-12-30T09:00",
+   "title": "Usns Alan Shepard Bow Thruster Overhaul Parts",
+   "source": "SAM.gov · Dept Of The Navy",
+   "url": "https://sam.gov/workspace/contract/opp/04531bb461b945d78259ef0eed368f53/view",
+   "lang": "en",
+   "summary": "Solicitation · N3220527Q7099 · DEPT OF THE NAVY > MSC · 마감 2027-01-08",
+   "score": 4.5,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "parts",
+    "mro"
+   ],
+   "kw": [
+    "MRO"
+   ],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 5,
+    "dh": 1,
+    "rel": 4.5
    }
   },
   {
@@ -432,6 +596,47 @@
     "lv": "중간",
     "r": 8.5,
     "dh": 2,
+    "rel": 4.0
+   }
+  },
+  {
+   "id": "7aa504b90078",
+   "date": "2026-12-29",
+   "ts": "2026-12-29T18:27",
+   "title": "선도적 부품국산화개발로 방산 강소기업 육성한다",
+   "source": "서울Pn",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1IRnE2bl9LOVd2SV9sd0l5dkRJNTQ4X0dzSUhtNk5iQUxiTEpuUmtXcHl4UmJ1YnNjQi14RjJzTU9OZUdEOFQtTFg3N0JydE5wY0ZjYlpGQkh3eExfVnRtdTdja1JLMHpQQW9wTzJwOWpjdTBMZzM3cHk1Yw?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 4.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": "kr",
+   "q": "방위사업청 군수 사업",
+   "cats": [
+    "parts",
+    "ind"
+   ],
+   "kw": [
+    "국산화"
+   ],
+   "ents": [],
+   "axes": [
+    "parts"
+   ],
+   "region": "kr",
+   "domains": [
+    "fcst"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 4.0,
+    "dh": 1,
     "rel": 4.0
    }
   },
