@@ -2,6 +2,247 @@
  "month": "2026-12",
  "articles": [
   {
+   "id": "e9f1f28056e3",
+   "date": "2026-12-30",
+   "ts": "2026-12-30T11:11",
+   "title": "[조달계획] '27년 AI기반 지하매설물 관리체계 유지보수",
+   "source": "국방전자조달(D2B) · 공군제7항공통신전대",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 공군제7항공통신전대 · 용역 · 수의계약 · 발주예정 2026.12 · 조달판단완료 · 판단번호 58939",
+   "score": 1.5,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "ai",
+    "policy",
+    "ind"
+   ],
+   "kw": [
+    "AI"
+   ],
+   "ents": [
+    "공군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 6.0,
+    "dh": 0,
+    "rel": 1.5
+   }
+  },
+  {
+   "id": "0af19ad924eb",
+   "date": "2026-12-30",
+   "ts": "2026-12-30T11:11",
+   "title": "[조달계획] 유도탄 외주정비 순환용 예비품(FMU 등 2종) 제조",
+   "source": "국방전자조달(D2B) · 육군 탄약지원사령부",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 육군 탄약지원사령부 · 제조/구매 · 수의계약 · 발주예정 2026.12 · 계약완료 · 판단번호 57447",
+   "score": 5.0,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "mro",
+    "log",
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [
+    "육군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [
+    "missile"
+   ],
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 6.0,
+    "dh": 1,
+    "rel": 5.0
+   }
+  },
+  {
+   "id": "319f4e0b31eb",
+   "date": "2026-12-30",
+   "ts": "2026-12-30T11:11",
+   "title": "[조달계획] (주거) 서조마을 관리실 실외기 부품 교체",
+   "source": "국방전자조달(D2B) · 제9965부대",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 제9965부대 · 구매 · 수의계약 · 발주예정 2026.12 · 조달판단중 · 판단번호 58962",
+   "score": 3.5,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "parts",
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [
+    "parts"
+   ],
+   "region": "kr",
+   "domains": [
+    "fcst"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 1,
+    "rel": 3.5
+   }
+  },
+  {
+   "id": "1c7dc90d7f41",
+   "date": "2026-12-30",
+   "ts": "2026-12-30T11:11",
+   "title": "[조달계획] DDG 능동선체냉각장치 외주정비",
+   "source": "국방전자조달(D2B) · 해군군수사령부",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 해군군수사령부 · 제조 · 수의계약 · 발주예정 2026.12 · 수의협상중 · 판단번호 54192",
+   "score": 3.5,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "mro",
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [
+    "해군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [
+    "naval"
+   ],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 8.0,
+    "dh": 1,
+    "rel": 3.5
+   }
+  },
+  {
+   "id": "3a7e5eba3d4d",
+   "date": "2026-12-30",
+   "ts": "2026-12-30T06:56",
+   "title": "Norway says first of 11 Lockheed Martin TPY-4 radars installed, strengthening ‘NATO’s eyes in the north’",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/norway-says-first-of-11-lockheed-martin-tpy-4-radars-installed-strengthening-natos-eyes-in-the-north/",
+   "lang": "en",
+   "summary": "Norway has installed the first of 11 new Lockheed Martin TPY-4 air surveillance radars, a big step in its 15.9 billion kroner plan to overhaul its military radar network by 2030.",
+   "score": 4.0,
+   "also": [],
+   "origin": "rss",
+   "src": "defindeu",
+   "hint": "eu",
+   "q": "",
+   "cats": [
+    "mro"
+   ],
+   "kw": [
+    "MRO"
+   ],
+   "ents": [
+    "Lockheed Martin"
+   ],
+   "axes": [],
+   "region": "eu",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "conf": {
+    "src": "B",
+    "lv": "중간",
+    "r": 4.5,
+    "dh": 1,
+    "rel": 4.0
+   }
+  },
+  {
+   "id": "25f1eafed965",
+   "date": "2026-12-30",
+   "ts": "2026-12-30T02:14",
+   "title": "451st Sustainment Command (Expeditionary) sharpens mission readiness ahead of CSTX 27-01 O",
+   "source": "U.S. Army Reserve (.mil)",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVDN6dWlHalRzV2YtX2kzX1VaM2lJY3B2MDgwMVBzZ00wNXZ4dkR3QWRXZVNjQzVGVE5KbFpYQTNCRGduQ0VXYUxrOFlXRzZ2X2p6WXpqS0xBMGFyci1hTDZQY3g0d2hDLWZqNFZPRUM2WkwxaFVmYTQtdVBzS1RxTWJDNWxPLTVCd2xBVS1UYUxDcENLdTlmUktWSWFiSS1ETGtfRndUSHlSZ1dLMVQ4ZnlJTnczSGpqbmlYdldzM09fTk9OYjFqRmNGNkk3SVVMcEVGUmI2cw?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 5.5,
+   "also": [],
+   "origin": "rss",
+   "src": "armymil",
+   "hint": "us",
+   "q": "",
+   "cats": [
+    "ram",
+    "log"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 2.5,
+    "dh": 2,
+    "rel": 5.5
+   }
+  },
+  {
    "id": "eaab7d6683fb",
    "date": "2026-12-30",
    "ts": "2026-12-30T01:48",
@@ -633,6 +874,111 @@
     "r": 5,
     "dh": 1,
     "rel": 3.0
+   }
+  },
+  {
+   "id": "bdf0a8bd05a1",
+   "date": "2026-12-29",
+   "ts": "2026-12-29T09:00",
+   "title": "No. 2 And No.3 Low Pressure Air Compressor Overhaul And Replacement",
+   "source": "SAM.gov · Dept Of The Navy",
+   "url": "https://sam.gov/workspace/contract/opp/ee674d0a32014f8b9b274725c62bc660/view",
+   "lang": "en",
+   "summary": "Sources Sought · N0040627Q0101 · DEPT OF THE NAVY > NAVSUP · 마감 2027-01-06",
+   "score": 3.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "mro"
+   ],
+   "kw": [
+    "MRO"
+   ],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5.5,
+    "dh": 1,
+    "rel": 3.0
+   }
+  },
+  {
+   "id": "9d00f9b4f957",
+   "date": "2026-12-29",
+   "ts": "2026-12-29T09:00",
+   "title": "Buoys And Billboards Sustainment",
+   "source": "SAM.gov · Dept Of The Air Force",
+   "url": "https://sam.gov/workspace/contract/opp/d413fc67fe8248f2ba6b8b5d6766d2bb/view",
+   "lang": "en",
+   "summary": "Award Notice · FA301627P0008 · DEPT OF THE AIR FORCE > AIR EDUCATION AND TRAINING COMMAND",
+   "score": 3.5,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "log"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 1,
+    "rel": 3.5
+   }
+  },
+  {
+   "id": "d0143c06bfd6",
+   "date": "2026-12-29",
+   "ts": "2026-12-29T09:00",
+   "title": "Mercedes Benz Dump Truck Spares And Oconus Training",
+   "source": "SAM.gov · Dept Of The Army",
+   "url": "https://sam.gov/workspace/contract/opp/902dcc67e794483fbb9b8c5d9d820640/view",
+   "lang": "en",
+   "summary": "Solicitation · W912CH_27_Q_A025 · DEPT OF THE ARMY > AMC · 마감 2027-01-29",
+   "score": 1.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "fcst"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 1,
+    "rel": 1.0
    }
   },
   {
