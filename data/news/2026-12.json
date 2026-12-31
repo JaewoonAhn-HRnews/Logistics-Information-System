@@ -147,6 +147,41 @@
    }
   },
   {
+   "id": "75804879483c",
+   "date": "2026-12-31",
+   "ts": "2026-12-31T09:00",
+   "title": "Boat/Guard Shack/ Trailer Maintenance Services",
+   "source": "SAM.gov · Dept Of The Navy",
+   "url": "https://sam.gov/workspace/contract/opp/3dbdacf3325f44129093b1270a56eb83/view",
+   "lang": "en",
+   "summary": "Combined Synopsis/Solicitation · N6284127Q1601 · DEPT OF THE NAVY > SSP · 마감 2027-01-25",
+   "score": 2.5,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "mro"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 1,
+    "rel": 2.5
+   }
+  },
+  {
    "id": "5c71bf896058",
    "date": "2026-12-31",
    "ts": "2026-12-31T06:06",
@@ -348,6 +383,90 @@
     "r": 4.0,
     "dh": 1,
     "rel": 3.0
+   }
+  },
+  {
+   "id": "316c091e2bc8",
+   "date": "2026-12-30",
+   "ts": "2026-12-30T17:23",
+   "title": "HJ중공업, 해군 고속정 4척 진수…상선·美 MRO까지 빛난 한 해",
+   "source": "프라임경제",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBicXhNVVBpRjBmOFd2eWNDNVRBVVJHS2ZxaEpCM3pVR1d3NUx4eWQ3U2FaX2laYVV4bmlJR19fSFJ5ZmRPNGV4Z1hUOGZZaFZBWFBBNlBPeDNwYUl4V05EX2NmRTNvVlJtNXRMd2J6d2F3QQ?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 4.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": null,
+   "q": "국방 MRO",
+   "cats": [
+    "mro"
+   ],
+   "kw": [
+    "MRO"
+   ],
+   "ents": [
+    "해군",
+    "HJ중공업"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [
+    "naval"
+   ],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 5.5,
+    "dh": 2,
+    "rel": 4.0
+   }
+  },
+  {
+   "id": "040909d10020",
+   "date": "2026-12-30",
+   "ts": "2026-12-30T14:56",
+   "title": "Bell Boeing Awarded $18 Million Navy Contract to Support Osprey Fleet Readiness",
+   "source": "The Defense Watch",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa1ZwMDkyc3V5c01UZml5RWR2eDZTU2F5MDhJV3VBRmdvUmYzMnh6VjhHemctdGUyQTJEWHRLcWdSSFlmN3hlb2d3TlVIdFV5Yko5RDJUQktJSGI4cXdBMGc5WlZLNVA3OEpPWUtibmNiUE5qdVdVSjc4UjI3dWFhMnFTUFJ2bnV4enZHNkUzdnBFY21mcDFz?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 4.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": "us",
+   "q": "weapon system sustainment contract awarded",
+   "cats": [
+    "ram",
+    "ind"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 5.5,
+    "dh": 2,
+    "rel": 4.0
    }
   },
   {
