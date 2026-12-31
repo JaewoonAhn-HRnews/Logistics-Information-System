@@ -2,6 +2,229 @@
  "month": "2026-12",
  "articles": [
   {
+   "id": "69ed1d53cd03",
+   "date": "2026-12-31",
+   "ts": "2026-12-31T10:56",
+   "title": "[조달계획] 공병교군사지리정보체계 지형분석SW(ArcGIS)유지관리",
+   "source": "국방전자조달(D2B) · 육군공병학교",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 육군공병학교 · 구매 · 수의계약 · 발주예정 2026.12 · 계약완료 · 판단번호 58727",
+   "score": 2.5,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "sys",
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [
+    "육군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "lis"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 6.0,
+    "dh": 1,
+    "rel": 2.5
+   }
+  },
+  {
+   "id": "d7c379943661",
+   "date": "2026-12-31",
+   "ts": "2026-12-31T10:56",
+   "title": "[조달계획] '27년 전산장비 유지보수",
+   "source": "국방전자조달(D2B) · 국군간호사관학교",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 국군간호사관학교 · 용역 · 수의계약 · 발주예정 2026.12 · 계약완료 · 판단번호 57444",
+   "score": 1.5,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "sys",
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "lis"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 6.0,
+    "dh": 1,
+    "rel": 1.5
+   }
+  },
+  {
+   "id": "bafff8c7b671",
+   "date": "2026-12-31",
+   "ts": "2026-12-31T10:56",
+   "title": "[조달계획] 27-(백,소) 도서기지 폐기물(음식물류) 처리 용역",
+   "source": "국방전자조달(D2B) · 제9911부대",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 제9911부대 · 용역 · 수의계약 · 발주예정 2026.12 · 계약완료 · 판단번호 56033",
+   "score": 2.5,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "log",
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "kr",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 0,
+    "rel": 2.5
+   }
+  },
+  {
+   "id": "7c2ed06d988e",
+   "date": "2026-12-31",
+   "ts": "2026-12-31T10:56",
+   "title": "[조달계획] (26G062-H)27~28년 교육기재장비 유지보수 용역",
+   "source": "국방전자조달(D2B) · 국군재정관리단",
+   "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+   "lang": "ko",
+   "summary": "국내 조달계획 · 국군재정관리단 · 용역 · 일반경쟁 · 발주예정 2026.12 · 계약준비중(낙찰단가처리중) · 판단번호 52236",
+   "score": 0.0,
+   "also": [],
+   "origin": "api",
+   "src": "d2b-api",
+   "hint": "kr",
+   "q": "d2b:getDmstcPrcurePlanList",
+   "cats": [
+    "policy",
+    "ind"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "kr",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 6.0,
+    "dh": 0,
+    "rel": 0.0
+   }
+  },
+  {
+   "id": "5c71bf896058",
+   "date": "2026-12-31",
+   "ts": "2026-12-31T06:06",
+   "title": "US signals readiness for military force in space amid NATO warning",
+   "source": "Dosya Haber",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNU2FjWUlXVy1KdXNWQTN2MDhZR1pyeEpQMEQ0N3YybFFTOVN3UmZ2aXBrUDFlSDZRVXNVR2NaWG9yRWE3bG50VlNHZWNuMkN4N0h1N3hWSVNQMDdFWkwxVFJtSnpZaG1ubFRncFJKYWpTQ0c4RUp4YnpZaWEtc3pPVkFQSHBKM2hkeHBZQjFqNVlhQ0Noc0oyOXB1cEtSVTd4MTBabUtGNXBqR1hmd0E?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 5.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": null,
+   "q": "military logistics AI",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "eu",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 2,
+    "dh": 1,
+    "rel": 5.0
+   }
+  },
+  {
+   "id": "5d56e62eb7cb",
+   "date": "2026-12-31",
+   "ts": "2026-12-31T02:32",
+   "title": "MICC leader explores contracting impact on Anniston Army Depot modernization",
+   "source": "Army.mil",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNd1FiZk9kUF9LT3RlQm9GWlJydk9BYzRiWWp5cmVDX3UzY0VkSnQ5LWlJMFprT0hCc3lVU1J0Z2hJU01PZ0NhbWQ4OTVURVdmTEFLZkE4cXR4bWtGZ0ZIbXExdkYwOERhYzFFR2xnWmw4ekNUOUl5UWdwYnFjQXJoZkREakwzcGNGU3hUelg2MXZSNXJHN1JfVnFoazg2YzZGblEtUld6QjA5UGxPT05hWTN30gG3AUFVX3lxTE9PTE1RSWRQQWJCdERsalJjbExteWV1YXgyOUd2d0hCY0hTVlRSbU4xUTJCUThxWjhiSzJxeHN0VjdOUUFzSTBpMGVIVkM1S0pESFY1eEhRV0I5YnUwOU1RTU4tMEpNd2I5d0lRdlVEX2JaMGM5eUtadzBzbFFFckVFNHQzakVrdGNFZTZUakstWmh5a2Nxall4VE5NeXh1Y2tDRWRJaUxrbU95d1NKcUU0b1hXSVozQQ?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 3.0,
+   "also": [],
+   "origin": "rss",
+   "src": "armymil",
+   "hint": "us",
+   "q": "",
+   "cats": [
+    "mro"
+   ],
+   "kw": [
+    "창정비"
+   ],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 3.5,
+    "dh": 1,
+    "rel": 3.0
+   }
+  },
+  {
    "id": "90520baf8b0c",
    "date": "2026-12-31",
    "ts": "2026-12-31T01:31",
@@ -324,6 +547,151 @@
     "r": 5,
     "dh": 1,
     "rel": 4.5
+   }
+  },
+  {
+   "id": "0986e22fed97",
+   "date": "2026-12-30",
+   "ts": "2026-12-30T09:00",
+   "title": "Industry Day - Fort Sheridan Area Maintenance Support Activity (Amsa) – Construction Management At Risk Using Other Transaction Authority (Cm@Risk W/Ota)",
+   "source": "SAM.gov · Dept Of The Army",
+   "url": "https://sam.gov/workspace/contract/opp/d62db268fd71499abf4649e335e15717/view",
+   "lang": "en",
+   "summary": "Special Notice · W912QR-27-SHERIDAN-AMSA · DEPT OF THE ARMY > US ARMY CORPS OF ENGINEERS · 마감 2027-01-07",
+   "score": 2.5,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "mro"
+   ],
+   "kw": [],
+   "ents": [
+    "미 육군"
+   ],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5.5,
+    "dh": 1,
+    "rel": 2.5
+   }
+  },
+  {
+   "id": "71633be2d6ed",
+   "date": "2026-12-30",
+   "ts": "2026-12-30T09:00",
+   "title": "Sources Sought Aviation Logistics Maintenance Assessment Team",
+   "source": "SAM.gov · Dept Of The Navy",
+   "url": "https://sam.gov/workspace/contract/opp/ce3706fa2933482d85866f07f188b5cc/view",
+   "lang": "en",
+   "summary": "Sources Sought · N68520-26-RFPREQ-F000000-0186 · DEPT OF THE NAVY > NAVAIR · 마감 2027-01-11",
+   "score": 4.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "mro",
+    "log"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "중간",
+    "r": 5.5,
+    "dh": 1,
+    "rel": 4.0
+   }
+  },
+  {
+   "id": "45d1c8a8e551",
+   "date": "2026-12-30",
+   "ts": "2026-12-30T09:00",
+   "title": "Sources Sought Equipment Procurement And Sustainment (Epas)",
+   "source": "SAM.gov · Dept Of The Navy",
+   "url": "https://sam.gov/workspace/contract/opp/5797dc2b318646778bf6bbb83bf8d3f2/view",
+   "lang": "en",
+   "summary": "Sources Sought · N68520-26-RFPREQ-F000000-0182 · DEPT OF THE NAVY > NAVAIR · 마감 2027-01-11",
+   "score": 3.5,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "log"
+   ],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5.5,
+    "dh": 1,
+    "rel": 3.5
+   }
+  },
+  {
+   "id": "b2389dee0b69",
+   "date": "2026-12-30",
+   "ts": "2026-12-30T09:00",
+   "title": "Lsd-47 # 1 Lpac 5,000 Hr Overhaul 38E9A55118",
+   "source": "SAM.gov · Dept Of The Navy",
+   "url": "https://sam.gov/workspace/contract/opp/4d44b741c3c4439482fe658cee961d05/view",
+   "lang": "en",
+   "summary": "Sources Sought · N0040627D804642 · DEPT OF THE NAVY > NAVSUP · 마감 2027-01-15",
+   "score": 3.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [
+    "mro"
+   ],
+   "kw": [
+    "MRO"
+   ],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5.5,
+    "dh": 1,
+    "rel": 3.0
    }
   },
   {
@@ -842,7 +1210,13 @@
    "lang": "ko",
    "summary": "국내 조달계획 · 육군훈련소 · 용역 · 수의계약 · 발주예정 2026.12 · 공고의뢰중 · 판단번호 58652",
    "score": 1.0,
-   "also": [],
+   "also": [
+    {
+     "source": "국방전자조달(D2B) · 육군본부",
+     "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
+     "title": "[조달계획] 26-육-361 '27년 고속상황전파체계 유지보수용역"
+    }
+   ],
    "origin": "api",
    "src": "d2b-api",
    "hint": "kr",
@@ -1381,6 +1755,46 @@
     "r": 6.0,
     "dh": 1,
     "rel": 3.5
+   }
+  },
+  {
+   "id": "446805d478d5",
+   "date": "2026-12-28",
+   "ts": "2026-12-28T17:00",
+   "title": "Employment Readiness",
+   "source": "Army.mil",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBBcUQ3cnBQeTdBMEhaalE2YmhNZmJlOEVVNG1ONi04cklETWxhNE80bzBHbmxIQ0tfWUpCblFpcV9WcUNINzNUVDdCSnB5SjlkYkNfYWdNdTF4ZWVucXVzaEdsY1ZXWjQ0WDJEb0U0Z3B6cGdnV1R2UA?oc=5",
+   "lang": "en",
+   "summary": "",
+   "score": 3.0,
+   "also": [],
+   "origin": "rss",
+   "src": "armymil",
+   "hint": "us",
+   "q": "",
+   "cats": [
+    "ram"
+   ],
+   "kw": [
+    "가동률·준비태세"
+   ],
+   "ents": [],
+   "axes": [
+    "ram"
+   ],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 2.5,
+    "dh": 1,
+    "rel": 3.0
    }
   },
   {
