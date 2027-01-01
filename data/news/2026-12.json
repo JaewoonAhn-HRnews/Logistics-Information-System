@@ -182,6 +182,37 @@
    }
   },
   {
+   "id": "534e108a0d57",
+   "date": "2026-12-31",
+   "ts": "2026-12-31T09:00",
+   "title": "Swft Fingerprinting Intent To Sole Source",
+   "source": "SAM.gov · Dept Of The Air Force",
+   "url": "https://sam.gov/workspace/contract/opp/7bfae2f2028a41ceb73084c732464e96/view",
+   "lang": "en",
+   "summary": "Special Notice · FA8771W1092 · DEPT OF THE AIR FORCE · 마감 2027-01-11",
+   "score": 1.0,
+   "also": [],
+   "origin": "api",
+   "src": "samgov",
+   "hint": "us",
+   "q": "sam",
+   "cats": [],
+   "kw": [],
+   "ents": [],
+   "axes": [],
+   "region": "us",
+   "domains": [],
+   "kind": "contract",
+   "plat": [],
+   "conf": {
+    "src": "A",
+    "lv": "낮음",
+    "r": 5,
+    "dh": 0,
+    "rel": 1.0
+   }
+  },
+  {
    "id": "5c71bf896058",
    "date": "2026-12-31",
    "ts": "2026-12-31T06:06",
