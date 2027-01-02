@@ -2,6 +2,131 @@
  "month": "2027-01",
  "articles": [
   {
+   "id": "04d729729e01",
+   "date": "2027-01-01",
+   "ts": "2027-01-01T20:24",
+   "title": "[신년사] 김일동 방사청장 “100대 무기체계 공급망 조기경보체계 조속히 완비”",
+   "source": "뉴스로드",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1yQzNPSmYxMGVvN28xSW9FdTFORzNSWkF4bXJ5V1ZMU0NjRHJqTlNwWC1XOEpRTTktRmhkeVRKckFacF9RdW1ZSEU1U0NmRHhhQllTQTBVS3VLMDZsdTRFNDlUTkl2TTFILUp30gFvQVVfeXFMT2x4eUoweW0xcmdmRXlBZUpnLWw0ZThaU2FFRFQ4VXR1dHEzamRkWl9aVFBFdERIUU1nQkZCclY2S2lEbE9YemZsVWZaOXFWRlgyT05mX3I3ZERPVG9oc3NnWFRRUFQ0Z3lpanBsMzFr?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 4.0,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": "kr",
+   "q": "방위사업청 군수 사업",
+   "cats": [
+    "log",
+    "policy"
+   ],
+   "kw": [
+    "공급망"
+   ],
+   "ents": [
+    "방위사업청"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "lis",
+    "wpn"
+   ],
+   "kind": "news",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "C",
+    "lv": "중간",
+    "r": 6.0,
+    "dh": 1,
+    "rel": 4.0
+   }
+  },
+  {
+   "id": "a3219ff15289",
+   "date": "2027-01-01",
+   "ts": "2027-01-01T20:00",
+   "title": "2026 in review: Defense Systems",
+   "source": "Defense One",
+   "url": "https://www.defenseone.com/technology/2027/01/2026-review-defense-systems/417996/",
+   "lang": "en",
+   "summary": "Here are some of the most compelling defense systems stories of the past year. Find the rest of our “2026 in review” lists here: Policy | Business | Tech | Army | Navy | Air Force | Marine Corps | Space Force | Ideas | Threats Army unveils new tank—five years early Built largely of commercial parts, the first M1E3s will head out for testing this summer, the Army’s chief of staff said. January 21, 2026 | Meghann Myers US military has ‘on-orbit’ sp",
+   "score": 4.5,
+   "also": [],
+   "origin": "rss",
+   "src": "defenseone",
+   "hint": "us",
+   "q": "",
+   "cats": [
+    "parts",
+    "policy"
+   ],
+   "kw": [],
+   "ents": [
+    "미 해병대"
+   ],
+   "axes": [],
+   "region": "us",
+   "domains": [
+    "wpn"
+   ],
+   "kind": "policy",
+   "plat": [
+    "ground",
+    "space"
+   ],
+   "conf": {
+    "src": "B",
+    "lv": "중간",
+    "r": 9.5,
+    "dh": 1,
+    "rel": 4.5
+   }
+  },
+  {
+   "id": "abb936dd4dd6",
+   "date": "2027-01-01",
+   "ts": "2027-01-01T16:32",
+   "title": "사진 왼쪽부터 배성훈 윌로그 대표, 정경두 국방혁신기술보안협회 이사장, 신승민 한국해군과학기술학회 학회장이 지난 3일 제주신협연수원에서 국방 스마트 물류 체계 고도화 및 보안 강화를 위한 업무협약(MOU)을 체결한 뒤 협약서를 들어 보이며 기념촬영을 하고",
+   "source": "전자신문",
+   "url": "https://news.google.com/rss/articles/CBMi6w9BVV95cUxOVGtCcnlZZ1VRU2NGY3dKYWF3TnRUanZQczY2M1RkWDZFYUhoLVpyVWtmQVdKTWJuNk9wd3NwQ1I5TXYtbEZSRWFLSGVZbk5lTjBfc2tBWWduekMzZklKQWtzeExxdEZOX0t1ZW5rLW9zUFp1aVgyb0RXMkREdWx0cHFiZEtVRXIyQml6V3BJZ2ZUcTE5azZaYmlZRkZkQ0ZGbjQ2SDVCa19VWm8wS0UzcllneUtrNkF1eFF6T01fbjlKNms3aEVFX3NueXF0VEpNM0xSRHh0NGVCUkwwZGlUejNMRFZ5djVndjRNUXg3cW9nbFFCTVA3b0dXZVdoak95b1p5QjRTeG82SGhwbnBrTU9sYXVXUWJfUjlLOGcyTlFBaTlaOFIwSjA2dmpoUjRqaDRBejQtS05jbTBMOVNYZzFpVlRIUFN1c0tFZThKSjNVRFVNRzlVVlU1TTFWa3RUWE9iMmhXYXdGXzlJcjlmd0EwREJQQmZGbGk4M2NWb2ZrWlBGVEFzSTJkUnZaR1VYNktYOW9jV1FMY0V0SFJjdER3bVp5M1FaYVIySV8zUFJEZEhFN01NbGo0d1VRZUQ5b3JLdEJYQUZDM3ZBZmdhX1dJYXFFaHo2UXF5R0tEcGZsUlpMbE9oblhvdk1oNjBMNVlodTJHUnhBNjFTNjZteUNNWU9YdFBKWGVLVFdITlRNUmhHb0Z6Z243SWVOc2RqODlaMXBxbUZ1U2ttMVpMdkx6bW9BWENiUV9qcUU1THJBOHhSajNIWEFzUkdVVUVmcWZBR0JGX1ZIaHk1NGhzc0NVSnhYRW1VLVhUaEo0bXB3Rk5SenBwM3h3TmZYY1k5d2tjR0hPaWRSLWhReGlsQmFUY281U3ZQYkJYR1dzeGdqdjRiaGZBaU5yR3k2Mk1kckpkdktBRlhuMDh5YjEzT2s1TUs1Q3FMQi00VVJ2ME9uWENFM05HTDFPX2VnZFA2dHlEWFRFRTBxQTFNLWN2NTB6cXk5V2wzWS0teVlyVEIxOHcwakNDS3RLYVdsSlhqcGdfRk9MbHlMaGRFWUxBbk5lWXBNSVh5ZWJEOFZ5MHdib00tZUJXeFNlNkVZbWhoS25BYl9LXzBzUmk0NS1xOG9lTHhZb21uV2w0RGxxQkIzRmRWUF9aRktFclZmRDZrSU85RGdLTG14OUJ5UEhGOUR3ZXFob25IRVVlNHUxTXRrYTFscUE3NVpqM055QldGODE0TUNQczdEcDRjQkYtSXcxVDFydVlaem5pRXA4VjJsY2VCTVNwWWVZcDZvWFhmZ09TWkJmTnl3SDhYWEk4VHRUeHE5dEl6YXpib0cya2pTZFBDajVLRERRM3U5ZzczYnVEMldQT2pzN010c2VUVUFyS09Ra1dTVHRDb3hMZlhpdURmbGVsdFZYV2JmWjhZU0thdF9QeW5oNDdORlBXY2REQzN4VDd1UUlIaFF3QnJjbEJaOWlobDktOEdKd2t4VXhuWHZobFg3U1hzXzJaV204LU42T1g5UmZidTJDdllhWWNtYXpqVWgzTjFFbzFiaVpVTVBQLUZIUUJfQzJqMjQ4VTQwZGc4SlV6SFVxS3ViWG54WXhyWGc2ZjdZc3JBV3FGYjZOcG9lNGYzMkd4SjFVUG5FajdDeGVvbHpqNWtmbFR0YVE3by1KT3pEM2JpbEF4QkZwNF9YZFRNdHhyRGlPOWtXaXA2UWxaYk1za2RhdGFHOTFhb1VzenlHalpjYTFJQjZoQWhMTXFSS3FFNWlDQkRMbU85WjNTR3R4LXlDZXFjd3ZkNk0wa1h1eWRDSnFrQ2xaRU5tTDU5bEF6emFGRFJvLWUtWnJZSFVDSE92bmoxXzBFVlJ6MC1tZXFSUERURGZMY3pkNk1iMzV3RENqUVRSMWZSX09JYzNYRGV0ODlLaDVBT2ExbTJKWU9wZzA2SThXS2xZckxZUzFoYk5aX18ySTZUXzFVclhYTW12d2VFX2VqR1E5a0xHblBYREpYSnJLOUdHRV9xbk81aGZnTGVTZi0tZWUxZzFMUE5tV3FqaWpBUkFDbjByVG1JdllxOGlicDNZRUxBYjZ3R0J3eDYwYTNZejZVdVNaODBTU2hlX3J2ZVR4TnFLV1hmY1dZcDFNVlM2OEdxbGZWUHhoRGZGcWdCNjdzcmNiRzZocEl6akdtTXpXTmpfMlg3czQxMkFHbklrNVhwcTRHUlJjTkRMZ1pBS3VRUE9odnF5c0RCSVZOSm1OMHRwWXUzUFhad1Y3dUZaQnhQMl8yc04wS19mTVlBREhWSV9OMlJib1pOOXBNdWEtYWwyWTZWRVdyb0s1Mk13WHE5SUVGc1d6UmNTVGxkTDdSSUtIS0ctLWxRZENCdWxua0RVYkNFVDFjNmxhY2d2TzNRSXNVUjg3ak1ESWMzck9HMEdYUWQ2SlNZZkpjVFhIT1RVU2I1TE1md2hxSE9oTmJCVkg1NVNobVo2ZDJwWE5GTDRMdC1nUTluYjFzMmpDdHF0RVJaMW13aVN2UUlkUXF6b28zdGMxS3NYWVNzSER0aXM0Q3VRcS1vazRxOXBEcUhwYmZlV1dHXzJ3YzZBQVc4Z2xNNHY2RUtVNWFyYTFIZl9PUVdXSjBRY2NWcUZzRjJGblZqRXZReFJwZkt5RUdVWk5xYy1IaHlXRVdEZmpkZkFBU3NMQlNVVXA3ZXlUVQ?oc=5",
+   "lang": "ko",
+   "summary": "",
+   "score": 4.5,
+   "also": [],
+   "origin": "rss",
+   "src": "gnews",
+   "hint": null,
+   "q": "국방 물류 스마트",
+   "cats": [
+    "log",
+    "ind"
+   ],
+   "kw": [
+    "스마트 물류",
+    "사이버보안"
+   ],
+   "ents": [
+    "해군"
+   ],
+   "axes": [],
+   "region": "kr",
+   "domains": [
+    "lis"
+   ],
+   "kind": "contract",
+   "plat": [],
+   "desc_tried": true,
+   "conf": {
+    "src": "B",
+    "lv": "중간",
+    "r": 5.5,
+    "dh": 1,
+    "rel": 4.5
+   }
+  },
+  {
    "id": "f849d7c9601e",
    "date": "2027-01-01",
    "ts": "2027-01-01T11:06",
@@ -46,7 +171,7 @@
    "url": "https://www.d2b.go.kr/pdb/plan/goodsProcurePlanList.do?key=10",
    "lang": "ko",
    "summary": "국내 조달계획 · 국군재정관리단 · 용역 · 제한경쟁 · 발주예정 2027.01 · 조달판단중 · 판단번호 58424",
-   "score": 1.5,
+   "score": 0.0,
    "also": [],
    "origin": "api",
    "src": "d2b-api",

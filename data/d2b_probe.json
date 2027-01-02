@@ -1,130 +1,18 @@
 {
- "at": "2027-01-02 01:56",
+ "at": "2027-01-02 11:15",
  "base": "https://apis.data.go.kr/1690000/PrcurePlanInfoService",
  "ops": {
   "getDmstcPrcurePlanList": {
-   "ok": true,
-   "code": "00",
-   "n": 27,
-   "head": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><beffatStndrdOthbcAt>미공개</beffatStndrdOthbcAt><bidMth>총액제</bidMth><budgetAmount>1143000</budgetAmount><cntrctMth>일반경쟁</cntrctMth><dcsNo>59305</dcsNo><demandYear>2026</demandYear><excutTy>구매</excutTy><orderPrear",
-   "sample": [
-    {
-     "beffatStndrdOthbcAt": "미공개",
-     "bidMth": "총액제",
-     "budgetAmount": "1143000",
-     "cntrctMth": "일반경쟁",
-     "dcsNo": "59305",
-     "demandYear": "2026",
-     "excutTy": "구매",
-     "orderPrearngeMt": "202701",
-     "ornt": "연평부대",
-     "orntCode": "SFN",
-     "progrsSttus": "계약완료",
-     "progrsSttusCode": "35",
-     "reprsntPrdlstNm": "실내사격장 관급자재(창호)",
-     "spcifyPrcureAt": "N"
-    },
-    {
-     "beffatStndrdOthbcAt": "미공개",
-     "bidMth": "총액제",
-     "budgetAmount": "7924410",
-     "cntrctMth": "일반경쟁",
-     "dcsNo": "59304",
-     "demandYear": "2026",
-     "excutTy": "구매",
-     "orderPrearngeMt": "202701",
-     "ornt": "연평부대",
-     "orntCode": "SFN",
-     "progrsSttus": "계약완료",
-     "progrsSttusCode": "35",
-     "reprsntPrdlstNm": "실내사격장 관급자재(창호)",
-     "spcifyPrcureAt": "N"
-    },
-    {
-     "beffatStndrdOthbcAt": "미공개",
-     "bidMth": "단가제",
-     "budgetAmount": "311271470",
-     "cntrctMth": "제한경쟁",
-     "dcsNo": "59285",
-     "demandYear": "2026",
-     "excutTy": "구매",
-     "orderPrearngeMt": "202701",
-     "ornt": "공군제16전투비행단",
-     "orntCode": "HDL",
-     "progrsSttus": "공고중",
-     "progrsSttusCode": "24",
-     "reprsntPrdlstNm": "27년 예성회관 식자재 구매",
-     "spcifyPrcureAt": "N"
-    }
-   ]
+   "ok": false,
+   "err": "URLError: <urlopen error timed out>"
   },
   "getOutnatnPrcurePlanList": {
-   "ok": true,
-   "code": "00",
-   "n": 100,
-   "head": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><armySe>3707부대</armySe><armySeCode>M9</armySeCode><budgetAmount>1174648000</budgetAmount><invntryNo>nsn</invntryNo><ornt>국제한도액전력운영계약팀</ornt><orntCode>EHN</orntCode><prcureDemandNo>M9C000272000010</prcureDem",
-   "sample": [
-    {
-     "armySe": "3707부대",
-     "armySeCode": "M9",
-     "budgetAmount": "1174648000",
-     "invntryNo": "nsn",
-     "ornt": "국제한도액전력운영계약팀",
-     "orntCode": "EHN",
-     "prcureDemandNo": "M9C000272000010",
-     "prdlstNm": "향백국외정비용역(27~28)",
-     "progrsSttus": "지시중",
-     "purchsRequstNo": "-",
-     "qy": "1",
-     "unit": "**",
-     "untpc": "1174648000"
-    },
-    {
-     "armySe": "육군",
-     "armySeCode": "MB",
-     "budgetAmount": "5355",
-     "cmpntNo": "NC2060T6",
-     "eqpmnCode": "11120201",
-     "eqpmnNm": "대공포,자주식(30mm복합대공화기)",
-     "invntryNo": "5342006900437",
-     "ornt": "국제확정전력운영계약팀",
-     "orntCode": "EHG",
-     "prcureDemandNo": "MBCLMS27A00004",
-     "prdlstNm": "MOUNT,RESILIENT,WEAPON SYSTEM",
-     "progrsSttus": "지시중",
-     "purchsRequstNo": "2611-",
-     "qy": "125",
-     "stndrdNo": "2350-1013",
-     "unit": "EA",
-     "untpc": "42.84"
-    },
-    {
-     "armySe": "육군",
-     "armySeCode": "MB",
-     "budgetAmount": "2880.72",
-     "cmpntNo": "TMS320C6701GJCA120",
-     "eqpmnCode": "11120201",
-     "eqpmnNm": "대공포,자주식(30mm복합대공화기)",
-     "invntryNo": "5962015925430",
-     "ornt": "국제확정전력운영계약팀",
-     "orntCode": "EHG",
-     "prcureDemandNo": "MBCLMS27A00001",
-     "prdlstNm": "MICROCIRCUIT,DIGITAL",
-     "progrsSttus": "지시중",
-     "purchsRequstNo": "2611-",
-     "qy": "24",
-     "stndrdNo": "TMS320C6701GJCA120",
-     "unit": "EA",
-     "untpc": "120.03"
-    }
-   ]
+   "ok": false,
+   "err": "URLError: <urlopen error timed out>"
   },
   "getFcltyPrcurePlanList": {
-   "ok": true,
-   "code": "00",
-   "n": 0,
-   "head": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items/><numOfRows>100</numOfRows><pageNo>1</pageNo><totalCount>0</totalCount></body></response>",
-   "sample": []
+   "ok": false,
+   "err": "URLError: <urlopen error timed out>"
   }
  }
 }
